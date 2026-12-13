@@ -1,0 +1,3 @@
+largest spectral midpoint error = 0.653281482438188
+analytical critical error       = 0.653281482438188
+oriented texture degrees        = -2.68923344115e-16, -1

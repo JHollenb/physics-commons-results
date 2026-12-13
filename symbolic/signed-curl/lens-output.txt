@@ -1,0 +1,6 @@
+m=8: 19 oriented lens classes, least separating degree 5
+m=16: 59 oriented lens classes, least separating degree 13
+m=24: 122 oriented lens classes, least separating degree 21
+m=32: 205 oriented lens classes, least separating degree 29
+m=48: 428 oriented lens classes, least separating degree 45
+Mirror criterion checked on 428 oriented lens classes

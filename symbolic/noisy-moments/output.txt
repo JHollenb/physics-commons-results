@@ -1,0 +1,6 @@
+Rank two: 435 exact segment distances; off-center fixture = 1/18
+Rank three: predicted distance / gap^3 = 1.648528137424
+  gap = 0.01, observed distance / gap^3 = 2.074074324829
+  gap = 0.001, observed distance / gap^3 = 1.692624162808
+  gap = 0.0001, observed distance / gap^3 = 1.652952658776
+  gap = 0.00001, observed distance / gap^3 = 1.648970738227

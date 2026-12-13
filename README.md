@@ -12,3 +12,5 @@ Each directory contains the scope, derivation or certificate, reproduction instr
 [Further research results and proposals](wave-three/README.md).
 
 [Bell-record recovery and timing](wave-four/README.md).
+
+[Signed-curl rigidity, noisy-moment stability, and flat-band Floquet sampling](symbolic/README.md).

@@ -1,0 +1,10 @@
+S3: counts {1: 1}, signed (+2,-2) (3, 3), symmetric True
+RP3: counts {1: 1, 2: 1}, signed (+2,-2) (3, 3), symmetric True
+L(3,1): counts {1: 1, 3: 2}, signed (+2,-2) (1, 3), symmetric False
+L(4,1): counts {1: 1, 2: 1, 4: 2}, signed (+2,-2) (1, 3), symmetric False
+L(5,2): counts {1: 1, 5: 4}, signed (+2,-2) (1, 1), symmetric True
+L(8,3): counts {1: 1, 2: 1, 4: 2, 8: 4}, signed (+2,-2) (1, 1), symmetric False
+L(10,3): counts {1: 1, 2: 1, 5: 4, 10: 4}, signed (+2,-2) (1, 1), symmetric True
+L(12,5): counts {1: 1, 2: 1, 3: 2, 4: 2, 6: 2, 12: 4}, signed (+2,-2) (1, 1), symmetric False
+Q8 x C3: counts {1: 1, 2: 1, 3: 2, 4: 6, 6: 2, 12: 12}, signed (+2,-2) (0, 1), symmetric False
+All nine scalar rational functions reconstructed exactly.
