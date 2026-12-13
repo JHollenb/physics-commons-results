@@ -1,0 +1,53 @@
+{
+  "controls": {
+    "N2_full": {
+      "K": 4,
+      "K_perp": 1,
+      "N": 2,
+      "R": 1,
+      "commuting": false,
+      "cyclic": false,
+      "ell": 2,
+      "m": 1
+    },
+    "N4_isotropic_noncyclic": {
+      "K": 4,
+      "K_perp": 4,
+      "N": 4,
+      "R": 4,
+      "commuting": true,
+      "cyclic": false,
+      "ell": 1,
+      "m": 1
+    },
+    "N4_noncommuting": {
+      "K": 8,
+      "K_perp": 2,
+      "N": 4,
+      "R": 2,
+      "commuting": false,
+      "cyclic": false,
+      "ell": 2,
+      "m": 1
+    },
+    "N6_cyclic_order_3": {
+      "K": 3,
+      "K_perp": 12,
+      "N": 6,
+      "R": 3,
+      "commuting": true,
+      "cyclic": true,
+      "ell": 1,
+      "m": 2
+    }
+  },
+  "gcd_lucas_cases": 7170,
+  "meaning": {
+    "ell": "sqrt(|K|/|R|)",
+    "multiplicity_m": "N/sqrt(|K||R|)",
+    "uniform_subgroup_entanglement": "E_D=E_C=E_N=log2(m)"
+  },
+  "noncommuting_subgroup_cases": 65,
+  "subgroup_cases": 195,
+  "verdict": "exact Bell-record subgroup and gcd/Lucas controls pass"
+}

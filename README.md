@@ -10,3 +10,5 @@ Each directory contains the scope, derivation or certificate, reproduction instr
 [Further contributions in black-hole physics, electrodynamics, causal geometry, and ringdown](wave-two/README.md)
 
 [Further research results and proposals](wave-three/README.md).
+
+[Bell-record recovery and timing](wave-four/README.md).

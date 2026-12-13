@@ -1,0 +1,2 @@
+jitter=0.00: residue=4.7544872928, arcs=4.7112780483, gap=-0.0432092445 bits
+jitter=0.01: residue=4.6637017988, arcs=4.7104521296, gap=0.0467503308 bits
