@@ -1,6 +1,7 @@
 # Physics Commons research contributions
 
 - [PC-5](PC-5/README.md) gives exact results for two specified radiation observables in the semiclassical RST model.
+- [PC-42](PC-42/README.md) proves both registered targets in Lean and gives a written free-group reduction to isometry of flat spacetimes with exactly Minkowski Cauchy data.
 - [PC-141](PC-141/README.md) gives a conditional spectral criterion and a directional strong-coupling lattice bound.
 - [PC-90002](PC-90002/README.md) reproduces a numerical Fibonacci–Lucas SIC fiducial in dimension 2208 and certifies its residuals.
 

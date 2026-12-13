@@ -1,0 +1,44 @@
+Exact rational disk checks
+
+Four disjoint pole/target disks; exact noncancelling Lipschitz bound 1/49.
+Depth 1: 4 disjoint nested intervals; exact checks passed.
+Depth 2: 12 disjoint nested intervals; exact checks passed.
+Depth 3: 36 disjoint nested intervals; exact checks passed.
+Depth 4: 108 disjoint nested intervals; exact checks passed.
+Depth 5: 324 disjoint nested intervals; exact checks passed.
+Depth 6: 972 disjoint nested intervals; exact checks passed.
+
+Local Lean verification
+
+Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, arm64-apple-darwin24.6.0
+Mathlib v4.35.0, commit 56a005855ea17e0b0958f73ec801ae140b0a1679
+Pinned public declaration source SHA-256 e7fc722179e22c7c8e09c6cf79661a90d0847c5ccf7738e9faa83089f6b90e17
+The modular replay against those declarations exited 0.
+'PC000042.asymptoticallyFlat_is_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000042.asymptoticallyFlatVacuum_is_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Standalone replay of submission/Solution.lean
+
+SHA-256 13eb2ad3b76992999495fbacf62f0efd0cffdfbb273c4a7988684b994e69a43d
+Rebuilding from the archived modules and interface reproduced these exact bytes.
+Command: lake env lean with the archived submission/Solution.lean as input
+Exit code: 0
+
+'PC42.hasRegisteredEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC42.bernoulliSource_genericallyErgodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC42.registeredRichFromGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC42.continuous_of_finiteLocalDependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+submission/Solution.lean:3017:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC000042.asymptoticallyFlat_is_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000042.asymptoticallyFlatVacuum_is_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 98.71
+user 41.68
+sys 22.51
+
+Official comparator: no verdict recorded. The task package request returned HTTP 401.
