@@ -1,0 +1,10 @@
+m=2 exact example: p2=1/72, p3(A)=1/1536, p3(B)=1/1152
+through order 2: exact equality, epsilon=1/4, ranks 65, 5
+through order 3: exact equality, epsilon=1/8, ranks 4111, 121
+through order 4: exact equality, epsilon=1/8, ranks 99271, 4281
+through order 5: exact equality, epsilon=1/16, ranks 33739378, 541633
+through order 6: exact equality, epsilon=1/32, ranks 172244314516, 987259393
+through order 7: exact equality, epsilon=1/32, ranks 11042646189366, 86274192705
+through order 8: exact equality, epsilon=1/64, ranks 631639344140210736, 1756284086038977
+through order 9: exact equality, epsilon=1/128, ranks 66161345472353288284128, 66002621684662108161
+through order 10: exact equality, epsilon=1/256, ranks 11144718111198949386667403968, 4064188739186680759998465

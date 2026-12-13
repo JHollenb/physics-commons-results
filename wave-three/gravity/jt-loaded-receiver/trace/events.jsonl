@@ -1,0 +1,1 @@
+{"event":"replay","command":"python3 -B checks/verify_receipt.py","exit_code":0,"scope":"fixed loaded JT C28 arithmetic baseline","checks":{"incident_threshold":3.367954e-12,"joint_W_threshold":3.47e-11,"finite_W_center":1.6404725e-10,"continuum_status":"open"},"redaction":"private paths, credentials, account identifiers and unrelated context removed"}

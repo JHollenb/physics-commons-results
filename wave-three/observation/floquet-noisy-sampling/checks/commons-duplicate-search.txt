@@ -1,0 +1,8 @@
+GW exact title search
+[]
+GW detector polarization search
+[]
+Floquet exact title search
+[{"number":125,"title":"[PC-357] Solution: Inclusion, finite-time bounds, depolarizing-qubit steady-state crossover, and bath-free refreshed-ancilla dynamics for MBC vs. direct CFC","url":"https://github.com/OpenRSI-Foundation/physics-commons/issues/125"}]
+Floquet snapshot search
+[]

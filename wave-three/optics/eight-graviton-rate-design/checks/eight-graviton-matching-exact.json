@@ -1,0 +1,484 @@
+{
+  "scope": "Local on-shell eight-graviton matching at sixteen derivatives in a fixed 4D metric frame. Simulated amplitude records and a declared scalar spectrum.",
+  "physical_coupling_estimate": null,
+  "curvature_orientation_and_gauge_controls": [
+    {
+      "active_chirality": 1,
+      "p_and_q_single_wave_zero": true
+    },
+    {
+      "active_chirality": -1,
+      "p_and_q_single_wave_zero": true
+    }
+  ],
+  "conserved_noncollinear_fixtures": [
+    {
+      "directions": [
+        "0",
+        "2",
+        "-1",
+        "4",
+        "-3",
+        "6",
+        "-5",
+        "8"
+      ],
+      "signed_weights": [
+        "1/5760",
+        "-1/10080",
+        "-1/7560",
+        "1/20160",
+        "1/41580",
+        "-1/66528",
+        "-1/360360",
+        "1/494208"
+      ],
+      "all_outgoing_momenta": [
+        [
+          "1/5760",
+          "0",
+          "0",
+          "1/5760"
+        ],
+        [
+          "-1/2016",
+          "1/2520",
+          "0",
+          "1/3360"
+        ],
+        [
+          "-1/3780",
+          "-1/3780",
+          "0",
+          "0"
+        ],
+        [
+          "17/20160",
+          "-1/2520",
+          "0",
+          "-1/1344"
+        ],
+        [
+          "1/4158",
+          "1/6930",
+          "0",
+          "-2/10395"
+        ],
+        [
+          "-37/66528",
+          "1/5544",
+          "0",
+          "5/9504"
+        ],
+        [
+          "-1/13860",
+          "-1/36036",
+          "0",
+          "1/15015"
+        ],
+        [
+          "5/38016",
+          "-1/30888",
+          "0",
+          "-7/54912"
+        ]
+      ],
+      "tested_nontrivial_subsets": 154,
+      "four_leg_invariant_min_abs": "409/22475653200"
+    },
+    {
+      "directions": [
+        "0",
+        "1",
+        "-1",
+        "3",
+        "-4",
+        "6",
+        "-8",
+        "9"
+      ],
+      "signed_weights": [
+        "1/5184",
+        "-1/3600",
+        "-1/5880",
+        "5/16632",
+        "17/218400",
+        "-37/264600",
+        "-65/5277888",
+        "41/1432080"
+      ],
+      "all_outgoing_momenta": [
+        [
+          "1/5184",
+          "0",
+          "0",
+          "1/5184"
+        ],
+        [
+          "-1/1800",
+          "1/1800",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2940",
+          "-1/2940",
+          "0",
+          "0"
+        ],
+        [
+          "25/8316",
+          "-5/2772",
+          "0",
+          "-5/2079"
+        ],
+        [
+          "289/218400",
+          "17/27300",
+          "0",
+          "-17/14560"
+        ],
+        [
+          "-1369/264600",
+          "37/22050",
+          "0",
+          "37/7560"
+        ],
+        [
+          "-4225/5277888",
+          "-65/329868",
+          "0",
+          "65/83776"
+        ],
+        [
+          "1681/716040",
+          "-41/79560",
+          "0",
+          "-41/17901"
+        ]
+      ],
+      "tested_nontrivial_subsets": 154,
+      "four_leg_invariant_min_abs": "8807/93517578000"
+    },
+    {
+      "directions": [
+        "0",
+        "1",
+        "I",
+        "1 - I",
+        "2 + I",
+        "-2 - I",
+        "3 - 2*I",
+        "-3 + 2*I"
+      ],
+      "signed_weights": [
+        "1",
+        "1",
+        "1",
+        "-2",
+        "-23/16",
+        "-7/16",
+        "15/16",
+        "-1/16"
+      ],
+      "all_outgoing_momenta": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "2",
+          "-2",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "-6",
+          "4",
+          "4",
+          "2"
+        ],
+        [
+          "-69/8",
+          "23/4",
+          "-23/8",
+          "23/4"
+        ],
+        [
+          "-21/8",
+          "-7/4",
+          "7/8",
+          "7/4"
+        ],
+        [
+          "105/8",
+          "-45/8",
+          "-15/4",
+          "-45/4"
+        ],
+        [
+          "-7/8",
+          "-3/8",
+          "-1/4",
+          "3/4"
+        ]
+      ],
+      "tested_nontrivial_subsets": 154,
+      "four_leg_invariant_min_abs": "11/4"
+    }
+  ],
+  "contact_inverse": {
+    "independent_real_coefficients": 11,
+    "complex_reads": 5,
+    "real_reads": 1,
+    "chiral_sectors_by_number_of_plus_Weyl_legs": {
+      "8": {
+        "columns": [
+          "p+^4",
+          "p+ q+^2"
+        ],
+        "design": [
+          [
+            "402577947337216/3",
+            "113988228809088"
+          ],
+          [
+            "4067073200117824/9",
+            "678996447882240"
+          ]
+        ],
+        "determinant_mod_109": 55,
+        "exact_recovered": [
+          "2/13 + I/7",
+          "-5/17 + I/11"
+        ],
+        "residues_mod_109_to_fourth": {
+          "real": [
+            119441521,
+            116247897
+          ],
+          "imaginary": [
+            100827258,
+            128325601
+          ]
+        },
+        "generic_nonplanar_holdout": "-358907803264/459459 - 439566046592*I/2457",
+        "held_out_error": "0",
+        "gain_for_first_coefficient_after_row_normalization": 3.6012085720892895
+      },
+      "6": {
+        "columns": [
+          "p+^3 p-",
+          "p- q+^2"
+        ],
+        "design": [
+          [
+            "27697388476160/9",
+            "2235917763456"
+          ],
+          [
+            "25535537150404/9",
+            "4490890761600"
+          ]
+        ],
+        "determinant_mod_109": 96,
+        "exact_recovered": [
+          "4/11 - I/17",
+          "1/7 + I/13"
+        ],
+        "residues_mod_109_to_fourth": {
+          "real": [
+            89827921,
+            100827258
+          ],
+          "imaginary": [
+            107944476,
+            130299841
+          ]
+        },
+        "generic_nonplanar_holdout": "2432966475776/459459 - 1239266922752*I/459459",
+        "held_out_error": "0",
+        "gain_for_first_coefficient_after_row_normalization": 2.6969791891957224
+      },
+      "5": {
+        "columns": [
+          "p+ q+ q-"
+        ],
+        "design": [
+          [
+            "152283212224/3"
+          ]
+        ],
+        "determinant_mod_109": 41,
+        "exact_recovered": [
+          "3/17 + 2*I/19"
+        ],
+        "residues_mod_109_to_fourth": {
+          "real": [
+            99641055
+          ],
+          "imaginary": [
+            7429377
+          ]
+        },
+        "generic_nonplanar_holdout": "-3028480/19 - 8977280*I/323",
+        "held_out_error": "0",
+        "gain_for_first_coefficient_after_row_normalization": 1.0
+      },
+      "4": {
+        "columns": [
+          "p+^2 p-^2"
+        ],
+        "design": [
+          [
+            "49418200516864/81"
+          ]
+        ],
+        "determinant_mod_109": 73,
+        "exact_recovered": [
+          "-3/19"
+        ],
+        "residues_mod_109_to_fourth": {
+          "real": [
+            59435015
+          ],
+          "imaginary": [
+            0
+          ]
+        },
+        "generic_nonplanar_holdout": "55366400/513 - 42927104*I/171",
+        "held_out_error": "0",
+        "gain_for_first_coefficient_after_row_normalization": 1.0
+      }
+    },
+    "recovered_J4": "-523/4807655424",
+    "uniform_normalized_read_error_gain_on_J4": 2.561286742141163e-06
+  },
+  "coherent_crossed_polarization": {
+    "signed_energies_for_conserving_collinear_read": [
+      2,
+      3,
+      -1,
+      -4,
+      4,
+      7,
+      -2,
+      -9
+    ],
+    "first_four_directions": "positive z",
+    "last_four_directions": "negative z",
+    "J4_template_per_product_of_energy_weights_squared": 37748736,
+    "contact_under_two_opposite_signed_injections": [
+      "-33472/8151",
+      "33472/8151"
+    ],
+    "all_multiparticle_singular_terms_must_be_subtracted_before_collinear_limit": true
+  },
+  "native_einstein_reference": {
+    "modulus": 11881,
+    "all_equal_chirality_tree_residue": 0,
+    "six_two_EH_tree_residue": 1655,
+    "gauge_replacement_residue": 0,
+    "four_leg_Hodges_reference": "9/16",
+    "eight_leg_Hodges_reference_re_and_im": [
+      "-210738744873/356633804800",
+      "-57149321499/101895372800"
+    ],
+    "pure_EH_degree": 2,
+    "injected_J4_coefficient": "-3/29",
+    "branches": [
+      {
+        "phi": 9058,
+        "direct_scaled_EH_tree_residue": 6142,
+        "recovered_J4": 7784,
+        "held_out_third_read": 10957
+      },
+      {
+        "phi": 2824,
+        "direct_scaled_EH_tree_residue": 10704,
+        "recovered_J4": 7784,
+        "held_out_third_read": 3851
+      }
+    ]
+  },
+  "golden_exchange_and_contact": {
+    "partitions": 35,
+    "absolute_invariant_fraction_of_mass_gap": 0.25,
+    "nonzero_numerators": 19,
+    "exchange_coefficient_at_zero": 0.0442637147583797,
+    "squared_momentum_ratios": [
+      1.0,
+      0.38196601125010515,
+      0.14589803375031543
+    ],
+    "extrapolation_weights": [
+      0.10557280900008409,
+      -0.9999999999999997,
+      1.8944271909999155
+    ],
+    "checks": [
+      {
+        "contact": -0.0242637147583797,
+        "true_total": 0.02,
+        "three_finite_momentum_reads": [
+          0.0208635326844186,
+          0.02026719234769801,
+          0.02009402998788842
+        ],
+        "extrapolated_total": 0.02000210618928466,
+        "error": 2.10618928465911e-06,
+        "uniform_bound": 5.896644145944263e-05
+      },
+      {
+        "contact": -0.0642637147583797,
+        "true_total": -0.02,
+        "three_finite_momentum_reads": [
+          -0.019136467315581406,
+          -0.019732807652301995,
+          -0.019905970012111585
+        ],
+        "extrapolated_total": -0.019997893810715338,
+        "error": 2.1061892846625796e-06,
+        "uniform_bound": 5.896644145944263e-05
+      }
+    ],
+    "exact_extrapolation_mod_109_to_fourth": [
+      {
+        "phi": 54317109,
+        "squared_momentum_nodes": [
+          1,
+          86841054,
+          119365000
+        ],
+        "recovered_series": [
+          68145319,
+          115493041,
+          132854740
+        ],
+        "reciprocal_exact_remainder": 94863335
+      },
+      {
+        "phi": 86841053,
+        "squared_momentum_nodes": [
+          1,
+          54317110,
+          21793168
+        ],
+        "recovered_series": [
+          68145319,
+          115493041,
+          132854740
+        ],
+        "reciprocal_exact_remainder": 101460089
+      }
+    ]
+  }
+}

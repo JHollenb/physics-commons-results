@@ -1,0 +1,16 @@
+{
+  "scope": "Positive outgoing conformal profiles matching both benchmark stress moments",
+  "N": 240,
+  "M": 8.0,
+  "evaporation_endpoint": 29.92055845832015,
+  "logarithmic_shale_harmonic_coefficient_per_species": 0.006048835184699127,
+  "limiting_opposite_profile_information_budget_over_bondi_half_width": 79.99999999999899,
+  "profiles": [
+    {"base_109_depth": 1, "bondi_half_width": 0.009174311926605505, "adapted_clock_interval": 2.3190818269202776e-16, "matched_profile_excess_adapted_energy": 0.0, "opposite_profile_adapted_energy_in_canonical_units": 494840745355118.44, "opposite_profile_information_budget": 0.7210433791617359, "opposite_profile_information_budget_over_bondi_half_width": 78.59372832862921, "information_budget_from_hawking_prefix_and_mass_only": 0.18516959851864115, "prefix_simulation_operational_error_upper_bound": 0.41114067939225885, "square_identity_absolute_residual": 2.220446049250313e-16},
+    {"base_109_depth": 2, "bondi_half_width": 8.416799932665601e-05, "adapted_clock_interval": 2.1310291816597364e-18, "matched_profile_excess_adapted_energy": 0.0, "opposite_profile_adapted_energy_in_canonical_units": 503119510695823.5, "opposite_profile_information_budget": 0.006736594781954753, "opposite_profile_information_budget_over_bondi_half_width": 80.03748260440442, "information_budget_from_hawking_prefix_and_mass_only": 0.0016835016715753103, "prefix_simulation_operational_error_upper_bound": 0.04101323417539149, "square_identity_absolute_residual": 2.220446049250313e-16},
+    {"base_109_depth": 3, "bondi_half_width": 7.721834800610643e-07, "adapted_clock_interval": 1.9557377211188352e-20, "matched_profile_excess_adapted_energy": 0.0, "opposite_profile_information_budget": 6.177881144124574e-05, "opposite_profile_information_budget_over_bondi_half_width": 80.00535240194503, "information_budget_from_hawking_prefix_and_mass_only": 1.5443681526567624e-05, "prefix_simulation_operational_error_upper_bound": 0.003929829802107462, "square_identity_absolute_residual": 0.0},
+    {"base_109_depth": 4, "bondi_half_width": 7.0842521106519655e-09, "opposite_profile_information_budget": 5.66743915384192e-07, "opposite_profile_information_budget_over_bondi_half_width": 80.00052885357215, "information_budget_from_hawking_prefix_and_mass_only": 1.4168504321677025e-07, "prefix_simulation_operational_error_upper_bound": 0.0003764107240494683, "square_identity_absolute_residual": 4.440892098500626e-16},
+    {"base_109_depth": 5, "bondi_half_width": 6.499313862983455e-11, "opposite_profile_information_budget": 5.199454392264773e-09, "opposite_profile_information_budget_over_bondi_half_width": 80.000050803486, "information_budget_from_hawking_prefix_and_mass_only": 1.299862772681157e-09, "prefix_simulation_operational_error_upper_bound": 3.605360969218388e-05, "square_identity_absolute_residual": 0.0},
+    {"base_109_depth": 6, "bondi_half_width": 5.96267326879216e-13, "opposite_profile_information_budget": 4.770138905264032e-11, "opposite_profile_information_budget_over_bondi_half_width": 80.00000486745274, "information_budget_from_hawking_prefix_and_mass_only": 1.1925346537591287e-11, "prefix_simulation_operational_error_upper_bound": 3.4533095050284994e-06, "square_identity_absolute_residual": 0.0}
+  ]
+}

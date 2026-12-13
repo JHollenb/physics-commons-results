@@ -1,0 +1,1512 @@
+{
+  "scope": "Polarized four-to-four vacuum Einstein tree rates with injected real local contacts.",
+  "physical_coupling_estimate": null,
+  "native_modulus": 1295029,
+  "common_injection_factor": "109/262144",
+  "minus_legs_of_reference": [
+    6,
+    8
+  ],
+  "common_momentum_scale": "1/5",
+  "planar_reference_control": [
+    "0",
+    "0"
+  ],
+  "first_geometry": {
+    "kinematics": {
+      "directions": [
+        "0",
+        "1",
+        "I",
+        "1 - I",
+        "2 + I",
+        "-2 - I",
+        "3 - 2*I",
+        "-3 + 2*I"
+      ],
+      "signed_weights": [
+        "1/5",
+        "1/5",
+        "1/5",
+        "-2/5",
+        "-23/80",
+        "-7/80",
+        "3/16",
+        "-1/80"
+      ],
+      "all_outgoing_momenta": [
+        [
+          "1/5",
+          "0",
+          "0",
+          "1/5"
+        ],
+        [
+          "2/5",
+          "-2/5",
+          "0",
+          "0"
+        ],
+        [
+          "2/5",
+          "0",
+          "2/5",
+          "0"
+        ],
+        [
+          "-6/5",
+          "4/5",
+          "4/5",
+          "2/5"
+        ],
+        [
+          "-69/40",
+          "23/20",
+          "-23/40",
+          "23/20"
+        ],
+        [
+          "-21/40",
+          "-7/20",
+          "7/40",
+          "7/20"
+        ],
+        [
+          "21/8",
+          "-9/8",
+          "-3/4",
+          "-9/4"
+        ],
+        [
+          "-7/40",
+          "-3/40",
+          "-1/20",
+          "3/20"
+        ]
+      ],
+      "tested_nontrivial_subsets": 154,
+      "four_leg_invariant_min_abs": "11/100"
+    },
+    "rounds": [
+      {
+        "golden_root": 1220920,
+        "phase_nodes": {
+          "3": [
+            1,
+            1092552,
+            202476
+          ],
+          "6": [
+            1,
+            1092553,
+            1092552,
+            1295028,
+            202476,
+            202477
+          ],
+          "18": [
+            1,
+            281095,
+            794648,
+            1092553,
+            238301,
+            1139599,
+            1092552,
+            1252235,
+            344951,
+            1295028,
+            1013934,
+            500381,
+            202476,
+            1056728,
+            155430,
+            202477,
+            42794,
+            950078
+          ]
+        },
+        "cases": [
+          {
+            "injection_sign": 1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                463177,
+                503282,
+                906492,
+                1137876,
+                558470,
+                1246333,
+                793750,
+                906636,
+                1108321,
+                364839,
+                368830,
+                472905,
+                716094,
+                419492,
+                618877,
+                237315,
+                23205,
+                268538
+              ],
+              "positive_sideband": 1273736,
+              "negative_sideband": 1294807,
+              "normalized_golden_scale_reads": [
+                1042476,
+                971190,
+                579117
+              ]
+            },
+            "restored_reference": 277012,
+            "restored_reference_conjugate": 284364,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  694689,
+                  48973,
+                  1212221,
+                  694689,
+                  48973,
+                  1212221
+                ],
+                "positive_sideband": 594922,
+                "negative_sideband": 742835,
+                "restored_amplitude": 693240,
+                "restored_conjugate": 96574,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  594922,
+                  820661,
+                  119682
+                ],
+                "contact_from_golden_rate_dilation": 693240,
+                "contact_after_removed_common_factors": [
+                  303,
+                  5837
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    694689,
+                    1212221,
+                    48973
+                  ],
+                  "positive_sideband": 594922,
+                  "negative_sideband": 742835
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1020265,
+                  78769,
+                  1139499,
+                  627930,
+                  384882,
+                  542918
+                ],
+                "positive_sideband": 1206224,
+                "negative_sideband": 1143878,
+                "restored_amplitude": 43906,
+                "restored_conjugate": 850619,
+                "tree_amplitude": 686788,
+                "tree_conjugate": 750230,
+                "normalized_golden_scale_reads": [
+                  762564,
+                  691278,
+                  299205
+                ],
+                "contact_from_golden_rate_dilation": 652147,
+                "contact_after_removed_common_factors": [
+                  7890,
+                  10238
+                ]
+              },
+              "5": {
+                "changed_legs": 1,
+                "normalized_rate_residues": [
+                  408425,
+                  501455,
+                  530288
+                ],
+                "positive_sideband": 391130,
+                "negative_sideband": 832268,
+                "restored_amplitude": 168422,
+                "restored_conjugate": 434422,
+                "tree_amplitude": 1027124,
+                "tree_conjugate": 1131695,
+                "normalized_golden_scale_reads": [
+                  663047,
+                  484832,
+                  152164
+                ],
+                "contact_from_golden_rate_dilation": 436327,
+                "contact_after_removed_common_factors": [
+                  1631,
+                  10999
+                ]
+              },
+              "4": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1059433,
+                  99171,
+                  796830,
+                  1289452,
+                  833253,
+                  5864
+                ],
+                "positive_sideband": 280744,
+                "negative_sideband": 1076384,
+                "restored_amplitude": 1152158,
+                "restored_conjugate": 52850,
+                "tree_amplitude": 1171778,
+                "tree_conjugate": 127297,
+                "normalized_golden_scale_reads": [
+                  1176110,
+                  106820,
+                  700870
+                ],
+                "contact_from_golden_rate_dilation": 1275409,
+                "contact_after_removed_common_factors": [
+                  11312,
+                  10184
+                ]
+              }
+            }
+          },
+          {
+            "injection_sign": -1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                554519,
+                950509,
+                557801,
+                277975,
+                535907,
+                810224,
+                1287847,
+                1279634,
+                978829,
+                261616,
+                294710,
+                1187509,
+                655054,
+                301990,
+                1004628,
+                1177222,
+                1262971,
+                885587
+              ],
+              "positive_sideband": 20454,
+              "negative_sideband": 97006,
+              "normalized_golden_scale_reads": [
+                1084223,
+                1012937,
+                620864
+              ]
+            },
+            "restored_reference": 1186072,
+            "restored_reference_conjugate": 785982,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1105074,
+                  336951,
+                  290517,
+                  1105074,
+                  336951,
+                  290517
+                ],
+                "positive_sideband": 224867,
+                "negative_sideband": 302693,
+                "restored_amplitude": 601789,
+                "restored_conjugate": 1198455,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  224867,
+                  450606,
+                  1044656
+                ],
+                "contact_from_golden_rate_dilation": 601789,
+                "contact_after_removed_common_factors": [
+                  11578,
+                  6044
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1105074,
+                    290517,
+                    336951
+                  ],
+                  "positive_sideband": 224867,
+                  "negative_sideband": 302693
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  945818,
+                  675435,
+                  615100,
+                  69850,
+                  650188,
+                  170792
+                ],
+                "positive_sideband": 512766,
+                "negative_sideband": 984738,
+                "restored_amplitude": 34641,
+                "restored_conjugate": 649841,
+                "tree_amplitude": 686788,
+                "tree_conjugate": 750230,
+                "normalized_golden_scale_reads": [
+                  69106,
+                  1292849,
+                  900776
+                ],
+                "contact_from_golden_rate_dilation": 642882,
+                "contact_after_removed_common_factors": [
+                  3991,
+                  1643
+                ]
+              },
+              "5": {
+                "changed_legs": 1,
+                "normalized_rate_residues": [
+                  697711,
+                  842952,
+                  416492
+                ],
+                "positive_sideband": 1144211,
+                "negative_sideband": 196144,
+                "restored_amplitude": 590797,
+                "restored_conjugate": 533939,
+                "tree_amplitude": 1027124,
+                "tree_conjugate": 1131695,
+                "normalized_golden_scale_reads": [
+                  121099,
+                  1237913,
+                  905245
+                ],
+                "contact_from_golden_rate_dilation": 858702,
+                "contact_after_removed_common_factors": [
+                  10250,
+                  882
+                ]
+              },
+              "4": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  680658,
+                  708045,
+                  321699,
+                  864788,
+                  1277101,
+                  706625
+                ],
+                "positive_sideband": 43342,
+                "negative_sideband": 401238,
+                "restored_amplitude": 1191398,
+                "restored_conjugate": 201744,
+                "tree_amplitude": 1171778,
+                "tree_conjugate": 127297,
+                "normalized_golden_scale_reads": [
+                  938708,
+                  1164447,
+                  463468
+                ],
+                "contact_from_golden_rate_dilation": 19620,
+                "contact_after_removed_common_factors": [
+                  569,
+                  1697
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "golden_root": 74110,
+        "phase_nodes": {
+          "3": [
+            1,
+            202476,
+            1092552
+          ],
+          "6": [
+            1,
+            202477,
+            202476,
+            1295028,
+            1092552,
+            1092553
+          ],
+          "18": [
+            1,
+            950078,
+            42794,
+            202477,
+            155430,
+            1056728,
+            202476,
+            500381,
+            1013934,
+            1295028,
+            344951,
+            1252235,
+            1092552,
+            1139599,
+            238301,
+            1092553,
+            794648,
+            281095
+          ]
+        },
+        "cases": [
+          {
+            "injection_sign": 1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                463177,
+                268538,
+                23205,
+                237315,
+                618877,
+                419492,
+                716094,
+                472905,
+                368830,
+                364839,
+                1108321,
+                906636,
+                793750,
+                1246333,
+                558470,
+                1137876,
+                906492,
+                503282
+              ],
+              "positive_sideband": 1273736,
+              "negative_sideband": 1294807,
+              "normalized_golden_scale_reads": [
+                1042476,
+                1173167,
+                1196929
+              ]
+            },
+            "restored_reference": 277012,
+            "restored_reference_conjugate": 284364,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  694689,
+                  1212221,
+                  48973,
+                  694689,
+                  1212221,
+                  48973
+                ],
+                "positive_sideband": 594922,
+                "negative_sideband": 742835,
+                "restored_amplitude": 693240,
+                "restored_conjugate": 96574,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  594922,
+                  1260258,
+                  321659
+                ],
+                "contact_from_golden_rate_dilation": 693240,
+                "contact_after_removed_common_factors": [
+                  303,
+                  5837
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    694689,
+                    48973,
+                    1212221
+                  ],
+                  "positive_sideband": 594922,
+                  "negative_sideband": 742835
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1020265,
+                  542918,
+                  384882,
+                  627930,
+                  1139499,
+                  78769
+                ],
+                "positive_sideband": 1206224,
+                "negative_sideband": 1143878,
+                "restored_amplitude": 43906,
+                "restored_conjugate": 850619,
+                "tree_amplitude": 686788,
+                "tree_conjugate": 750230,
+                "normalized_golden_scale_reads": [
+                  762564,
+                  893255,
+                  917017
+                ],
+                "contact_from_golden_rate_dilation": 652147,
+                "contact_after_removed_common_factors": [
+                  7890,
+                  10238
+                ]
+              },
+              "5": {
+                "changed_legs": 1,
+                "normalized_rate_residues": [
+                  408425,
+                  530288,
+                  501455
+                ],
+                "positive_sideband": 391130,
+                "negative_sideband": 832268,
+                "restored_amplitude": 168422,
+                "restored_conjugate": 434422,
+                "tree_amplitude": 1027124,
+                "tree_conjugate": 1131695,
+                "normalized_golden_scale_reads": [
+                  663047,
+                  342260,
+                  401665
+                ],
+                "contact_from_golden_rate_dilation": 436327,
+                "contact_after_removed_common_factors": [
+                  1631,
+                  10999
+                ]
+              },
+              "4": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1059433,
+                  5864,
+                  833253,
+                  1289452,
+                  796830,
+                  99171
+                ],
+                "positive_sideband": 280744,
+                "negative_sideband": 1076384,
+                "restored_amplitude": 1152158,
+                "restored_conjugate": 52850,
+                "tree_amplitude": 1171778,
+                "tree_conjugate": 127297,
+                "normalized_golden_scale_reads": [
+                  1176110,
+                  546417,
+                  902847
+                ],
+                "contact_from_golden_rate_dilation": 1275409,
+                "contact_after_removed_common_factors": [
+                  11312,
+                  10184
+                ]
+              }
+            }
+          },
+          {
+            "injection_sign": -1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                554519,
+                885587,
+                1262971,
+                1177222,
+                1004628,
+                301990,
+                655054,
+                1187509,
+                294710,
+                261616,
+                978829,
+                1279634,
+                1287847,
+                810224,
+                535907,
+                277975,
+                557801,
+                950509
+              ],
+              "positive_sideband": 20454,
+              "negative_sideband": 97006,
+              "normalized_golden_scale_reads": [
+                1084223,
+                1214914,
+                1238676
+              ]
+            },
+            "restored_reference": 1186072,
+            "restored_reference_conjugate": 785982,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1105074,
+                  290517,
+                  336951,
+                  1105074,
+                  290517,
+                  336951
+                ],
+                "positive_sideband": 224867,
+                "negative_sideband": 302693,
+                "restored_amplitude": 601789,
+                "restored_conjugate": 1198455,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  224867,
+                  890203,
+                  1246633
+                ],
+                "contact_from_golden_rate_dilation": 601789,
+                "contact_after_removed_common_factors": [
+                  11578,
+                  6044
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1105074,
+                    336951,
+                    290517
+                  ],
+                  "positive_sideband": 224867,
+                  "negative_sideband": 302693
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  945818,
+                  170792,
+                  650188,
+                  69850,
+                  615100,
+                  675435
+                ],
+                "positive_sideband": 512766,
+                "negative_sideband": 984738,
+                "restored_amplitude": 34641,
+                "restored_conjugate": 649841,
+                "tree_amplitude": 686788,
+                "tree_conjugate": 750230,
+                "normalized_golden_scale_reads": [
+                  69106,
+                  199797,
+                  223559
+                ],
+                "contact_from_golden_rate_dilation": 642882,
+                "contact_after_removed_common_factors": [
+                  3991,
+                  1643
+                ]
+              },
+              "5": {
+                "changed_legs": 1,
+                "normalized_rate_residues": [
+                  697711,
+                  416492,
+                  842952
+                ],
+                "positive_sideband": 1144211,
+                "negative_sideband": 196144,
+                "restored_amplitude": 590797,
+                "restored_conjugate": 533939,
+                "tree_amplitude": 1027124,
+                "tree_conjugate": 1131695,
+                "normalized_golden_scale_reads": [
+                  121099,
+                  1095341,
+                  1154746
+                ],
+                "contact_from_golden_rate_dilation": 858702,
+                "contact_after_removed_common_factors": [
+                  10250,
+                  882
+                ]
+              },
+              "4": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  680658,
+                  706625,
+                  1277101,
+                  864788,
+                  321699,
+                  708045
+                ],
+                "positive_sideband": 43342,
+                "negative_sideband": 401238,
+                "restored_amplitude": 1191398,
+                "restored_conjugate": 201744,
+                "tree_amplitude": 1171778,
+                "tree_conjugate": 127297,
+                "normalized_golden_scale_reads": [
+                  938708,
+                  309015,
+                  665445
+                ],
+                "contact_from_golden_rate_dilation": 19620,
+                "contact_after_removed_common_factors": [
+                  569,
+                  1697
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "Hodges_reference": "-78541779197/38210764800000000 + 12565539861*I/25473843200000000",
+    "reference_tree_residues": [
+      731542,
+      535173
+    ],
+    "reference_shift_to_Einstein_amplitude": 4.395108816479599e-06,
+    "distinct_metric_current_solves": 74
+  },
+  "second_geometry": {
+    "kinematics": {
+      "directions": [
+        "0",
+        "1",
+        "I",
+        "1 - I",
+        "9/5 + I",
+        "-2 - I",
+        "3 - 2*I",
+        "-3 + 2*I"
+      ],
+      "signed_weights": [
+        "1/5",
+        "1/5",
+        "1/5",
+        "-2/5",
+        "-805/2853",
+        "-314/4755",
+        "2426/14265",
+        "-104/4755"
+      ],
+      "all_outgoing_momenta": [
+        [
+          "1/5",
+          "0",
+          "0",
+          "1/5"
+        ],
+        [
+          "2/5",
+          "-2/5",
+          "0",
+          "0"
+        ],
+        [
+          "2/5",
+          "0",
+          "2/5",
+          "0"
+        ],
+        [
+          "-6/5",
+          "4/5",
+          "4/5",
+          "2/5"
+        ],
+        [
+          "-21091/14265",
+          "322/317",
+          "-1610/2853",
+          "1449/1585"
+        ],
+        [
+          "-628/1585",
+          "-1256/4755",
+          "628/4755",
+          "1256/4755"
+        ],
+        [
+          "33964/14265",
+          "-4852/4755",
+          "-9704/14265",
+          "-9704/4755"
+        ],
+        [
+          "-1456/4755",
+          "-208/1585",
+          "-416/4755",
+          "416/1585"
+        ]
+      ],
+      "tested_nontrivial_subsets": 154,
+      "four_leg_invariant_min_abs": "464/14265"
+    },
+    "rounds": [
+      {
+        "golden_root": 1220920,
+        "phase_nodes": {
+          "3": [
+            1,
+            1092552,
+            202476
+          ],
+          "6": [
+            1,
+            1092553,
+            1092552,
+            1295028,
+            202476,
+            202477
+          ],
+          "18": [
+            1,
+            281095,
+            794648,
+            1092553,
+            238301,
+            1139599,
+            1092552,
+            1252235,
+            344951,
+            1295028,
+            1013934,
+            500381,
+            202476,
+            1056728,
+            155430,
+            202477,
+            42794,
+            950078
+          ]
+        },
+        "cases": [
+          {
+            "injection_sign": 1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                749359,
+                140853,
+                644187,
+                526726,
+                928817,
+                874043,
+                617112,
+                889108,
+                884392,
+                659205,
+                684020,
+                881815,
+                1146346,
+                1244153,
+                275841,
+                1069396,
+                615279,
+                260054
+              ],
+              "positive_sideband": 248486,
+              "negative_sideband": 877216,
+              "normalized_golden_scale_reads": [
+                564402,
+                1265381,
+                588164
+              ]
+            },
+            "restored_reference": 255473,
+            "restored_reference_conjugate": 906471,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1185735,
+                  662099,
+                  201138,
+                  1185735,
+                  662099,
+                  201138
+                ],
+                "positive_sideband": 1026344,
+                "negative_sideband": 339753,
+                "restored_amplitude": 5450,
+                "restored_conjugate": 257458,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  1026344,
+                  943177,
+                  1133273
+                ],
+                "contact_from_golden_rate_dilation": 5450,
+                "contact_after_removed_common_factors": [
+                  7992,
+                  1152
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1185735,
+                    201138,
+                    662099
+                  ],
+                  "positive_sideband": 1026344,
+                  "negative_sideband": 339753
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  618278,
+                  570625,
+                  1117884,
+                  614929,
+                  40059,
+                  590667
+                ],
+                "positive_sideband": 785655,
+                "negative_sideband": 749742,
+                "restored_amplitude": 296657,
+                "restored_conjugate": 554486,
+                "tree_amplitude": 1253786,
+                "tree_conjugate": 836251,
+                "normalized_golden_scale_reads": [
+                  799188,
+                  822950,
+                  953641
+                ],
+                "contact_from_golden_rate_dilation": 337900,
+                "contact_after_removed_common_factors": [
+                  8383,
+                  7401
+                ]
+              }
+            }
+          },
+          {
+            "injection_sign": -1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                54375,
+                1286334,
+                590777,
+                859721,
+                587211,
+                1201261,
+                526533,
+                331028,
+                1192208,
+                1175974,
+                377185,
+                725945,
+                509459,
+                415317,
+                433128,
+                895759,
+                1266336,
+                1235931
+              ],
+              "positive_sideband": 438473,
+              "negative_sideband": 331780,
+              "normalized_golden_scale_reads": [
+                754389,
+                160339,
+                778151
+              ]
+            },
+            "restored_reference": 1278765,
+            "restored_reference_conjugate": 1096785,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1091668,
+                  724229,
+                  222829,
+                  1091668,
+                  724229,
+                  222829
+                ],
+                "positive_sideband": 375614,
+                "negative_sideband": 468155,
+                "restored_amplitude": 1289579,
+                "restored_conjugate": 1037571,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  375614,
+                  292447,
+                  482543
+                ],
+                "contact_from_golden_rate_dilation": 1289579,
+                "contact_after_removed_common_factors": [
+                  3889,
+                  10729
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1091668,
+                    222829,
+                    724229
+                  ],
+                  "positive_sideband": 375614,
+                  "negative_sideband": 468155
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  986044,
+                  1268552,
+                  979345,
+                  343410,
+                  438672,
+                  792099
+                ],
+                "positive_sideband": 636761,
+                "negative_sideband": 89965,
+                "restored_amplitude": 915886,
+                "restored_conjugate": 1118016,
+                "tree_amplitude": 1253786,
+                "tree_conjugate": 836251,
+                "normalized_golden_scale_reads": [
+                  650294,
+                  674056,
+                  804747
+                ],
+                "contact_from_golden_rate_dilation": 957129,
+                "contact_after_removed_common_factors": [
+                  3498,
+                  4480
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "golden_root": 74110,
+        "phase_nodes": {
+          "3": [
+            1,
+            202476,
+            1092552
+          ],
+          "6": [
+            1,
+            202477,
+            202476,
+            1295028,
+            1092552,
+            1092553
+          ],
+          "18": [
+            1,
+            950078,
+            42794,
+            202477,
+            155430,
+            1056728,
+            202476,
+            500381,
+            1013934,
+            1295028,
+            344951,
+            1252235,
+            1092552,
+            1139599,
+            238301,
+            1092553,
+            794648,
+            281095
+          ]
+        },
+        "cases": [
+          {
+            "injection_sign": 1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                749359,
+                260054,
+                615279,
+                1069396,
+                275841,
+                1244153,
+                1146346,
+                881815,
+                684020,
+                659205,
+                884392,
+                889108,
+                617112,
+                874043,
+                928817,
+                526726,
+                644187,
+                140853
+              ],
+              "positive_sideband": 248486,
+              "negative_sideband": 877216,
+              "normalized_golden_scale_reads": [
+                564402,
+                790141,
+                124805
+              ]
+            },
+            "restored_reference": 255473,
+            "restored_reference_conjugate": 906471,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1185735,
+                  201138,
+                  662099,
+                  1185735,
+                  201138,
+                  662099
+                ],
+                "positive_sideband": 1026344,
+                "negative_sideband": 339753,
+                "restored_amplitude": 5450,
+                "restored_conjugate": 257458,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  1026344,
+                  99626,
+                  990701
+                ],
+                "contact_from_golden_rate_dilation": 5450,
+                "contact_after_removed_common_factors": [
+                  7992,
+                  1152
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1185735,
+                    662099,
+                    201138
+                  ],
+                  "positive_sideband": 1026344,
+                  "negative_sideband": 339753
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  618278,
+                  590667,
+                  40059,
+                  614929,
+                  1117884,
+                  570625
+                ],
+                "positive_sideband": 785655,
+                "negative_sideband": 749742,
+                "restored_amplitude": 296657,
+                "restored_conjugate": 554486,
+                "tree_amplitude": 1253786,
+                "tree_conjugate": 836251,
+                "normalized_golden_scale_reads": [
+                  799188,
+                  323948,
+                  1179380
+                ],
+                "contact_from_golden_rate_dilation": 337900,
+                "contact_after_removed_common_factors": [
+                  8383,
+                  7401
+                ]
+              }
+            }
+          },
+          {
+            "injection_sign": -1,
+            "mirror": {
+              "changed_legs": 8,
+              "normalized_rate_residues": [
+                54375,
+                1235931,
+                1266336,
+                895759,
+                433128,
+                415317,
+                509459,
+                725945,
+                377185,
+                1175974,
+                1192208,
+                331028,
+                526533,
+                1201261,
+                587211,
+                859721,
+                590777,
+                1286334
+              ],
+              "positive_sideband": 438473,
+              "negative_sideband": 331780,
+              "normalized_golden_scale_reads": [
+                754389,
+                980128,
+                314792
+              ]
+            },
+            "restored_reference": 1278765,
+            "restored_reference_conjugate": 1096785,
+            "targets": {
+              "8": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  1091668,
+                  222829,
+                  724229,
+                  1091668,
+                  222829,
+                  724229
+                ],
+                "positive_sideband": 375614,
+                "negative_sideband": 468155,
+                "restored_amplitude": 1289579,
+                "restored_conjugate": 1037571,
+                "tree_amplitude": 0,
+                "tree_conjugate": 0,
+                "normalized_golden_scale_reads": [
+                  375614,
+                  743925,
+                  339971
+                ],
+                "contact_from_golden_rate_dilation": 1289579,
+                "contact_after_removed_common_factors": [
+                  3889,
+                  10729
+                ],
+                "three_step_control_with_empty_intermediate_sector": {
+                  "changed_legs": 2,
+                  "normalized_rate_residues": [
+                    1091668,
+                    724229,
+                    222829
+                  ],
+                  "positive_sideband": 375614,
+                  "negative_sideband": 468155
+                }
+              },
+              "6": {
+                "changed_legs": 2,
+                "normalized_rate_residues": [
+                  986044,
+                  792099,
+                  438672,
+                  343410,
+                  979345,
+                  1268552
+                ],
+                "positive_sideband": 636761,
+                "negative_sideband": 89965,
+                "restored_amplitude": 915886,
+                "restored_conjugate": 1118016,
+                "tree_amplitude": 1253786,
+                "tree_conjugate": 836251,
+                "normalized_golden_scale_reads": [
+                  650294,
+                  175054,
+                  1030486
+                ],
+                "contact_from_golden_rate_dilation": 957129,
+                "contact_after_removed_common_factors": [
+                  3498,
+                  4480
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "Hodges_reference": "-323990069813991927999044108288/58387402263841516946205143405926875 + 169434015838486836522815135744*I/525486620374573652515846290653341875",
+    "reference_tree_residues": [
+      767119,
+      1001628
+    ],
+    "reference_shift_to_Einstein_amplitude": 1.907689331452316e-06,
+    "distinct_metric_current_solves": 52
+  },
+  "inverse": {
+    "1": {
+      "coefficient_residues": {
+        "8": [
+          [
+            1828,
+            4193
+          ],
+          [
+            5092,
+            10801
+          ]
+        ],
+        "6": [
+          [
+            7561,
+            5092
+          ],
+          [
+            5591,
+            914
+          ]
+        ],
+        "5": [
+          [
+            6989
+          ],
+          [
+            3752
+          ]
+        ],
+        "4": [
+          [
+            6253
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      "residue_precision": 11881,
+      "injected_J4_before_common_injection_factor": "-523/4807655424",
+      "recovered_J4_residue": 1155,
+      "direct_and_conjugate_determinants_mod_109": {
+        "8": [
+          69,
+          94
+        ],
+        "6": [
+          77,
+          43
+        ],
+        "5": [
+          21,
+          67
+        ],
+        "4": [
+          43,
+          102
+        ]
+      }
+    },
+    "-1": {
+      "coefficient_residues": {
+        "8": [
+          [
+            10053,
+            7688
+          ],
+          [
+            6789,
+            1080
+          ]
+        ],
+        "6": [
+          [
+            4320,
+            6789
+          ],
+          [
+            6290,
+            10967
+          ]
+        ],
+        "5": [
+          [
+            4892
+          ],
+          [
+            8129
+          ]
+        ],
+        "4": [
+          [
+            5628
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      "residue_precision": 11881,
+      "injected_J4_before_common_injection_factor": "523/4807655424",
+      "recovered_J4_residue": 10726,
+      "direct_and_conjugate_determinants_mod_109": {
+        "8": [
+          69,
+          94
+        ],
+        "6": [
+          77,
+          43
+        ],
+        "5": [
+          21,
+          67
+        ],
+        "4": [
+          43,
+          102
+        ]
+      }
+    }
+  },
+  "four_digit_phase_controls": [
+    {
+      "golden_root": 54317109,
+      "mirror_square": 63048479,
+      "recovered_reference_conjugate": 43572813,
+      "four_step_aliased_rates": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "six_step_signed_sideband": 100840184
+    },
+    {
+      "golden_root": 86841053,
+      "mirror_square": 63048479,
+      "recovered_reference_conjugate": 43572813,
+      "four_step_aliased_rates": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "six_step_signed_sideband": 100840184
+    }
+  ],
+  "floating_noise_control": {
+    "uniform_normalized_rate_error": 1e-05,
+    "amplitude_error": 4.706620335617602e-06,
+    "amplitude_error_bound": 1.2244755054383966e-05
+  }
+}

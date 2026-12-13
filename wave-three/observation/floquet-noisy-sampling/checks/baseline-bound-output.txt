@@ -1,0 +1,23 @@
+{
+  "equality_case": {
+    "E": 0.0,
+    "alpha": 0.0,
+    "certified_same_winding": false,
+    "endpoint_gap_ok": true,
+    "interior_gap_ok": false
+  },
+  "exact_subthreshold": {
+    "E": 0.0,
+    "alpha": 0.0,
+    "certified_same_winding": true,
+    "endpoint_gap_ok": true,
+    "interior_gap_ok": true
+  },
+  "noisy_example": {
+    "E": 0.048,
+    "alpha": 0.04800460919480327,
+    "certified_same_winding": true,
+    "endpoint_gap_ok": true,
+    "interior_gap_ok": true
+  }
+}

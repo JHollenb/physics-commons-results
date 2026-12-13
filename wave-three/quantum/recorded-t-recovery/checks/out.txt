@@ -1,0 +1,5 @@
+n=1: exhaustive Gram upper bound and explicit paired decoders agree for L=1...2
+n=2: exhaustive Gram upper bound and explicit paired decoders agree for L=2...4
+n=3: exhaustive Gram upper bound and explicit paired decoders agree for L=4...8
+n=1, L=1: old exact value cos^2(pi/16) matches (1+c)/2
+strong-converse replay: Hamming-ball bound is monotone and decays for every fixed R<1

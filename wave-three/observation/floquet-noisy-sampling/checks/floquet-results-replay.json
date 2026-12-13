@@ -1,0 +1,496 @@
+{
+  "bonds": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "pulse_length_times_omega": 1.5707963267948966,
+  "snapshot_times_times_omega": [
+    0.0,
+    3.141592653589793,
+    4.71238898038469,
+    6.283185307179586
+  ],
+  "checks": {
+    "full_snapshot_error": 1.0547118733938987e-15,
+    "population_trace_error": 7.771561172376096e-16,
+    "bulk_return_error": 1.0547118733938987e-15
+  },
+  "coherent_probe_times_omega": 2.356194490192345,
+  "coherent_probe_momentum": [
+    3.141592653589793,
+    0
+  ],
+  "coherent_probe_overlap_squared": 5.305320603296788e-32,
+  "strip_rows": {
+    "forward": [
+      {
+        "origin_y": 0,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 0,
+        "origin_orbital": 1,
+        "shift_x": 1,
+        "y": 0,
+        "orbital": 1,
+        "phase_quarter_turns": 2
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 0,
+        "shift_x": -1,
+        "y": 6,
+        "orbital": 0,
+        "phase_quarter_turns": 2
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      }
+    ],
+    "reverse": [
+      {
+        "origin_y": 0,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 0,
+        "origin_orbital": 1,
+        "shift_x": -1,
+        "y": 0,
+        "orbital": 1,
+        "phase_quarter_turns": 2
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 0,
+        "shift_x": 1,
+        "y": 6,
+        "orbital": 0,
+        "phase_quarter_turns": 2
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      }
+    ],
+    "trivial_snapshot": [
+      {
+        "origin_y": 0,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 0,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      }
+    ],
+    "trivial_populations": [
+      {
+        "origin_y": 0,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 0,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 0,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 1,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 1,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 2,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 2,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 3,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 3,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 4,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 4,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 5,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 5,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 0,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 0,
+        "phase_quarter_turns": 0
+      },
+      {
+        "origin_y": 6,
+        "origin_orbital": 1,
+        "shift_x": 0,
+        "y": 6,
+        "orbital": 1,
+        "phase_quarter_turns": 0
+      }
+    ]
+  }
+}

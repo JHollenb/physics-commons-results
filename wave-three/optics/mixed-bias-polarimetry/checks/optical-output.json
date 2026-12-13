@@ -1,0 +1,85 @@
+{
+  "magnetic_one_loop": [
+    {
+      "field_over_B_S": 5.663790313186799e-10,
+      "n_parallel_minus_one": 5.795425404422608e-23,
+      "n_perpendicular_minus_one": 3.3116716596700606e-23,
+      "difference": 2.4837537447525472e-23,
+      "difference_over_weak_field": 1.0000000000000004,
+      "log_slope_of_difference": 1.9999999999953388
+    },
+    {
+      "field_over_B_S": 0.01,
+      "n_parallel_minus_one": 1.806541523830821e-08,
+      "n_perpendicular_minus_one": 1.0321873276677357e-08,
+      "difference": 7.743541961630853e-09,
+      "difference_over_weak_field": 1.0001046670720484,
+      "log_slope_of_difference": 2.000209183101731
+    },
+    {
+      "field_over_B_S": 0.1,
+      "n_parallel_minus_one": 1.7972580246389918e-06,
+      "n_perpendicular_minus_one": 1.0153317356707218e-06,
+      "difference": 7.8192628896827e-07,
+      "difference_over_weak_field": 1.009884281351265,
+      "log_slope_of_difference": 2.0184913365728363
+    },
+    {
+      "field_over_B_S": 0.3,
+      "n_parallel_minus_one": 1.559876501101829e-05,
+      "n_perpendicular_minus_one": 8.19402592812417e-06,
+      "difference": 7.404739082894121e-06,
+      "difference_over_weak_field": 1.0626079199569616,
+      "log_slope_of_difference": 2.0793540926078435
+    },
+    {
+      "field_over_B_S": 1,
+      "n_parallel_minus_one": 0.00013916130915523557,
+      "n_perpendicular_minus_one": 5.195226411764353e-05,
+      "difference": 8.720904503759205e-05,
+      "difference_over_weak_field": 1.1263343491280497,
+      "log_slope_of_difference": 1.9390330692559132
+    },
+    {
+      "field_over_B_S": 3,
+      "n_parallel_minus_one": 0.0007357072886267799,
+      "n_perpendicular_minus_one": 0.0001456604001533553,
+      "difference": 0.0005900468884734246,
+      "difference_over_weak_field": 0.846739486454351,
+      "log_slope_of_difference": 1.5359014197979803
+    },
+    {
+      "field_over_B_S": 10,
+      "n_parallel_minus_one": 0.003285379341972427,
+      "n_perpendicular_minus_one": 0.00025654515153947867,
+      "difference": 0.0030288341904329483,
+      "difference_over_weak_field": 0.39118419253731496,
+      "log_slope_of_difference": 1.2162876962928948
+    },
+    {
+      "field_over_B_S": 20,
+      "n_parallel_minus_one": 0.0070841664430781595,
+      "n_perpendicular_minus_one": 0.00030342339888606636,
+      "difference": 0.006780743044192093,
+      "difference_over_weak_field": 0.21893898161574024,
+      "log_slope_of_difference": 1.1173043365175772
+    }
+  ],
+  "synthetic_parallel_bias": [
+    {
+      "field_over_schwinger": 0.04,
+      "expected_hessian_excess": 5.7387651461784e-09,
+      "recovered_fraction": 0.9999864638395939
+    },
+    {
+      "field_over_schwinger": 0.08,
+      "expected_hessian_excess": 9.18202423388544e-08,
+      "recovered_fraction": 1.0000000044132904
+    },
+    {
+      "field_over_schwinger": 0.12,
+      "expected_hessian_excess": 4.6483997684045033e-07,
+      "recovered_fraction": 0.9999999733815033
+    }
+  ]
+}

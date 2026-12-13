@@ -8,3 +8,5 @@
 Each directory contains the scope, derivation or certificate, reproduction instructions, and an account of the work.
 
 [Further contributions in black-hole physics, electrodynamics, causal geometry, and ringdown](wave-two/README.md)
+
+[Further research results and proposals](wave-three/README.md).

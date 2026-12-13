@@ -1,0 +1,6 @@
+{"stage":"older-work","status":"context","artifact":"rst-marked-gaussian-hessian-and-overlap.md","note":"Two-copy observation motivated the finite-moment construction; it is not treated as the current proof."}
+{"stage":"current-audit","status":"replayed","command":"python3 -B checks/check_replica_moments.py","result":"Exact rational equality through each requested order 2..10 and a mismatch at the next order; m=2 worked example included."}
+{"stage":"capacity-check","status":"analytic","result":"Flag sectors simulate qubit erasure channels with success probabilities 3/4 and 1/4, giving capacities 1/2 and 0 under the standard erasure formula."}
+{"stage":"observable-boundary","status":"explicit","result":"Input-ancilla extension with the same output-only permutation data is covered by linear span; unrestricted ancillary output readout is a different tomography model."}
+{"stage":"novelty-fence","status":"checked","queries":["permutation moments","channel capacity","erasure channel","replica purity"],"result":"No matching current Physics Commons issue found; existing PC-306 is a different capacity-threshold question."}
+{"stage":"open-boundary","status":"explicit","question":"Sharp minimax recovery of q from ||p_hat-p||_infinity <= epsilon near zero branch eigenvalues."}

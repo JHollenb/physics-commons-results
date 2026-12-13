@@ -1,0 +1,96 @@
+{
+  "lemma1_max_residual_K_minus_TT_projection": 7.15531525899463e-15,
+  "lemma2_random_search_gap_to_vonNeumann_max": 0.10916220087971129,
+  "random_3det_blind_axis_counts": {
+    "1": 170,
+    "3": 130
+  },
+  "random_3det_max_smin_at_predicted_blind_axes": 7.843515899492966e-16,
+  "random_4det_min_over_bound_ratio_range": [
+    1.0579677487982502,
+    9.512229430866558
+  ],
+  "forced_singular_4det_max_smin_on_null_axis": 8.241464008817573e-16,
+  "weights_preserve_kernel": true
+}
+check_lemmas: PASS
+{
+  "arm_dot_products": {
+    "H1": -7.743086088973783e-09,
+    "L1": 1.9059303493773605e-07,
+    "V1": -2.347899652477281e-12,
+    "K1": -7.826991708037578e-06
+  },
+  "hlv_singular_values": [
+    0.9798970941380288,
+    0.7099525739923868,
+    0.1891270144278556
+  ],
+  "hlv_blind_axes": [
+    {
+      "lon_deg": -142.207,
+      "lat_deg": 49.198,
+      "hlv_smin": 1.4150749087957504e-16,
+      "hlvk_smin": 0.109863004753268
+    },
+    {
+      "lon_deg": 57.23,
+      "lat_deg": 57.913,
+      "hlv_smin": 2.0993154240089315e-17,
+      "hlvk_smin": 0.3498573159185615
+    },
+    {
+      "lon_deg": 134.817,
+      "lat_deg": 0.057,
+      "hlv_smin": 1.5107788535510699e-16,
+      "hlvk_smin": 0.4431203978859952
+    }
+  ],
+  "hlv_grid_min_smin": 0.000929361029226643,
+  "hlv_sky_fraction_smin_below_0.05": 0.021425,
+  "hlv_sky_fraction_smin_below_0.1": 0.1032,
+  "hlvk_singular_values": [
+    1.02861079420357,
+    0.8189645855566883,
+    0.48981225127445865,
+    0.1770332729370363
+  ],
+  "hlvk_kernel_eigenvalues": [
+    -0.7737375504308208,
+    0.16104217737984822,
+    0.6126953730509728
+  ],
+  "hlvk_det_K": -0.07634452699103611,
+  "hlvk_bound": 0.03491726041285761,
+  "hlvk_grid_min_smin": 0.04865740732957713,
+  "hlvk_refined_min_smin": 0.048563022846354977,
+  "hlvk_argmin_lonlat_deg": [
+    -158.0627614642201,
+    58.415339114893754
+  ],
+  "hlvk_min_over_bound": 1.3908027798329956,
+  "delay_phases_preserve_singular_values": true,
+  "document_values_match": true
+}
+check_real_network: PASS
+{
+  "coaligned_rank": 2,
+  "coaligned_blind_smin": 3.5467182767724242e-15,
+  "great_circle_max_smin": 0.0,
+  "rank3_four_detector_blind_smin": 2.727784065717314e-17,
+  "ideal_singular_values": [
+    0.7071067811865475,
+    0.7071067811865474,
+    0.7071067811865474,
+    0.7071067811865474
+  ],
+  "ideal_bound": 0.3535533905932737,
+  "ideal_min_smin": 0.3535533905932736,
+  "ideal_argmin": [
+    -0.9098789922929014,
+    0.41487373908703146,
+    -1.6252369006430152e-09
+  ]
+}
+check_edge_cases: PASS
+ALL CHECKS PASS

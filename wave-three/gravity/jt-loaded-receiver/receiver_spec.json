@@ -1,0 +1,62 @@
+{
+  "name": "loaded JT C28 receiver",
+  "scope": "Known cold Gaussian / maximally entangled reference input for the fixed receiver protocol",
+  "continuum_definition": {
+    "signal_field_dimension": 1,
+    "support_field_dimension": 1,
+    "heat_time": 0.45,
+    "energy_corner": "Joint spectral corner E_L <= 28 and E_R <= 28, in the canonical energy convention E_i = s_i^2/12. The continuum spectral axes, all primary degrees, and all occupations are retained on the corner.",
+    "canonical_momentum_radius": "sqrt(336)",
+    "opening": {
+      "normalized_field_scale_M": 14.085,
+      "form": "U_28 = exp(i lambda X Y) on the exact commuting C28 corner",
+      "lambda": "|g| A M^2",
+      "nominal_drive": -0.70,
+      "support_fields": "X = X_L/M, Y = X_R/M",
+      "area": "1.3 * integral_0^1 exp(1 - 1/(1 - u^2)) du"
+    },
+    "input": {
+      "reference_and_alice": "(|00> + |11>)/sqrt(2)",
+      "bob": "ground state |0>",
+      "jt_packet": "Both matter species start in the vacuum. Apply the 2*K_{2is}(4*exp(-ell/2)) transform to exp(-0.5*((ell-1.65)/0.58)^2 - 1.3i*ell) in d ell. In flat spectral measure multiply by the square root of the JT Plancherel density, exp(-0.45*E), and the cold aperture l(E), normalize, and apply exp(-3.7i*(H_L+H_R)). On the vacuum diagonal E_L=E_R=E."
+    },
+    "laboratory_gates": {
+      "three_clocked_gates_per_side": true,
+      "sender_window": [-3.15, -1.20],
+      "receiver_window": [1.15, 3.10],
+      "clock_nodes": "For each window let m be its midpoint and h its half-width. Map the nodes x=(-sqrt(3/5),0,sqrt(3/5)) to t=m+h*x, and use the weights b=(5/9,8/9,5/9) in increasing time order.",
+      "phase_tags": [0, 1, 7],
+      "weights_real": [0.05179609672131554, 0.10744133330642712, 0.14510917664915576],
+      "weights_imag": [-0.998657681272435, -0.06587399966303796, 0.3921061450718098],
+      "coupling": 0.2,
+      "gap": 0.74,
+      "pulse_angle": "a_j=0.2*h*b_j*exp(1-1/(1-x_j^2))*exp(0.74i*t_j)*w_j, with complex w_j given above.",
+      "apertures": "l(E)=I_clip(1-E/0.58)(4,4), h(E)=I_clip((E-0.72)/(1.60-0.72))(4,4). Here clip is to [0,1] and I_x is the regularized incomplete beta function.",
+      "gate": "Let D_i=a_j*l(H_i)*B_i(0.45)*h(H_i). In the laboratory qubit basis (0,1) use the self-adjoint block generator [[0,D_i*],[D_i,0]], and exponentiate with -i after conjugating by exp(i*t_j*(H_L+H_R)) into the common interaction picture. Act as identity on the other apparatus."
+    },
+    "bob_readout": {
+      "postselection": false,
+      "output": "Trace out both JT matter species, the JT length degree of freedom, and the Alice apparatus, retaining both Bob levels and both reference levels."
+    },
+    "odd_test": {
+      "right_hot_band": [3.70, 3.85],
+      "center_a": "6/109",
+      "window_width_d": "1/(2*109)",
+      "reciprocal_sigma": 3e-19
+    }
+  },
+  "finite_baseline_only": {
+    "energy_nodes": 55,
+    "primary_degree": 10,
+    "support_cap": 4,
+    "finite_squared_norm_plus_interval": [1.915573460353111e-10, 1.9155734678055527e-10],
+    "finite_squared_norm_minus_interval": [1.9755496458597177e-11, 1.975549653545495e-11],
+    "joint_output_error_sufficient": 5e-6,
+    "note": "These settings belong to the archived W comparison."
+  },
+  "provenance": {
+    "aperture_report": "research/papers/mathematics-of-hidden-information/code/results/jt-golden-radix-aperture/job-6078b0600be9/report.json",
+    "aperture_script": "jt_golden_aperture.py",
+    "finite_comparison_receipt": "jt-even-polarized-c28-degree10.json"
+  }
+}
