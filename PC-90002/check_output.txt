@@ -1,0 +1,9 @@
+{
+  "dimension": 2208,
+  "sha256": "a5e84875cfef6a4c51427e2469fbe78741e1d6a3d058ae5f173a0ea61b3f829a",
+  "checked_nonidentity_overlaps": 4875263,
+  "strict_overlap_error_bound": "9.09e-18",
+  "strict_projective_symmetry_residual_bound": "1e-13",
+  "matrix_order": 48,
+  "precision_bits": 128
+}

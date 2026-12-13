@@ -1,0 +1,60 @@
+[
+  {
+    "timestamp": "2026-12-01T10:27:35.625Z",
+    "model": "gpt-6.2-sol",
+    "tool": "exec",
+    "input": {
+      "file": "rst-stress-recovery-at-contact.md",
+      "content": "See contact-proof.md for the argument in this package."
+    },
+    "output": "Script completed\nWall time 0.0 seconds\nOutput:\n\n{}"
+  },
+  {
+    "timestamp": "2026-12-01T10:40:26.191Z",
+    "model": "claude-opus-5-5",
+    "tool": "Bash",
+    "input": {
+      "description": "Reproduce equal-density control numbers",
+      "command": "cd /private/tmp && python3 -c \"\nimport math, numpy as np\nP=109; nsp=240\ny=np.linspace(math.log(P),2*math.log(P),P+1)\nlg=np.log1p(-np.exp(-y)); nu=np.diff(lg)/np.diff(y); r=nu/(1+nu)\nlogp=lambda n: nsp*np.sum(n*np.log1p(-r)-np.log1p(-r**n))\nlogl=lambda n: np.sum(n*nsp*np.log1p(-r)+np.log1p(r**(16*n))-np.log1p(-r**(256*n)))\np2,l2,l1=logp(2),logl(2),logl(1)\nprint('rho2',2-math.exp(l2-p2),'log109 infid',(math.log(.75)+l1)/math.log(P),'infid',0.75*math.exp(l1))\nprint('vac share',math.exp(2*nsp*np.sum(np.log1p(-r))-p2))\nprint('r range',r.min(),r.max(),'nu',nu.min(),nu.max())\n# check lucas parity claim\nfrom math import comb\nbad=[k for k in range(2000) if (comb(k+239,239)%2==1)!=((k&239)==0)]\nprint('lucas mismatches',bad[:5])\n\""
+    },
+    "output": "rho2 1.2091280128631556 log109 infid -10.891149715972777 infid 6.457775985278212e-23\nvac share 0.790871987136833\nr range 8.600555908380043e-05 0.0089796960519696 nu 8.601295667622782e-05 0.009061061631327081\nlucas mismatches []",
+    "output_timestamp": "2026-12-01T10:40:26.509Z",
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T10:56:44.692Z",
+    "model": "claude-opus-5-5",
+    "tool": "Bash",
+    "input": {
+      "description": "Run replica purity ratio checks and examples",
+      "command": "cd [temporary file] && cat > replica_checks.py <<'EOF'\nimport numpy as np\nrng = np.random.default_rng(7)\nI2 = np.eye(2); X = np.array([[0, 1], [1, 0]]); Y = np.array([[0, -1j], [1j, 0]]); Z = np.diag([1., -1.])\nPAULI = (X, Y, Z)\n\ndef random_channel(dout, nk):\n    k = rng.normal(size=(nk, dout, 2)) + 1j * rng.normal(size=(nk, dout, 2))\n    w, v = np.linalg.eigh(sum(a.conj().T @ a for a in k))\n    s = v @ np.diag(w ** -0.5) @ v.conj().T\n    return lambda r: sum(a @ s @ r @ s @ a.conj().T for a in k)\n\ndef random_eb(dout, k):\n    g = [a @ a.conj().T for a in rng.normal(size=(k, 2, 2)) + 1j * rng.normal(size=(k, 2, 2))]\n    w, v = np.linalg.eigh(sum(g)); s = v @ np.diag(w ** -0.5) @ v.conj().T\n    povm = [s @ e @ s for e in g]\n    sts = []\n    for _ in range(k):\n        a = rng.normal(size=(dout, dout)) + 1j * rng.normal(size=(dout, dout)); a = a @ a.conj().T\n        sts.append(a / np.trace(a))\n    return lambda r: sum(np.trace(e @ r) * st for e, st in zip(povm, sts))\n\ndef tr(a): return float(np.real(np.trace(a)))\n\ndef stats(N):\n    rbar = N(I2 / 2); T = tr(rbar @ rbar)\n    m = [tr(N(P) @ N(P)) for P in PAULI]\n    six = [(I2 + s * P) / 2 for P in PAULI for s in (1, -1)]          # a 2-design\n    rho2 = np.mean([tr(N(r) @ N(r)) for r in six]) / T\n    eq = [(I2 + np.cos(t) * X + np.sin(t) * Y) / 2 for t in 2 * np.pi * np.arange(5) / 5]\n    rho2eq = np.mean([tr(N(r) @ N(r)) for r in eq]) / T\n    E = [np.outer(I2[i], I2[j]) for i in range(2) for j in range(2)]\n    J = 0.5 * np.block([[N(E[0]), N(E[1])], [N(E[2]), N(E[3])]])\n    return T, m, rho2, rho2eq, tr(J @ J)\n\nerr = lo = 9.0; err = 0.0; hi = 0.0\nfor _ in range(500):\n    T, m, r2, r2eq, J2 = stats(random_channel(int(rng.integers(2, 6)), int(rng.integers(1, 5))))\n    err = max(err, abs(r2 * T - T - sum(m) / 12), abs(r2 - 2 / 3 * (1 + J2 / T)),\n              abs(r2eq - 1 - (m[0] + m[1]) / (8 * T)))\n    lo, hi = min(lo, r2), max(hi, r2)\nprint(\"random channels: max identity error %.1e, rho2 range [%.4f, %.4f]\" % (err, lo, hi))\nworst = [0, 0, -1]\nfor _ in range(500):\n    T, m, r2, r2eq, J2 = stats(random_eb(int(rng.integers(1, 5)), int(rng.integers(2, 6))))\n    worst = [max(worst[0], r2), max(worst[1], r2eq), max(worst[2], J2 - T)]\nprint(\"entanglement-breaking: max rho2 %.4f, max rho2_eq %.4f, max TrJ^2-T %.1e\" % tuple(worst))\nzrec = lambda r: np.diag([r[0, 0], r[1, 1]])\nprint(\"Z record: rho2, rho2_eq =\", stats(zrec)[2:4])\n# Example A: rho2 -> 1 while fidelity -> 1.  Output C|vac> (+) C^2 (x) C^D.\nfor lam, D in ((1e-2, 1e8), (1e-3, 1e12)):\n    T = lam**2 + (1 - lam)**2 / (2 * D); pure = lam**2 + (1 - lam)**2 / D\n    print(\"A: lambda=%g D=%g  rho2=%.8f  F=%.6f\" % (lam, D, pure / T, 1 - 3 * lam / 4))\n# Example B: rho2 -> 2 while fidelity -> 1/4.  Output C^2 (+) C^D.\nfor p, D in ((1e-2, 1e8), (1e-3, 1e12)):\n    T = p**2 / 2 + (1 - p)**2 / D; pure = p**2 + (1 - p)**2 / D\n    print(\"B: p=%g D=%g  rho2=%.8f  F=%.6f\" % (p, D, pure / T, p + (1 - p) / 4))\n# Example C: lambda = 1/(n+1), D = 2 n^2 gives rho2 = 6/5 exactly.\nn = 100; lam = 1 / (n + 1); D = 2 * n * n\nT = lam**2 + (1 - lam)**2 / (2 * D); pure = lam**2 + (1 - lam)**2 / D\nprint(\"C: rho2=%.12f  F=%.6f\" % (pure / T, 1 - 3 * lam / 4))\n# Example D: paired control on a 109-bin, 240-species thermal state.\nK, N = 109, 240\ny = np.linspace(np.log(K), 2 * np.log(K), K + 1)\nlg = np.log1p(-np.exp(-y)); nu = np.diff(lg) / np.diff(y); r = nu / (1 + nu)\nlogP = lambda n: N * np.sum(n * np.log1p(-r) - np.log1p(-r**n))\nlogL = lambda n: np.sum(n * N * np.log1p(-r) + np.log1p(r**(16 * n)) - np.log1p(-r**(256 * n)))\nprint(\"D: rho2=%.7f  1-F=%.4e  vacuum share of purity=%.6f\" % (\n    2 - np.exp(logL(2) - logP(2)), 0.75 * np.exp(logL(1)), np.exp(2 * N * np.sum(np.log1p(-r)) - logP(2))))\nEOF\ntime python3 replica_checks.py"
+    },
+    "output": "random channels: max identity error 8.9e-16, rho2 range [1.0312, 2.0000]\nentanglement-breaking: max rho2 1.1362, max rho2_eq 1.1557, max TrJ^2-T -1.0e-01\nZ record: rho2, rho2_eq = (np.float64(1.3333333333333333), np.float64(1.0))\nA: lambda=0.01 D=1e+08  rho2=1.00004900  F=0.992500\nA: lambda=0.001 D=1e+12  rho2=1.00000050  F=0.999250\nB: p=0.01 D=1e+08  rho2=1.99980402  F=0.257500\nB: p=0.001 D=1e+12  rho2=1.99999800  F=0.250750\nC: rho2=1.200000000000  F=0.992574\nD: rho2=1.2091280  1-F=6.4578e-23  vacuum share of purity=0.790872\npython3 replica_checks.py  0.49s user 0.02s system 80% cpu 0.636 total",
+    "output_timestamp": "2026-12-01T10:56:45.379Z",
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T11:00:14.515Z",
+    "model": "claude-opus-5-5",
+    "tool": "Bash",
+    "input": {
+      "description": "Verify RST example numbers",
+      "command": "python3 -c \"\nimport mpmath as mp\nmp.mp.dps=30\nM=P=mp.mpf(8); u0=mp.mpf('17.2')+mp.log(mp.mpf(4)/3)\np=lambda u: -mp.log(4*(P+mp.exp(-u)))\nuE=mp.log((mp.exp(4*M)-1)/P)\nprint('u0',u0,'vc',p(u0),'uE',uE,'v-',mp.log((1-mp.exp(-4*M))/(4*P)),'v+',mp.log((mp.exp(4*M)-1)/(4*P)))\nxs=mp.findroot(lambda x: mp.tan(x/2)-x, 2.33); al=(1-mp.cos(xs))/xs\nprint('x*',xs,'alpha',al,'1/(2alpha)',1/(2*al))\nw=p(u0)-p(u0-1); print('width',w,'cost',1/(2*al)/w)\nprint('Q2 residual',M-mp.log(1+P*mp.exp(u0))/4)\n# QES via HSS (3.10) W_{-1} branch, observer at x_O^- = -P - e^{-u0}\nxO=-P-mp.exp(-u0); xQm=(M/4)*mp.lambertw(4*xO/(mp.e**4*M),-1); xQp=1/(4*(M+xQm))\nprint('vQ',mp.log(xQp),'u0-ln(4/3)',u0-mp.log(mp.mpf(4)/3))\nprint('large-M Page time 4M/3',4*M/3)\n\""
+    },
+    "output": "u0 17.487682072451780927439219006 vc -3.46573590597737747284704207011 uE 29.9205584583201514075827545414 v- -3.46573590279973921125170970155 v+ 28.5342640972002607887482902985\nx* 2.33112237041442261366783595592 alpha 0.724611353776708475738990453526 1/(2alpha) 0.690025069844650474002815001604\nwidth 0.00000000546009981933949451111874981177 cost 126375907.524731380201259647712\nQ2 residual 3.1082190956726830546370507917\nvQ 17.2000000014122893005875424761 u0-ln(4/3) 17.2\nlarge-M Page time 4M/3 10.6666666666666666666666666667",
+    "output_timestamp": "2026-12-01T11:00:15.021Z",
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T11:10:49.549Z",
+    "model": "claude-opus-5-5",
+    "tool": "Write",
+    "input": {
+      "file": "semiclassical-information-loss-in-evaporating-rst.md",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "File created successfully at: ./jacobs-notebook/quantum/solved/semiclassical-information-loss-in-evaporating-rst.md (file state is current in your context — no need to Read it back)",
+    "output_timestamp": "2026-12-01T11:10:49.568Z",
+    "recorded_tool_error": false
+  }
+]

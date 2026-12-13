@@ -1,0 +1,3 @@
+# Work log
+
+We projected into the fixed space of the Fibonacci antiunitary and minimized the sum of squared residuals of the full displacement-overlap conditions. The archived double-precision run found two hits in 700 restarts. It retained one 2208-row vector with SHA-256 `a5e84875cfef6a4c51427e2469fbe78741e1d6a3d058ae5f173a0ea61b3f829a`. The original and fresh Arb runs agreed at $9.089818973418123\times10^{-18}$ for the maximum overlap residual when reported as a floating-point number. The packaged verifier compares the enclosing balls directly to the published threshold and adds an interval check of the projective symmetry residual.

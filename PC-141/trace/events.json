@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Edit",
+    "input": {
+      "file": "checks.py",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "The file ./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py has been updated successfully. (file state is current in your context — no need to Read it back)",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Bash",
+    "input": {
+      "description": "Run YM float checks (under a minute)",
+      "command": "cd [temporary file] && sed -i '' 's/^import mpmath as mp$//' ./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py && time timeout 60 python3 -I ./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py"
+    },
+    "output": "Exit code 1\nA (c=beta/2): lambda(1/109) closed 78.987340 root 179.080751 gap 4.369288\nA'' (c=beta/4): lambda(1/109) closed 179.080751 root 384.669444 gap 5.187837\nlambda''(b) = lambda_A(b/2) at b=0.1: 3.037536240115497 3.037536240115497\nTraceback (most recent call last):\n  File \"./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py\", line 30, in <module>\n    print(\"golden coupling for A'':\", 4 / (15 + 2 * 5 ** .5), \"lambda'' there:\", lam_closed(4 / (15 + 2 * 5 ** .5), 0.25), phi ** 2)\n  File \"./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py\", line 18, in lam_closed\n    return ((w + math.sqrt(w * w - 4)) / 2) ** 2\nValueError: math domain error\ntimeout 60 python3 -I   0.19s user 0.07s system 46% cpu 0.554 total",
+    "output_timestamp": null,
+    "recorded_tool_error": true
+  },
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Bash",
+    "input": {
+      "description": "Adjust Lemma 2 range and run YM checks",
+      "command": "cd ./jacobs-notebook/quantum/solved && sed -i '' 's/range(-300, 131)/range(-150, 131)/; s/Lemma 2 on \\[1e-6, 400\\]/Lemma 2 on [1e-3, 400]/' checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py && sed -i '' 's/on \\$\\\\kappa\\\\in\\[10^{-6},400\\]\\$/on $\\\\kappa\\\\in[10^{-3},400]$ (for smaller $\\\\kappa$ the difference $\\\\kappa^3\\/192$ is below double precision)/' strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md && rtk proxy rg -n \"10\\^\\{-3\\}\" strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md; cd checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills && timeout 60 python3 -u -I checks.py 2>&1 | head -30"
+    },
+    "output": "229:| Lemma 2 | `scipy.special.ive` ratio on $\\kappa\\in[10^{-3},400]$ (for smaller $\\kappa$ the difference $\\kappa^3/192$ is below double precision) | $\\min(A-L)>0$, $A<\\kappa/4$ | float check |\nA (c=beta/2): lambda(1/109) closed 179.080751 root 179.080751 gap 5.187837\nA'' (c=beta/4): lambda(1/109) closed 384.669444 root 384.669444 gap 5.952384\nlambda''(b) = lambda_A(b/2) at b=0.1: 18.811311770515914 18.811311770515914\ngolden coupling for A'': 0.20542173746342285 lambda'' there: 2.618033988749896 2.618033988749895\nLemma 2 on [1e-3, 400]: min(A-L) > 0: True  A < kappa/4: True\nkappa=0.3000: T1 three ways 0.165425281775 0.165425281775 0.165425281775; A/kappa=0.249067741989 S2/(2S1)=0.249067741989\nkappa=1.3333: T1 three ways 0.144968048925 0.144968048925 0.144968048925; A/kappa=0.233321418292 S2/(2S1)=0.233321418292\nkappa=2.0000: T1 three ways 0.124338053656 0.124338053656 0.124338053656; A/kappa=0.216563713361 S2/(2S1)=0.216563713361\nkappa=1.3333: max |d_r Phi + (A/kappa) e^(kappa t)| on r=1: 2.22e-16\nkappa=2.0000: max |d_r Phi + (A/kappa) e^(kappa t)| on r=1: 4.44e-16\nkappa=1.3333: max |Lap Phi + e^(kappa x1)| at 3 interior points (FD h=1e-3): 2.1e-07\nkappa=2.0000: max |Lap Phi + e^(kappa x1)| at 3 interior points (FD h=1e-3): 7.7e-07\nkappa=0.3000: E_B Y1 -0.0248137923 vs E_B x1 - A -0.0248137923 vs -(Vperp-Vpar)/A -0.0248137923\n   g=x1^2: E_B<grad g,Y> -0.0845722795 vs E_B g - E_S g -0.0845722795\n   T1 0.165425  E_B|Y|^2 0.041703  q 0.123722  float grid sup|Y|^2 0.062658\nkappa=1.3333: E_B Y1 -0.0966453660 vs E_B x1 - A -0.0966453660 vs -(Vperp-Vpar)/A -0.0966453660\n   g=x1^2: E_B<grad g,Y> -0.1042227143 vs E_B g - E_S g -0.1042227143\n   T1 0.144968  E_B|Y|^2 0.041594  q 0.103374  float grid sup|Y|^2 0.066154\nkappa=2.0000: E_B Y1 -0.1243380537 vs E_B x1 - A -0.1243380537 vs -(Vperp-Vpar)/A -0.1243380537\n   g=x1^2: E_B<grad g,Y> -0.1222822926 vs E_B g - E_S g -0.1222822926\n   T1 0.124338  E_B|Y|^2 0.040126  q 0.084212  float grid sup|Y|^2 0.072497\n[This command modified 2 files you've previously read: checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py, strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md. Call Read before editing.]",
+    "output_timestamp": "2026-12-01T21:06:53.306Z",
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Edit",
+    "input": {
+      "file": "a-spin-two-edge-forces-a-mass-gap.md",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "The file ./jacobs-notebook/quantum/solved/a-spin-two-edge-forces-a-mass-gap.md has been updated successfully. (file state is current in your context — no need to Read it back)",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Edit",
+    "input": {
+      "file": "a-spin-two-edge-forces-a-mass-gap.md",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "The file ./jacobs-notebook/quantum/solved/a-spin-two-edge-forces-a-mass-gap.md has been updated successfully. (file state is current in your context — no need to Read it back)",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": null,
+    "model": null,
+    "tool": "Edit",
+    "input": {
+      "file": "a-spin-two-edge-forces-a-mass-gap.md",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "The file ./jacobs-notebook/quantum/solved/a-spin-two-edge-forces-a-mass-gap.md has been updated successfully. (file state is current in your context — no need to Read it back)",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T12:24:38.572Z",
+    "model": "claude-opus-5-5",
+    "tool": "Bash",
+    "input": {
+      "description": "Run spin-two mpmath and interval listing",
+      "command": "cd [temporary file] && ls a-spin-two-edge-forces-a-mass-gap/ && cd a-spin-two-edge-forces-a-mass-gap && time timeout 60 python3 -I block0.py"
+    },
+    "output": "block0.py  516B\n1.58868312322565195578426663405 0.252846772068033182199863702101\n-1.73552069175722869595953384305e-19\n[1.5986394104313281760522419810829851, 1.5986394104313281760522419810829851] [1.5714285714285714285714285714286559, 1.5714285714285714285714285714286559]\ntimeout 60 python3 -I block0.py  0.42s user 0.02s system 79% cpu 0.553 total",
+    "output_timestamp": "2026-12-01T12:24:39.205Z",
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T12:27:22.238Z",
+    "model": "claude-opus-5-5",
+    "tool": "Edit",
+    "input": {
+      "file": "a-spin-two-edge-forces-a-mass-gap.md",
+      "content": "See the accompanying proof or check."
+    },
+    "output": "The file ./jacobs-notebook/quantum/solved/a-spin-two-edge-forces-a-mass-gap.md has been updated successfully. (file state is current in your context — no need to Read it back)",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  },
+  {
+    "timestamp": "2026-12-01T20:56:58.836Z",
+    "model": "claude-opus-5-5",
+    "tool": "Bash",
+    "input": {
+      "description": "Rerun YM checks with fixed quadrature",
+      "command": "F=./jacobs-notebook/quantum/solved/checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py; sed -i '' 's/^from scipy import integrate, optimize, special$/from scipy import optimize, special/' $F; time timeout 60 python3 -u -I $F"
+    },
+    "output": "A (c=beta/2): lambda(1/109) closed 179.080751 root 179.080751 gap 5.187837\nA'' (c=beta/4): lambda(1/109) closed 384.669444 root 384.669444 gap 5.952384\nlambda''(b) = lambda_A(b/2) at b=0.1: 18.811311770515914 18.811311770515914\ngolden coupling for A'': 0.20542173746342285 lambda'' there: 2.618033988749896 2.618033988749895\nkappa=0.3000: T1 three ways 0.165425281775 0.165425281775 0.165425281775; A/kappa=0.249067741989 S2/(2S1)=0.249067741989\nkappa=1.3333: T1 three ways 0.144968048925 0.144968048925 0.144968048925; A/kappa=0.233321418292 S2/(2S1)=0.233321418292\nkappa=2.0000: T1 three ways 0.124338053656 0.124338053656 0.124338053656; A/kappa=0.216563713361 S2/(2S1)=0.216563713361\nkappa=1.3333: max |d_r Phi + (A/kappa) e^(kappa t)| on r=1: 2.22e-16\nkappa=2.0000: max |d_r Phi + (A/kappa) e^(kappa t)| on r=1: 4.44e-16\nkappa=1.3333: max |Lap Phi + e^(kappa x1)| at 3 interior points (FD h=1e-3): 2.1e-07\nkappa=2.0000: max |Lap Phi + e^(kappa x1)| at 3 interior points (FD h=1e-3): 7.7e-07\nkappa=0.3000: E_B Y1 -0.0275350235 vs E_B x1 - A -0.0082985551 vs -(Vperp-Vpar)/A -0.0248137923\n   g=x1^2: E_B<grad g,Y> -0.1126202123 vs E_B g - E_S g -0.1127596420\n   T1 0.165425  E_B|Y|^2 0.041690  q 0.123736  float grid sup|Y|^2 0.062658\nkappa=1.3333: E_B Y1 -0.1052466597 vs E_B x1 - A -0.0322504939 vs -(Vperp-Vpar)/A -0.0966453660\n   g=x1^2: E_B<grad g,Y> -0.1363264160 vs E_B g - E_S g -0.1375857446\n   T1 0.144968  E_B|Y|^2 0.041226  q 0.103742  float grid sup|Y|^2 0.066154\nkappa=2.0000: E_B Y1 -0.1327995600 vs E_B x1 - A -0.0415767221 vs -(Vperp-Vpar)/A -0.1243380537\n   g=x1^2: E_B<grad g,Y> -0.1561165069 vs E_B g - E_S g -0.1567684228\n   T1 0.124338  E_B|Y|^2 0.039223  q 0.085115  float grid sup|Y|^2 0.072497\ntimeout 60 python3 -u -I $F  34.11s user 0.09s system 99% cpu 34.468 total\n[This command modified 1 file you've previously read: checks/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills/checks.py. Call Read before editing.]",
+    "output_timestamp": null,
+    "recorded_tool_error": false
+  }
+]
