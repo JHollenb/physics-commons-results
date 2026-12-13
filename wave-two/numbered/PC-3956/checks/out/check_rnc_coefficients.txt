@@ -1,0 +1,11 @@
+metric and Christoffels built 1.3 s
+exponential map built 9.6 s
+RNC metric built 20.7 s
+curvature at origin 35.0 s
+degree 2 in y: 33 equations, solution [{a2: -1/3}]
+degree 3 in y: 69 equations, solution [{a3: -1/6}]
+degree 4 in y: 114 equations, solution [{a4: 2/45, b4: -1/20}]
+solution of the over-determined system: [{a2: -1/3, a3: -1/6, a4: 2/45, b4: -1/20}]
+equations: 216  nonzero residuals after substitution: 0
+quartic structures nonzero: True True
+PASS  time 35.7 s

@@ -1,0 +1,4 @@
+trial 0: boundary 0, jacobian 0, (control: lower cone alone -68*pi/105)
+trial 1: boundary 0, jacobian 0, (control: lower cone alone -29*pi/1134)
+trial 2: boundary 0, jacobian 0, (control: lower cone alone 1697*pi/3780)
+PASS  time 8.6 s

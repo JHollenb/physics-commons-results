@@ -1,0 +1,27 @@
+PC-3956 local verification record
+
+New count-observable check:
+[PASS] corrected Weyl coefficients and W/I decomposition
+[PASS] Poisson Chernoff Hellinger lower bound
+[PASS] conditional RMSE and confidence-radius formulas
+    mu=335192.22 sigma=1.0798126 rmse=1.0799311
+    delta=0.05 radius=2.9512836
+[PASS] overlapping tagged-diamond symmetric-difference variance
+    sd_delta_W=5921.0279 (bias remains deterministic O(ell^2))
+
+Copied volume-correction audit (recorded run):
+check_rnc_coefficients PASS 36s
+check_weyl_algebra PASS 1s
+check_boundary PASS 9s
+check_jacobian_wang77 PASS 4s
+check_parity_cubic PASS 9s
+check_volume_generic PASS 40s
+check_planewave_rnc PASS 1s
+check_planewave_exact PASS 10s
+check_schwarzschild PASS 28s
+check_wang_general_d PASS 1s
+check_general_d5 PASS 76s
+check_ricci_order PASS 24s
+
+The full recorded outputs are preserved under checks/out/. The new check is
+standalone and does not claim an end-to-end Poisson realization.

@@ -1,0 +1,8 @@
+d=4 cross-check acd vs acd_d: 4633/6480 4633/6480 True 10.3 s
+d=5 trial 0: E^2=140425/72 H^2=15167/3 D^2=167641/9
+   computed 2726411/41472  (pieces {'V2': 0, 'boundary': 1221149/18144, 'corner': 0, 'jacobian': -151169/96768, 'total4': 2726411/41472})
+   corrected formula 2726411/41472  equal: True;   Wang Eq.79 598254127/7838208 42.7 s
+d=5 trial 1: E^2=246613/72 H^2=169375/12 D^2=599597/18
+   computed 15739373/124416  (pieces {'V2': 0, 'boundary': 5832653/45360, 'corner': 0, 'jacobian': -9056633/4354560, 'total4': 15739373/124416})
+   corrected formula 15739373/124416  equal: True;   Wang Eq.79 1224361345/7838208 75.8 s
+PASS  time 75.8 s

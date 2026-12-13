@@ -1,0 +1,27 @@
+PC-2467 local verification record
+
+Finite-spin response receipts:
+- 220 and 221 direct contours: archived response records; 221 contour
+  differences 4.3921e-05 (even) and 1.5847e-04 (odd).
+- 440 direct contours: J2 difference 2.48e-09 and J4 difference 3.36e-07
+  in the recorded parity replay.
+- Sampled exterior linearized-vacuum Ricci residual: <1.6e-14 relative to
+  local metric amplitude.
+- Continued stationary/source residuals in the 440 replay:
+  5.10e-09 (J2), 7.66e-08 (J4).
+- Rigid-rotation control: -m=-4 recovered within 3e-13.
+
+Mass/spin-free response matrix at chi=0.676:
+  220+221 response-column sine  = 0.0612645808
+  220+221 smaller singular value = 0.0380873655
+  220+221+440 response-column sine = 0.6340518232
+  220+221+440 smaller singular value = 4.5829179846
+
+High-spin J2 comparator:
+  chi=0.3 direct-vs-raw norms: 1.23e-05 (even), 3.76e-05 (odd)
+  chi=0.676 direct-vs-polynomial-fit norms: 0.5485 (even), 0.6179 (odd)
+  chi=0.676 direct-vs-raw-table norms: 1.7105 (even), 3.9016 (odd)
+
+The full source scripts and JSON receipts are under checks/, results/ and
+artifacts/. The conditional strain replay depends on public GWOSC/LVK inputs
+and its archived environment; no raw HDF5 data are bundled here.

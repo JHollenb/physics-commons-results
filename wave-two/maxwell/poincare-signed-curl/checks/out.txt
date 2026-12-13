@@ -1,0 +1,21 @@
+# Reproduction output: signed curl, bounce return, and phase read
+
+Command:
+
+```text
+python3 -B jacobs-notebook/math/checks/maxwell-poincare-spectrum/check.py
+```
+
+Exit status: 0. Exact output:
+
+```text
+trivial: signed frequencies and multiplicities (-2, 3, 12, 11), eta = -361/180
+defining adjoint: signed frequencies and multiplicities (-4, 5, 2, 1), eta = -23/20
+conjugate adjoint: signed frequencies and multiplicities (-8, 9, 6, 5), eta = 9/20
+cyclic control: signed frequencies and multiplicities (-2, 3, 2, 1), eta = -7021/180
+conformal duration, integer-mode return, and phase contrast verified
+```
+
+The script uses exact SymPy arithmetic for the character average, invariant generating function,
+eta values, conformal-time integral, integer-mode phase, and two-reference energy contrast. It is
+not a noise or finite-window checker; that missing layer is the proposed open work.

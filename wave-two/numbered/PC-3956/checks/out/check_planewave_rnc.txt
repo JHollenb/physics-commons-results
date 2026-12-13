@@ -1,0 +1,4 @@
+E^2 = 1/2  B^2 = 1/2  E.B = 0
+pieces: {'V2': 0, 'boundary': 29/1800, 'corner': 0, 'jacobian': -1/4200, 'total4': 1/63}
+total (l=1): 1/63   corrected formula 17E^2/630 + B^2/210 = 1/63   Wang Eq.79 = 86/4725
+PASS  time 1.0 s

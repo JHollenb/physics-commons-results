@@ -1,0 +1,21 @@
+pure E: E^2=355/24 B^2=0
+   e2 = E_nn/6 on both cones: True
+   <e4+e2^2>(u) lower cone: 71*(6*u**2 + 20*u + 5)/12960
+   <e4+e2^2>(u) upper cone: 71*(6*u**2 + 20*u + 5)/12960
+   <a4+a2^2>(u) from Wang Eq.74: 71*(6*u**2 + 20*u + 5)/12960   equal to ours: True
+   boundary volume term: 355/864   E^2/36 + B^2/225 = 355/864
+pure B: E^2=0 B^2=653/27
+   e2 = E_nn/6 on both cones: True
+   <e4+e2^2>(u) lower cone: 653*u**2/12150
+   <e4+e2^2>(u) upper cone: 653*u**2/12150
+   <a4+a2^2>(u) from Wang Eq.74: 653*u**2/12150   equal to ours: True
+   boundary volume term: 653/6075   E^2/36 + B^2/225 = 653/6075
+generic: E^2=74/9 B^2=313/72
+   e2 = E_nn/6 on both cones: True
+   <e4+e2^2>(u) lower cone: (543*u**2 + 1184*u + 296)/19440
+   <e4+e2^2>(u) upper cone: (543*u**2 + 1184*u + 296)/19440
+   <a4+a2^2>(u) from Wang Eq.74: (543*u**2 + 1184*u + 296)/19440   equal to ours: True
+   boundary volume term: 4013/16200   E^2/36 + B^2/225 = 4013/16200
+closed form: <e4 + e2^2>(u) = E^2 ( u**2/450 + u/135 + 1/540 ) + B^2 ( u**2/450 )
+   holds on generic sample: True
+PASS  time 9.0 s

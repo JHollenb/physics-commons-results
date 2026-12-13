@@ -1,0 +1,39 @@
+{
+  "scope": "original compact port 30 on the fixed BTZ geometry, full continuous time, all meters, continuum field",
+  "arithmetic_model": "archived binary64 dot product and four-ulp elementary evaluations; audited extended phases",
+  "compared_archive_discretization": {
+    "meters": 65,
+    "field_limit": 6400,
+    "steps": 2048
+  },
+  "receipt": 0.8212406598149609,
+  "bell_overlap": 0.8194086082578136,
+  "archive_signed_rate_interval": [
+    0.5710228780652243,
+    0.5710228780652246
+  ],
+  "signed_rate_center_lower_bits": 0.5709699999999999,
+  "full_lattice_row_error_against_16384_upper": 0.0009088875776286679,
+  "extra_time_charges": {
+    "at_2048": 0.00025998427194862567,
+    "at_16384": 0.0000034441556556599583
+  },
+  "numeric_reference_allowance": 0.00001,
+  "row_error_upper": 0.0011723160052329535,
+  "target_row_error": 0.00197,
+  "lipschitz_coefficient_upper": 252,
+  "row_rate_charge_upper_bits": 0.2954236333187043,
+  "collector_bracket_error_upper": 1e-8,
+  "collector_normalization_charge_upper_bits": 0.007600000000000001,
+  "source_cutoff_norm_upper": 8.706923756605568e-22,
+  "source_cutoff_charge_upper_bits": 1e-10,
+  "continuum_mesh_charge_upper_bits": 0.063,
+  "continuum_signed_rate_lower_bits": 0.2049463665812957,
+  "custody": {
+    "continuous_sha256": "3c9ae29aedd6839460a030e183dc9a63321f1e2992db2e8281036c1d6510e276",
+    "arithmetic_sha256": "1cefe6dfbdd783ddab5fdbb2d99a069d21331022d65b16135d12c747e766ce0f",
+    "center_sha256": "0925d399c5264a2975fd27ec7ea1e3076c7e682e0915f56c1b154c5337ae8679",
+    "archive_sha256": "a3f6f989cf4a4f20efab3f602a26d4c1bab627d010405c53e5774f7effe0b66c",
+    "code_sha256": "331452afe94c868c0c417693c090435e71621c4465cb456eee9ef5556e4cf2d8"
+  }
+}

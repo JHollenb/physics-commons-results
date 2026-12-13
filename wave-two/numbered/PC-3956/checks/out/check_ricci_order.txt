@@ -1,0 +1,8 @@
+trial 0: Ric(u,u)=4 R=-45  volume 23/15  waist 5/2
+trial 1: Ric(u,u)=39 R=-43  volume 277/45  waist 43/18
+trial 2: Ric(u,u)=-91/2 R=30  volume -101/15  waist -5/3
+volume: l^2 [ 2/15 Ric(u,u) + -1/45 R ],  held-out residual 0;  Gibbons-Solodukhin (tau=2l): 2/15 Ric(u,u) + -1/45 R
+waist area: l^2 [ 0 Ric(u,u) + -1/18 R ],  held-out residual 0;  Gibbons-Solodukhin (tau=2l): 0 Ric(u,u) + -1/18 R
+beta = 3/5: rank(9 volumes) = 9, rank(9 volumes + waist area) = 10; kernel Ric ~ [1, -83/3, -83/3, -83/3] (diagonal, off-diagonal zero: True); Q = Ric + (R/6) g on kernel ~ [-9/25, 1, 1, 1]; R on kernel = -84
+beta = sqrt(5)/3: rank(9 volumes) = 9, rank(9 volumes + waist area) = 10; kernel Ric ~ [1, -29/9, -29/9, -29/9] (diagonal, off-diagonal zero: True); Q = Ric + (R/6) g on kernel ~ [-5/9, 1, 1, 1]; R on kernel = -32/3
+PASS  time 23.0 s

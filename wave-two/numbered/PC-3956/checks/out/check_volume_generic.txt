@@ -1,0 +1,11 @@
+sample 0: E^2=355/24 B^2=0 E.B=0  pieces={'boundary': 355/864, 'corner': 0, 'jacobian': -71/6048, 'total4': 1207/3024}
+sample 1: E^2=0 B^2=313/72 E.B=0  pieces={'boundary': 313/16200, 'corner': 0, 'jacobian': 313/226800, 'total4': 313/15120}
+sample 2: E^2=1793/72 B^2=1223/108 E.B=865/72  pieces={'boundary': 144259/194400, 'corner': 0, 'jacobian': -22003/1360800, 'total4': 32927/45360}
+sample 3: E^2=3679/216 B^2=3151/216 E.B=-346/27  pieces={'boundary': 104579/194400, 'corner': 0, 'jacobian': -4031/453600, 'total4': 17999/34020}
+sample 4: E^2=7099/216 B^2=6385/216 E.B=385/216  pieces={'boundary': 40603/38880, 'corner': 0, 'jacobian': -101/6048, 'total4': 69919/68040}
+sample 5: E^2=517/72 B^2=613/72 E.B=-19/6  pieces={'boundary': 15377/64800, 'corner': 0, 'jacobian': -151/50400, 'total4': 2657/11340}
+boundary : alpha(E^2) = 1/36,  beta(B^2) = 1/225,  gamma(E.B) = 0,  residuals on 3 held-out samples = [0, 0, 0]
+corner   : alpha(E^2) = 0,  beta(B^2) = 0,  gamma(E.B) = 0,  residuals on 3 held-out samples = [0, 0, 0]
+jacobian : alpha(E^2) = -1/1260,  beta(B^2) = 1/3150,  gamma(E.B) = 0,  residuals on 3 held-out samples = [0, 0, 0]
+total4   : alpha(E^2) = 17/630,  beta(B^2) = 1/210,  gamma(E.B) = 0,  residuals on 3 held-out samples = [0, 0, 0]
+V/V_flat = 1 + l^4 (17 E^2/630 + B^2/210): PASS  time 39.2 s

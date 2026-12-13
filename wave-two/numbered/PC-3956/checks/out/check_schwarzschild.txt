@@ -1,0 +1,18 @@
+ddR done 3.4724600315093994
+static E2 352947/536870912 B2 0  6/r^6= 352947/536870912  Ricci(ddR)= 0  Ricci-identity: number of mismatched components = 0
+  with ddR : {'V2': 0, 'boundary': 117649/6442450944, 'corner': 0, 'jacobian': -16807/32212254720, 'total4': 285719/16106127360}
+  without  : {'V2': 0, 'boundary': 117649/6442450944, 'corner': 0, 'jacobian': -16807/32212254720, 'total4': 285719/16106127360}
+boost_v=3/5 E2 328593657/137438953472 B2 238239225/137438953472  6/r^6= 352947/536870912  Ricci(ddR)= 0  Ricci-identity: number of mismatched components = 0
+  with ddR : {'V2': 0, 'boundary': 122237311/1649267441664, 'corner': 0, 'jacobian': -11109427/8246337208320, 'total4': 75009641/1030792151040}
+  without  : {'V2': 0, 'boundary': 122237311/1649267441664, 'corner': 0, 'jacobian': -11109427/8246337208320, 'total4': 75009641/1030792151040}
+total4 with ddR alpha= 17/630  beta= 1/210  alpha+beta= 2/63
+total4 without ddR alpha= 17/630  beta= 1/210  alpha+beta= 2/63
+boundary with ddR alpha= 1/36  beta= 1/225  alpha+beta= 29/900
+boundary without ddR alpha= 1/36  beta= 1/225  alpha+beta= 29/900
+static frame: (V/V_flat - 1)/l^4 = 285719/16106127360  = 17/630 E^2 : True   i.e. 17 M^2/(105 r^6) : True
+Wang Eq. 79 would give 254 M^2/(1575 r^6): ratio corrected/Wang = 255/254
+volume from the nabla nabla R term alone (static frame): 0    random array in the same slot: 5603/42000
+tangential boost v (units M^2/r^6): E^2 = 6*(v**2 - v + 1)*(v**2 + v + 1)/((v - 1)**2*(v + 1)**2) , B^2 = 18*v**2/((v - 1)**2*(v + 1)**2)
+   (V/V_flat - 1)/l^4 = M^2/r^6 * (17*v**4 + 26*v**2 + 17)/(105*(v - 1)**2*(v + 1)**2)   [= (17 + 26 v^2 + 17 v^4)/(105 (1 - v^2)^2)]: True
+   agrees with the full v = 3/5 computation above: True
+PASS  time 26.8 s

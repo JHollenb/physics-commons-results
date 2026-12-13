@@ -1,0 +1,90 @@
+{
+  "processed_cells": 205,
+  "total_cells": 205,
+  "row_bounds": [
+    0.0007608683392091541,
+    0.0004376837053661896
+  ],
+  "frobenius_bound": 0.0008777742622986697,
+  "terms": {
+    "initial_collector": [
+      3.6961294947140857e-06,
+      1.2324876128311304e-05
+    ],
+    "retained_defect": [
+      2.4166550634174588e-09,
+      1.300514547887013e-09
+    ],
+    "finite_omitted": [
+      0.00043273385439693794,
+      0.0002255119900262266
+    ],
+    "far_omitted": [
+      0.0003174054649381307,
+      0.00019210843527444832
+    ],
+    "ellipse_interpolation": [
+      1.3285171374049997e-12,
+      1.5062891401471342e-12
+    ],
+    "arithmetic": [
+      4.6600728506012565e-07,
+      2.67310290379869e-07
+    ],
+    "kernel_allowance": [
+      6.432012018274173e-06,
+      7.319180478674228e-06
+    ],
+    "time_cell_jumps": [
+      1.3243850422680756e-07,
+      1.5059448822053316e-07
+    ],
+    "endpoint_caps": [
+      1.4588229745088695e-11,
+      1.6659091731082087e-11
+    ]
+  },
+  "retained_defect_unweighted": [
+    7.601264005849863e-14,
+    8.916561457473763e-14
+  ],
+  "max_rms_row_norm": [
+    1.1403343329909255,
+    1.5180698906563819
+  ],
+  "assumed_kernel_norm_error_per_switch": 5e-10,
+  "assumed_per_row_finite_collector_error": 3e-12,
+  "complete": true,
+  "scope": "conditional on stated numerical allowances and a complete row trajectory",
+  "measured_reference_difference": [
+    6.1269049649622035e-06,
+    3.105627694108533e-05
+  ],
+  "conditional_frobenius_including_reference_difference": 0.0008988875767297803,
+  "settings": {
+    "results": "results",
+    "field": 32000,
+    "outer": 48000,
+    "step": "0.0018",
+    "nodes": 58,
+    "degree": 18,
+    "rho": 3,
+    "iterations": 9,
+    "gold_power": 3,
+    "max_cells": null,
+    "workers": 5,
+    "kernel_error": 5e-10,
+    "collector_allowance": 3e-12,
+    "boundary": "port30-collector-from-32000.json",
+    "reference_steps": 16384
+  },
+  "code_sha256": "d16c89ddb8b5c6c97579c8e4a15d4c29ccc173208fc025b8521eccf88133b9e8",
+  "mrun": {
+    "job_id": "job-5f6fc8568d53",
+    "host": "beast",
+    "elapsed_seconds": 504.43,
+    "observed_peak_rss_mb": 937.7,
+    "device": "CPU",
+    "threads": 5
+  }
+}

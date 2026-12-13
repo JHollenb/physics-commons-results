@@ -1,0 +1,16 @@
+trial 0: E^2=473/27 B^2=0
+   ours == Eq.76 pointwise: True; t^4 parts agree: True; r^4 parts agree: True; odd-t parts average to [0, 0]
+   Eq.76 t^2r^2 coefficient == -(1/180) Q_ij n n: True;  tr Q = 0 (3H^2 = 0, 6B^2 = 0)
+   traces of Wang Eq.77 bracket terms [E.D, sym HH, EE] = [946/27, 0, 946/27]  (2E^2 = 946/27);  total = 1892/27
+   Jacobian volume term: Eq.76 -> -473/34020 (-E^2/1260 + B^2/3150 = -473/34020);  Eq.77 -> -8041/510300 (-17E^2/18900 + B^2/2100 = -8041/510300)
+trial 1: E^2=0 B^2=977/72
+   ours == Eq.76 pointwise: True; t^4 parts agree: True; r^4 parts agree: True; odd-t parts average to [0, 0]
+   Eq.76 t^2r^2 coefficient == -(1/180) Q_ij n n: True;  tr Q = 977/12 (3H^2 = 977/12, 6B^2 = 977/12)
+   traces of Wang Eq.77 bracket terms [E.D, sym HH, EE] = [0, 0, 0]  (2E^2 = 0);  total = 0
+   Jacobian volume term: Eq.76 -> 977/226800 (-E^2/1260 + B^2/3150 = 977/226800);  Eq.77 -> 977/151200 (-17E^2/18900 + B^2/2100 = 977/151200)
+trial 2: E^2=3403/216 B^2=523/36
+   ours == Eq.76 pointwise: True; t^4 parts agree: True; r^4 parts agree: True; odd-t parts average to [0, 0]
+   Eq.76 t^2r^2 coefficient == -(1/180) Q_ij n n: True;  tr Q = 523/6 (3H^2 = 523/6, 6B^2 = 523/6)
+   traces of Wang Eq.77 bracket terms [E.D, sym HH, EE] = [3403/108, 0, 3403/108]  (2E^2 = 3403/108);  total = 3403/54
+   Jacobian volume term: Eq.76 -> -10739/1360800 (-E^2/1260 + B^2/3150 = -10739/1360800);  Eq.77 -> -29609/4082400 (-17E^2/18900 + B^2/2100 = -29609/4082400)
+PASS  time 3.6 s

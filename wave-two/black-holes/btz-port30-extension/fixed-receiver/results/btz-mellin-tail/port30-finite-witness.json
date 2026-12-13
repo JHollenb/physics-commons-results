@@ -1,0 +1,29 @@
+{
+  "scope": "archive port 30 using the frozen 2048-step base",
+  "covariance": [
+    [
+      0.5021779471655297,
+      0.01487074952202825
+    ],
+    [
+      0.01487074952202825,
+      0.5123350680150722
+    ]
+  ],
+  "transfer": [
+    [
+      0.9003242557234309,
+      -0.05804034024626426
+    ],
+    [
+      0.05985366031887936,
+      0.9313677248651865
+    ]
+  ],
+  "receipt": 0.8212406598149615,
+  "bell_overlap": 0.8194086082578145,
+  "finite_center_entry_allowance": 5e-7,
+  "interval_rate_lower_bits": 0.5709776691918215,
+  "native_generator_sha256": "49e8ea51d17e2686b06c221b36a213d59ae990556d750298321af7104c8e1fe5",
+  "archive_sha256": "a3f6f989cf4a4f20efab3f602a26d4c1bab627d010405c53e5774f7effe0b66c"
+}

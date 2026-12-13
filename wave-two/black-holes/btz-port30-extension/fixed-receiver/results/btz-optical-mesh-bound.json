@@ -1,0 +1,46 @@
+{
+  "scope": "fixed-geometry compact optics, infinite field midpoint lattice at matched time and meter evolution",
+  "field_mesh_step": "25/6",
+  "rational_archive_support_hull": [
+    0.2171427797313025,
+    0.2715
+  ],
+  "common_enclosing_interval": [
+    0.217,
+    0.272
+  ],
+  "bound": {
+    "field_gram_relative_error_upper": 0.0011614676675989182,
+    "packet_transfer_relative_error_upper": 6.0749134419756e-10,
+    "signed_choice_characteristic_matrix_error_upper": 0.0016882064393042302,
+    "signed_choice_weyl_weight_upper": 36.718437060682,
+    "signed_rate_charge_bits_upper": 0.061988301887030445,
+    "frozen_margin_after_mesh_charge_if_other_errors_zero_bits_lower": 0.10850000000000001
+  },
+  "exact_collector_normalization_at_6400": {
+    "bracket_lower_bounds_relative_to_coefficient_1_norms": [
+      0.27471216065345605,
+      0.3712916812405396,
+      0.3682355746565756
+    ],
+    "bare_commutator_relative_tail_upper": 6.936120191171058e-05,
+    "signed_rate_charge_bits_upper": 0.0074999717647031144
+  },
+  "independent_compact_current_control": {
+    "test_widths": [
+      0.006,
+      0.008
+    ],
+    "test_center_separation": 0.004,
+    "sharp_cutoff": 80000,
+    "continuous_one_particle_pair_real_imag": [
+      -5819.076029147135,
+      14798.437691083715
+    ],
+    "midpoint_one_particle_pair_real_imag": [
+      -5818.96089593332,
+      14798.437691083718
+    ]
+  },
+  "finite_hard_cutoff_and_time_charges": null
+}

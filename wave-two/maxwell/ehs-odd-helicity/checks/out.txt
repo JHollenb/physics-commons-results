@@ -1,0 +1,42 @@
+# Reproduction output: EHS table correction and odd-helicity exchange
+
+Commands:
+
+python3 -B research/papers/one-particle-reducible-constant-field/checks/check_ehs_tables.py
+python3 -B research/papers/one-particle-reducible-constant-field/checks/check_amplitude.py
+
+Both exited 0 and ended with ALL PASS.
+
+The exact-rational EHS output verified:
+
+    spinor: all 10 printed reducible entries = EHS (tildec)+(decomp)
+    spinor: printed total = irreducible + reducible for all rows
+    scalar: all 10 printed reducible entries = EHS (tildec)+(decomp)
+    scalar: printed total = irreducible + reducible for all rows
+    spinor: proper-time one-loop series and un-halved contraction agree through F^16
+    scalar: proper-time one-loop series and un-halved contraction agree through F^16
+    spinor/scalar: route A = route B for every (K,L) through F^16
+    un-halved P^4 shift = -91/285 alpha/pi
+    isotropic corrected P^4 shift = -91/570 alpha/pi
+    irreducible P^4 ratio = 119237/15960 alpha/pi
+    corrected total P^4 ratio = 116689/15960 alpha/pi = 1.6983%
+    halved contraction reproduces Gies-Karbstein v4 F^6 coefficients 32/45, 14/45
+    ALL PASS
+
+The source proof.md contains the exact real six-photon polarization/deformation certificate. The
+copied NumPy amplitude checker is an independent regression using random complex on-shell
+kinematics for the pole test; it is not being represented as the proof of the exact real residues.
+Its output verified:
+
+    SD x SD identity: PASS
+    SD x ASD symmetric-traceless/zero-dot identity: PASS
+    K even (96 cases): exact exchange = local (1/2) H.H, max relative deviation 2.9e-11
+    K odd (96 cases): local term 0 but exact exchange nonzero, minimum |A_ex| 2.31e3
+    generic local sextic odd-K contact vanishes: PASS
+    pole kinematics: sum k = 0, q_123^2 = 1.4e-15: PASS
+    on q_123^2 = 0: numerator nonzero for K odd and zero for K even: PASS
+    5-photon duality rule: all 32 assignments PASS
+    ALL PASS
+
+The scripts are regression checks, not an OpenRSI checker for the proposed all-multiplicity
+problem. In particular, they do not establish a closed formula beyond the six-photon certificate.

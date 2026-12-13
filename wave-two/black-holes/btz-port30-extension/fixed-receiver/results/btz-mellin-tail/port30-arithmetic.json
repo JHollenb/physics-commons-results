@@ -1,0 +1,57 @@
+{
+  "gauss": {
+    "abscissa_abs_error": 5.669084634336827e-17,
+    "relative_weight_error": 8.769446992481078e-13,
+    "legendre_value_abs_error": 3.981250013683028e-15,
+    "primitive_abs_error": 1.5788029991700385e-16
+  },
+  "operator": {
+    "abs_generator_per_switch": 174.0278191325703,
+    "error_envelope_per_switch": 867.3361512517887,
+    "sinc_argument_error": 1.2731971159023412e-13,
+    "kernel_entry_error_norm_per_switch": 1.638736659201804e-10,
+    "phase_and_switch_error_norm_per_switch": 1.7402781913257032e-11,
+    "matrix_action_error_norm_per_switch": 1.488680674753826e-10,
+    "summed_retained_and_screen_allowance_per_switch": 4.668948510928252e-10,
+    "scope": "binary64 dot-product and four-ulp native library model; extended phases"
+  },
+  "collector": {
+    "scope": "finite collector to field 32000 on the original midpoint lattice",
+    "arithmetic": "interval input, extended phase arithmetic, binary64 butterfly allowance",
+    "assumed_library_model": "at most four ulps per elementary trigonometric evaluation",
+    "interval_sample_error": [
+      9.835744969840425e-16,
+      1.5205618046339615e-15
+    ],
+    "transform_roundoff_including_samples": [
+      5.170153683657222e-13,
+      8.150040912185024e-13
+    ],
+    "final_scaling_roundoff": [
+      9.948458064679417e-15,
+      1.1360686012853488e-14
+    ],
+    "fft_alias": [
+      1.935315203015568e-18,
+      4.360318441119939e-18
+    ],
+    "measured_independent_transform_difference": [
+      1.0173119497315827e-14,
+      1.0167352360894451e-14
+    ],
+    "finite_collector_error_bound": [
+      5.371388812966345e-13,
+      8.365364899943451e-13
+    ],
+    "frozen_collector_source_sha256": "aa39f6374f47c41f4ee7bbb9aebe787d6f8a7f8fdb71a97e05e3fb161bc21204"
+  },
+  "code_sha256": "b39e8f33bffc3f69903a76e6970aae120e907481c62c636d09f7fa467b52b9a0",
+  "continuous_source_sha256": "d16c89ddb8b5c6c97579c8e4a15d4c29ccc173208fc025b8521eccf88133b9e8",
+  "mrun": {
+    "job_id": "job-fea4bd4e157e",
+    "host": "beast",
+    "elapsed_seconds": 1.75,
+    "observed_peak_rss_mb": 70.5,
+    "device": "CPU"
+  }
+}

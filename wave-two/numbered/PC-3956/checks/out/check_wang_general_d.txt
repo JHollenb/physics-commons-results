@@ -1,0 +1,29 @@
+Wang Eqs. 74 + 77 + (11) through Eq. 78, numerator over 90(d-1)(d+1)(d+2)(d+3)(d+4):
+    -3*D2*(d + 2)/2 + E2*(7*d**3 + 58*d**2 + 146*d + 108) + 3*H2*(d**2 + 8*d + 14)
+printed Eq. 79 minus that (same denominator): 3*H2*(d**2 + 8*d + 10)
+   = [6(d+2)(d+6) - 3(d^2+8d+14)] H^2 : True
+corrected (t^2 r^2 trace 3H^2), numerator over the same denominator:
+    -3*D2*(d + 2)/2 + E2*(d + 2)*(7*d**2 + 44*d + 58) + 3*H2*(d + 2)*(d + 6)
+   equals (7d^3+58d^2+146d+116)E^2 + 3(d+2)(d+6)H^2 - (3/2)(d+2)D^2 : True
+   d=4 relative (Wang Eq. 79): B2/105 + 127*E2/4725
+   d=4 relative (his inputs): 31*B2/6300 + 127*E2/4725
+   d=4 relative (corrected): B2/210 + 17*E2/630
+d = 4: E^2=19851/16, H^2=21413/8, D^2=19851/4
+   (11b) D_ikjk = E_ij: True
+   (11c) H_kli H_lki = H^2/2: True
+   (11d) = 3H^2/2: True
+   (11e) = 2E^2: True
+   (11f) = 3D^2/2 + E^2 (as printed in v2): True
+   trace of Wang sym-H term = 0: True
+   tr Q = 3H^2: True
+   Eq.76 t^2 coefficient = Q_ij n n: True
+d = 5: E^2=48727/9, H^2=231677/12, D^2=536981/9
+   (11b) D_ikjk = E_ij: True
+   (11c) H_kli H_lki = H^2/2: True
+   (11d) = 3H^2/2: True
+   (11e) = 2E^2: True
+   (11f) = 3D^2/2 + E^2 (as printed in v2): True
+   trace of Wang sym-H term = 0: True
+   tr Q = 3H^2: True
+   Eq.76 t^2 coefficient = Q_ij n n: True
+PASS  time 0.8 s

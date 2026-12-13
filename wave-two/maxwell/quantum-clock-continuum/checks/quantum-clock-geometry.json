@@ -1,0 +1,70 @@
+{
+  "calibrated_clock_inertia": 8.023347550599691,
+  "coupling": 0.08,
+  "independent_vacuum_overlap_cutoff_2": [
+    {
+      "squared_overlap_losses": [
+        2.979789417869264e-07,
+        2.9916795118962514e-07
+      ],
+      "step": 0.4,
+      "symmetric_metric_estimate": 1.866084040551723e-06
+    },
+    {
+      "squared_overlap_losses": [
+        7.456887022608937e-08,
+        7.47174961387291e-08
+      ],
+      "step": 0.2,
+      "symmetric_metric_estimate": 1.8660795795602305e-06
+    },
+    {
+      "squared_overlap_losses": [
+        1.8651495527630016e-08,
+        1.867007375847758e-08
+      ],
+      "step": 0.1,
+      "symmetric_metric_estimate": 1.8660784643053793e-06
+    },
+    {
+      "squared_overlap_losses": [
+        4.664034324387742e-09,
+        4.66635660299481e-09
+      ],
+      "step": 0.05,
+      "symmetric_metric_estimate": 1.86607818547651e-06
+    }
+  ],
+  "pair_threshold_lower_bound": 2,
+  "quantum_geometric_rows": [
+    {
+      "adiabatic_inertia": 1.3543778602097627e-06,
+      "born_huang_scalar_at_zero": 1.1629049351237451e-07,
+      "cutoff": 2,
+      "dynamic_inertia_at_reference_frequency": 1.9170763050696186e-06,
+      "vacuum_metric_at_zero": 1.8660780925610786e-06
+    },
+    {
+      "adiabatic_inertia": 4.121872051205044e-06,
+      "born_huang_scalar_at_zero": 5.342008308120156e-07,
+      "cutoff": 4,
+      "dynamic_inertia_at_reference_frequency": 4.9890274154063565e-06,
+      "vacuum_metric_at_zero": 8.572157854847812e-06
+    },
+    {
+      "adiabatic_inertia": 7.505899170858463e-06,
+      "born_huang_scalar_at_zero": 1.5259525830961934e-06,
+      "cutoff": 8,
+      "dynamic_inertia_at_reference_frequency": 8.463438044547607e-06,
+      "vacuum_metric_at_zero": 2.4486495839832232e-05
+    },
+    {
+      "adiabatic_inertia": 8.702326892585404e-06,
+      "born_huang_scalar_at_zero": 2.128133939123958e-06,
+      "cutoff": 12,
+      "dynamic_inertia_at_reference_frequency": 9.669835980402943e-06,
+      "vacuum_metric_at_zero": 3.4149516455636565e-05
+    }
+  ],
+  "uncorrected_small_oscillation_frequency": 1.3946720717488186
+}

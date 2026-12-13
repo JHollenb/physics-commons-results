@@ -1,0 +1,33 @@
+Command:
+  Read-only JSON audit of the archived port-30 receipts.
+
+port30-witness-budget.json
+  scope = original compact port 30 on the fixed BTZ geometry, full continuous time, all meters, continuum field
+  arithmetic_model = archived binary64 dot product and four-ulp elementary evaluations; audited extended phases
+  compared_archive_discretization = meters 65, field_limit 6400, steps 2048
+  signed_rate_center_lower_bits = 0.5709699999999999
+  full_lattice_row_error_against_16384_upper = 0.0009088875776286679
+  row_error_upper = 0.0011723160052329535
+  target_row_error = 0.00197
+  row_rate_charge_upper_bits = 0.2954236333187043
+  continuum_mesh_charge_upper_bits = 0.063
+  collector_normalization_charge_upper_bits = 0.007600000000000001
+  continuum_signed_rate_lower_bits = 0.2049463665812957
+
+port30-rail-coherence.json
+  scope = original compact port 30 on the fixed BTZ geometry, full continuous time, all meters, continuum field
+  arithmetic_model = archived binary64 dot product and four-ulp elementary evaluations; audited extended phases
+  finite_center_witness_interval = [0.4087813551868862,0.4087952015233836]
+  continuum_port30.bell_witness_lower = 0.3668725822703262
+  continuum_port30.real_logical_coherence_lower = 0.3668725822703262
+  continuum_port30.entanglement_breaking_distance_lower = 0.3668725822703262
+  continuum_port30.sign_guess_probability_lower_with_coin_on_erasure = 0.8668725822703262
+
+Archived source hashes:
+  port30-finite-witness.json = 0925d399c5264a2975fd27ec7ea1e3076c7e682e0915f56c1b154c5337ae8679
+  port30-witness-budget.json = e24f8dddacd6e99cae48f67e4d8d2950a0aa03a8dfee258c9f02ffcbd65557cb
+  btz-optical-mesh-bound.json = cc3fa425af12bd2fe366467bcf1a6615d65104a9da8f5f9c0a51b1ca572765ec
+
+Verdict:
+  Baseline lower bounds are reproduced as archived-model enclosures.
+  Exact arithmetic and the complete unconditional Choi comparison remain open.

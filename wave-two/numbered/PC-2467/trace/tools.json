@@ -1,0 +1,33 @@
+[
+  {
+    "step": 1,
+    "tool": "OpenRSI catalog snapshot and GitHub issue search",
+    "input": "PC-2467",
+    "outcome": "The catalog statement requires a finite-coupling Petrov-I branch and coupled perturbations; no existing PC-2467 issue was found.",
+    "redaction": "Workspace paths, credentials and unrelated repository output omitted."
+  },
+  {
+    "step": 2,
+    "tool": "Local source audit",
+    "input": "finite-spin 220, 221 and 440 papers plus archived response records",
+    "outcome": "Collected the fixed-ADM first-order J4 responses at chi=0.676, the two-operator mass/spin-free matrix and the conditional strain controls."
+  },
+  {
+    "step": 3,
+    "tool": "Prior-art comparison",
+    "input": "Cano et al. published J2 tables and spin-convergence diagnostics",
+    "outcome": "Confirmed low-spin agreement and exposed the unresolved high-spin 440 J2 comparator gap; retained the gap as a limitation."
+  },
+  {
+    "step": 4,
+    "tool": "Numerical receipt audit",
+    "input": "archived contour, Ricci, rotation and strain records",
+    "outcome": "Preserved contour differences, source-normalized residuals, singular values and off-source controls without including raw private data."
+  },
+  {
+    "step": 5,
+    "tool": "Submission drafting",
+    "input": "PC-2467 partial-result route",
+    "outcome": "Prepared a scoped perturbative benchmark draft; explicitly did not claim finite coupling, Petrov-I existence, or a measured sign."
+  }
+]

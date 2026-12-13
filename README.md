@@ -5,3 +5,5 @@
 - [PC-90002](PC-90002/README.md) reproduces a numerical Fibonacci–Lucas SIC fiducial in dimension 2208 and certifies its residuals.
 
 Each directory contains the scope, derivation or certificate, reproduction instructions, and an account of the work.
+
+[Further contributions in black-hole physics, electrodynamics, causal geometry, and ringdown](wave-two/README.md)

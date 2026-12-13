@@ -1,0 +1,29 @@
+trial 0: E^2=2443/216 B^2=395/27 boosted E^2=90847/3456 B^2=102319/3456
+   E,B recovered: True
+   H^2 = 2B^2: True
+   D^2 = 4E^2: True
+   C.C = 8(E^2-B^2): True
+   C.C frame independent: True
+   T totally symmetric: True
+   T traceless: True
+   T(u,u,u,u) = E^2+B^2: True
+   T(u',u',u',u') = E'^2+B'^2 (boost v=3/5): True
+   E^2-B^2 boost invariant: True
+   (17E^2+3B^2) = 10 T(uuuu) + (7/8) C.C: True
+   same in boosted frame: True
+   P = 10T + (7/8)C.C g_(ab g_cd): double trace / 7 = C.C: True
+trial 1: E^2=763/24 B^2=427/54 boosted E^2=118591/1536 B^2=737143/13824
+   E,B recovered: True
+   H^2 = 2B^2: True
+   D^2 = 4E^2: True
+   C.C = 8(E^2-B^2): True
+   C.C frame independent: True
+   T totally symmetric: True
+   T traceless: True
+   T(u,u,u,u) = E^2+B^2: True
+   T(u',u',u',u') = E'^2+B'^2 (boost v=3/5): True
+   E^2-B^2 boost invariant: True
+   (17E^2+3B^2) = 10 T(uuuu) + (7/8) C.C: True
+   same in boosted frame: True
+   P = 10T + (7/8)C.C g_(ab g_cd): double trace / 7 = C.C: True
+PASS  time 0.1 s

@@ -1,0 +1,171 @@
+{
+  "gain_bound": 0.06,
+  "half_travel": 0.75,
+  "inertia": 8.023347550599691,
+  "model": "Bounded quantum clock and Maxwell field in the linearized reciprocal geometry",
+  "neumann_parameter": 0.4709267182455043,
+  "physical_stiffness": 15.60629506025881,
+  "quantum_clock_runs": [
+    {
+      "clock_grid": 25,
+      "clock_linear_entropy": [
+        -3.9968028886505635e-15,
+        -3.9968028886505635e-15
+      ],
+      "clock_means": [
+        -8.954657686874501e-15,
+        -8.954657686874501e-15
+      ],
+      "coupling": 0.0,
+      "field_fock_dimension": 79,
+      "joint_dimension": 1975,
+      "max_energy_drift": 6.725472687937058e-16,
+      "max_norm_error": 8.881784197001252e-16,
+      "mode_cutoff": 1,
+      "photon_ceiling": 2,
+      "signed_clock_contrast": 0.0
+    },
+    {
+      "clock_grid": 25,
+      "clock_linear_entropy": [
+        1.4484413890514247e-08,
+        2.008084476479155e-08
+      ],
+      "clock_means": [
+        -2.179047246899962e-06,
+        -8.525934863138285e-06
+      ],
+      "coupling": 0.08,
+      "field_fock_dimension": 79,
+      "joint_dimension": 1975,
+      "max_energy_drift": 1.4235388105797999e-13,
+      "max_norm_error": 9.481304630298837e-14,
+      "mode_cutoff": 1,
+      "photon_ceiling": 2,
+      "signed_clock_contrast": 6.346887616238323e-06
+    },
+    {
+      "clock_grid": 25,
+      "clock_linear_entropy": [
+        2.0537464395786742e-08,
+        2.613321292699311e-08
+      ],
+      "clock_means": [
+        -2.1790472798546612e-06,
+        -8.525934917363335e-06
+      ],
+      "coupling": 0.08,
+      "field_fock_dimension": 1444,
+      "joint_dimension": 36100,
+      "max_energy_drift": 1.6586843160442888e-13,
+      "max_norm_error": 1.0969003483296547e-13,
+      "mode_cutoff": 1,
+      "photon_ceiling": 4,
+      "signed_clock_contrast": 6.346887637508674e-06
+    },
+    {
+      "clock_grid": 39,
+      "clock_linear_entropy": [
+        2.0568820202626625e-08,
+        2.6173818112873448e-08
+      ],
+      "clock_means": [
+        -2.1907352312193015e-06,
+        -8.5706388270422e-06
+      ],
+      "coupling": 0.08,
+      "field_fock_dimension": 1444,
+      "joint_dimension": 56316,
+      "max_energy_drift": 2.189933605942122e-13,
+      "max_norm_error": 1.7186252421197423e-13,
+      "mode_cutoff": 1,
+      "photon_ceiling": 4,
+      "signed_clock_contrast": 6.3799035958228986e-06
+    },
+    {
+      "clock_grid": 25,
+      "clock_linear_entropy": [
+        2.0181104010141837e-07,
+        2.380032659843323e-07
+      ],
+      "clock_means": [
+        -2.1790009053816197e-06,
+        -8.525888399397962e-06
+      ],
+      "coupling": 0.08,
+      "field_fock_dimension": 2081,
+      "joint_dimension": 52025,
+      "max_energy_drift": 1.613861737421247e-14,
+      "max_norm_error": 4.163336342344337e-14,
+      "mode_cutoff": 2,
+      "photon_ceiling": 2,
+      "signed_clock_contrast": 6.3468874940163426e-06
+    }
+  ],
+  "quantum_clock_time": 0.75,
+  "riccati_parameter": 0.13916482267008276,
+  "schur_number_upper_bound": 3.924389318712536,
+  "schur_pair_upper_bound": 4.5670149572123435,
+  "static_vacuum_calibration": [
+    {
+      "cubic_coefficient": 3.5448261531194846e-07,
+      "cutoff": 1,
+      "independent_riccati": {
+        "energy": -1.7852914542105615e-07,
+        "iterations": 3,
+        "pair_graph_norm_bound": 0.00042243656182021204,
+        "riccati_residual": 7.035254407038137e-19
+      },
+      "odd_part_divided_by_f_cubed": 3.544818759514278e-07,
+      "polarized_modes": 12,
+      "quadratic_coefficient_J": 4.9612687581262744e-05,
+      "residual_after_stiffness_at_positive_endpoint": 7.653004758032585e-11,
+      "vacuum_energy_at_positive_and_negative_endpoint": [
+        -1.7852914524496555e-07,
+        -1.7868228141537656e-07
+      ]
+    },
+    {
+      "cubic_coefficient": 2.5548388203271883e-05,
+      "cutoff": 2,
+      "independent_riccati": {
+        "energy": -2.9658593660316837e-06,
+        "iterations": 3,
+        "pair_graph_norm_bound": 0.0014462103560772667,
+        "riccati_residual": 2.962775632950952e-17
+      },
+      "odd_part_divided_by_f_cubed": 2.5548501585919646e-05,
+      "polarized_modes": 64,
+      "quadratic_coefficient_J": 0.0008253794852658908,
+      "residual_after_stiffness_at_positive_endpoint": 5.506780857485566e-09,
+      "vacuum_energy_at_positive_and_negative_endpoint": [
+        -2.9658593660997212e-06,
+        -2.9768963187848385e-06
+      ]
+    },
+    {
+      "cubic_coefficient": 0.00020156111722839152,
+      "cutoff": 3,
+      "odd_part_divided_by_f_cubed": 0.00020156650011644904,
+      "polarized_modes": 244,
+      "quadratic_coefficient_J": 0.0031970830953554578,
+      "residual_after_stiffness_at_positive_endpoint": 4.332947620594744e-08,
+      "vacuum_energy_at_positive_and_negative_endpoint": [
+        -1.14661696670737e-05,
+        -1.1553246395124006e-05
+      ]
+    },
+    {
+      "cubic_coefficient": 0.000401624762890991,
+      "cutoff": 4,
+      "odd_part_divided_by_f_cubed": 0.00040163664986418257,
+      "polarized_modes": 512,
+      "quadratic_coefficient_J": 0.006185578662561016,
+      "residual_after_stiffness_at_positive_endpoint": 8.63146992126006e-08,
+      "vacuum_energy_at_positive_and_negative_endpoint": [
+        -2.218176848600706e-05,
+        -2.2355275518748385e-05
+      ]
+    }
+  ]
+}

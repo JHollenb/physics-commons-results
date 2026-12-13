@@ -1,0 +1,12 @@
+check_rnc_coefficients PASS 36s
+check_weyl_algebra PASS 1s
+check_boundary PASS 9s
+check_jacobian_wang77 PASS 4s
+check_parity_cubic PASS 9s
+check_volume_generic PASS 40s
+check_planewave_rnc PASS 1s
+check_planewave_exact PASS 10s
+check_schwarzschild PASS 28s
+check_wang_general_d PASS 1s
+check_general_d5 PASS 76s
+check_ricci_order PASS 24s

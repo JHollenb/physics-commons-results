@@ -1,0 +1,15 @@
+det g = -1
+Ricci = 0: True
+axis is a geodesic (Gamma U U = 0 on axis): [0, 0, 0, 0]
+frame Gram matrix: [[-1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+E = [[-kappa/2, 0, 0], [0, kappa/2, 0], [0, 0, 0]]  E^2 = kappa**2/2    B^2 = kappa**2/2
+  K = k**2: EL residual 0, cost/X^2 = k/tanh(k*s), f'(s)/f(s) = k/tanh(k*s)
+  K = -k**2: EL residual 0, cost/X^2 = k/tan(k*s), f'(s)/f(s) = k/tan(k*s)
+S+ closed form check: True
+V/V_flat through k^4 = k**4*tau**4/1008 + 1
+flat term: 1   k^2 term: 0   coefficient of kappa^2 tau^4: 1/1008   => kappa^2 l^4 coefficient: 1/63
+corrected formula: (17/630 E^2 + 1/210 B^2) l^4 with E^2=B^2=kappa^2/2, l=tau/2 -> 1/1008  Wang Eq.79 -> 43/37800
+  kappa=0.1: (V/V_flat - 1)/(kappa^2 tau^4) = 0.000992083450680063   (1/1008 = 0.000992063492063492)
+  kappa=0.01: (V/V_flat - 1)/(kappa^2 tau^4) = 0.000992063691645333   (1/1008 = 0.000992063492063492)
+  kappa=0.001: (V/V_flat - 1)/(kappa^2 tau^4) = 0.00099206349405931   (1/1008 = 0.000992063492063492)
+PASS  time 9.8 s

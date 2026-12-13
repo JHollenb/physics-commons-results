@@ -1,0 +1,5 @@
+{"event":"policy_read","source":"OpenRSI Physics Commons join instructions","result":"Used new-problem fields, source integrity, full checker output, public-safe trajectory, and no-publication rule."}
+{"event":"catalog_audit","source":"Commons issue search: BTZ; traversable BTZ; null stress; affine BTZ; port 30","result":"No direct matching issue returned."}
+{"event":"source_read","source":"btz-opening-stress-positivity.md","result":"Read all-order mode-0 theorem, Delta edge, KMS finiteness, passivity sum rule, measured full-angular negative pocket, and explicit statement that post-switch affine average has no proof."}
+{"event":"checker_run","command":"python3 -B jacobs-notebook/quantum/solved/checks/btz-opening-stress-positivity/check.py","result":"Completed in 21.0 seconds; all listed mechanics/source checks passed; full-sum negative pocket is marked measured, not a proof."}
+{"event":"scope_decision","result":"Drafted the genuinely open affine-integral sign problem, not the already-observed pointwise negative pocket."}

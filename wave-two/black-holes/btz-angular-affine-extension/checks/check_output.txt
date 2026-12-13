@@ -1,0 +1,49 @@
+Command:
+  rtk proxy python3 -B jacobs-notebook/quantum/solved/checks/btz-opening-stress-positivity/check.py
+
+Output:
+btz-opening-stress-positivity/check.py:117: RuntimeWarning: overflow encountered in cosh
+  S0_spacelike = lambda a0: quad(lambda th: (np.cosh(th) - a0) ** -0.5, 0, np.inf)[0] / np.pi
+Ghat_n, Hhat_n = 2 coth Im Ghat vs quadrature, D=0.5000, n=(0, 1, 3) PASS  max rel err 2.3e-09  [1s]
+Ghat_n, Hhat_n = 2 coth Im Ghat vs quadrature, D=0.6000, n=(0,) PASS  max rel err 1.3e-13  [1s]
+Ghat_n, Hhat_n = 2 coth Im Ghat vs quadrature, D=0.6667, n=(0,) PASS  max rel err 1.5e-13  [1s]
+Ghat_n, Hhat_n = 2 coth Im Ghat vs quadrature, D=0.4000, n=(0,) PASS  max rel err 4.5e-11  [1s]
+right KMS  a0 S0'(a0) = (1/2pi)[delta + PV coth * K0'], a0=0.2 PASS  lhs 0.0486359253 rhs 0.0486359254  [6s]
+right KMS  a0 S0'(a0) = (1/2pi)[delta + PV coth * K0'], a0=0.6 PASS  lhs 0.3068315393 rhs 0.3068315393  [6s]
+right KMS  a0 S0'(a0) = (1/2pi)[delta + PV coth * K0'], a0=0.9 PASS  lhs 1.9512014831 rhs 1.9512014829  [6s]
+D=1/2 mode 0 at U*=11.616 (source value +7.801e-5)             PASS  7.8013e-05  [11s]
+    modes 1..7: -1.095e-05 -2.296e-05 -3.136e-05 -2.981e-05 -2.085e-05 -1.060e-05 -3.217e-06 ; |mode 14| = 3.8e-09
+D=1/2 full sum mode0 + 2 sum_{1..14} at U* (source -1.774e-4)  PASS  -1.7750e-04  (MEASURED, not a proof)  [11s]
+   Fourier-grid convergence of mode 0 (Om 125->250, dw .08->.04) PASS  rel change 1.4e-12  [11s]
+D=1/2 mode 0: noise>0 and return>0 at U=2.01..300              PASS    [11s]
+D=0.5500: e1 > bracket bound >= 0 (bumps, U=2..1e5)            PASS  min e1/bound 1.1133  [12s]
+D=0.6000: e1 > bracket bound >= 0 (bumps, U=2..1e5)            PASS  min e1/bound 1.1736  [13s]
+D=0.6667: e1 > bracket bound >= 0 (bumps, U=2..1e5)            PASS  min e1/bound 1.3968  [14s]
+D=0.40, w=0.900, U=1.6: e1 < 0 (MEASURED example)              PASS  noise 4.446e-04 return -7.818e-04  [14s]
+D=0.40, w=0.900, U=2.5: e1 < 0 (MEASURED example)              PASS  noise 9.548e-07 return -9.346e-06  [14s]
+D=0.90, w=1.386, U=40.0: e1 < 0 (MEASURED example)             PASS  noise 1.096e-06 return -2.129e-06  [15s]
+D=0.7 flat W=40, ln U=60: e1 < 0 (late-time necessity)         PASS  return/noise -1.2650; flat-switch limit c/(1+c) = -1.4259  [15s]
+D=0.7 flat W=40, ln U=120: e1 < 0 (late-time necessity)         PASS  return/noise -1.3353; flat-switch limit c/(1+c) = -1.4259  [15s]
+    D=0.60  P'(a)/(-D a^-(D+1) ln a) = [1.0732 1.0488]   Q'(a)/(-(pi D/s) a^-(D+1)) = [1. 1.]
+    D=0.70  P'(a)/(-D a^-(D+1) ln a) = [1.1585 1.1057]   Q'(a)/(-(pi D/s) a^-(D+1)) = [1. 1.]
+    D=0.75  P'(a)/(-D a^-(D+1) ln a) = [1.2179 1.1452]   Q'(a)/(-(pi D/s) a^-(D+1)) = [1. 1.]
+Bessel bounds V and D hold (n<=13, A<=2.5)                     PASS  max err/bound V 0.500 D 0.751  [19s]
+    n  cert x_J  cert x_G  meas x_J  meas x_S   (x = n A; cert = sign of the Theorem V/D bound on a 2e5-point grid)
+    1  1.8823    2.1444    3.5951    2.0179
+    2  3.2285    2.3097    3.7380    2.1363
+    3  3.5565    2.3580    3.7845    2.1683
+    4  3.6753    2.3774    3.8038    2.1805
+    5  3.7310    2.3870    3.8134    2.1864
+    6  3.7616    2.3923    3.8188    2.1896
+    7  3.7801    2.3956    3.8222    2.1916
+    8  3.7921    2.3978    3.8244    2.1929
+    N=1  A_N=1.882  tau_G=2.144  widest switch w < 1.212
+    N=2  A_N=1.068  tau_G=1.155  widest switch w < 0.487
+    N=4  A_N=0.545  tau_G=0.594  widest switch w < 0.142
+    N=8  A_N=0.274  tau_G=0.300  widest switch w < 0.037
+time 21.0 s
+
+Interpretation:
+  The checker passes the source theorem and the measured negative pocket.
+  The negative full sum is explicitly marked measured, not a proof.
+  No checker in this run certifies the open affine-integral sign.

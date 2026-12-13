@@ -1,0 +1,33 @@
+[
+  {
+    "step": 1,
+    "tool": "OpenRSI catalog snapshot and GitHub issue search",
+    "input": "PC-3956 and PC-2467",
+    "outcome": "PC-3956 is partially resolved in the catalog; issue #375 is the existing accepted partial solution. No PC-2467 issue was returned.",
+    "redaction": "Workspace paths, credentials and unrelated repository output omitted."
+  },
+  {
+    "step": 2,
+    "tool": "Local source audit",
+    "input": "causal-diamond-volume-weyl-correction README, paper and checks",
+    "outcome": "Recorded the corrected coefficients 17/630 and 1/210, the two Wang derivation slips, and the exact plane-wave, Weyl-algebra, Schwarzschild and general-dimension checks."
+  },
+  {
+    "step": 3,
+    "tool": "Existing issue and materials audit",
+    "input": "OpenRSI issue #375 and its public materials commit",
+    "outcome": "Confirmed the bounded-conformal reconstruction, conditional Poisson count argument, finite-density pass bound and remaining unrestricted scope."
+  },
+  {
+    "step": 4,
+    "tool": "Local analytic check",
+    "input": "check_poisson_observable.py",
+    "outcome": "PASS: Weyl decomposition, Poisson Chernoff/Hellinger inequality, conditional RMSE and confidence-radius formulas."
+  },
+  {
+    "step": 5,
+    "tool": "Submission drafting",
+    "input": "Corrected volume plus calibrated count observable",
+    "outcome": "Prepared a non-duplicative partial-result draft that links issue #375 and states deterministic, stochastic and confidence errors separately."
+  }
+]

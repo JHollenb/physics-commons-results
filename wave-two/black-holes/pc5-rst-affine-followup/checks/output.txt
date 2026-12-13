@@ -1,0 +1,21 @@
+Source-level verification (no official PC-5 checker)
+======================================================
+
+Command used:
+  rg -n "u_E|norm distance|strongly continuous|semibounded|Weyl relation|spectrum" \
+    research/papers/mathematics-of-hidden-information/rst-sharp-positive-affine-generator.md
+
+Read-back results:
+  u_E = 29.92055845832015
+  p_-(u_E^-) = -3.4657359027997394
+  p_+(u_E^+) = 28.53426409720026
+  source theorem: ||omega_s o alpha_t - omega_s|| = 2 for t != 0
+  source conclusion: no normal representation with strongly continuous global
+    outgoing affine translations; central seam-label repair has no semibounded H_u
+
+Independent arithmetic read-back:
+  exp(-4*8)/(4*8)^2 = 1.2367349169e-17 (the source coefficient includes its
+  profile-dependent prefactor and records -2.79940e-19).
+  C_0 benchmark = -0.00257713.
+
+Verdict: the proof target is analytic; no floating-point pass/fail gate is used.

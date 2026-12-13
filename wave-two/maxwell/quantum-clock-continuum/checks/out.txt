@@ -1,0 +1,41 @@
+# Reproduction output: moving quantum clock / continuum Maxwell
+
+Commands run with Python 3 (all exited 0; assertion checks passed):
+
+```text
+python3 -B research/papers/mathematics-of-hidden-information/code/geometry-109/quantum_clock_continuum.py
+python3 -B research/papers/mathematics-of-hidden-information/code/geometry-109/quantum_clock_geometry.py
+python3 -B research/papers/mathematics-of-hidden-information/code/geometry-109/canonical_clock_predictions.py
+```
+
+Key fields from the full JSON outputs (source receipts are linked in `../README.md` and
+`../../source-map.md`):
+
+```text
+gain_bound = 0.06
+schur_number_upper_bound = 3.924389318712536
+schur_pair_upper_bound = 4.5670149572123435
+neumann_parameter = 0.4709267182455043
+riccati_parameter = 0.13916482267008276
+physical_stiffness = 15.60629506025881
+calibrated_clock_inertia = 8.023347550599691
+
+cutoff 1 cubic coefficient = 3.5448261531194846e-07; stiffness residual = 7.653004758032585e-11
+cutoff 2 cubic coefficient = 2.5548388203271883e-05; stiffness residual = 5.506780857485566e-09
+cutoff 3 cubic coefficient = 2.0156111722839152e-04; stiffness residual = 4.332947620594744e-08
+cutoff 4 cubic coefficient = 4.0162476289099100e-04; stiffness residual = 8.631469921260060e-08
+
+zero-coupling signed clock contrast = 0.0
+coupled contrast, cutoff 1 / ceiling 2 / grid 25 = 6.346887616238323e-06
+coupled contrast, cutoff 1 / ceiling 4 / grid 39 = 6.3799035958228986e-06
+maximum coupled energy drift (recorded run) = 2.189933605942122e-13
+
+overlap metric, cutoff 2, step 0.05 = 1.86607818547651e-06
+tangent metric, cutoff 2 = 1.8660780925610786e-06
+canonical tangent/integrated imaginary-frequency metric agree to reported precision
+same-map energy doubling leaves metric fixed and halves zero-frequency inertia
+```
+
+These are mechanics/reproduction observations, not a terminal certification of the continuum
+claim. The analytic compactness step and minimal counterterm classification remain the proposed
+open work.

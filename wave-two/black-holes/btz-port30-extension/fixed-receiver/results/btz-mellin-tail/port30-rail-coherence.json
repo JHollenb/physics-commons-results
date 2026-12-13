@@ -1,0 +1,139 @@
+{
+  "control": "output rail dephased with the same joint rail populations and erasure block",
+  "replay_sha256": "b747d41fbc84d9d71a58b99822ad1613b7284846dcde8c17258cf73cc5dcf136",
+  "finite_port30": {
+    "receipt": 0.8212406598149609,
+    "joint_rail_populations": [
+      0.41005912277976464,
+      0.0005612071277158079,
+      0.0005612071277158079,
+      0.41005912277976464
+    ],
+    "logical_coherence_real_imag": [
+      0.409349485478049,
+      0.0
+    ],
+    "conditional_bell_overlap": 0.9977691660352519,
+    "dephased_conditional_bell_overlap": 0.49931663499485973,
+    "distance_to_dephased_choi": 0.4094979156520488,
+    "finite_entanglement_breaking_distance": 0.40878827835033293,
+    "boundary_min_partial_transpose_eigenvalue": -2.688821387764051e-16,
+    "sign_guess_probability_with_coin_on_erasure": 0.9094979156520487,
+    "dephased_sign_guess_probability": 0.5,
+    "phase_contrasts": [
+      [
+        14,
+        0.5662593857083772
+      ],
+      [
+        41,
+        -0.5830638414869255
+      ],
+      [
+        68,
+        -0.5830638414869256
+      ],
+      [
+        95,
+        0.566259385708377
+      ]
+    ],
+    "dephased_phase_contrasts": [
+      [
+        14,
+        0.0
+      ],
+      [
+        41,
+        0.0
+      ],
+      [
+        68,
+        -0.0
+      ],
+      [
+        95,
+        0.0
+      ]
+    ]
+  },
+  "finite_frozen_4800_mixture": {
+    "receipt": 0.6087654529383828,
+    "joint_rail_populations": [
+      0.30432853220458306,
+      5.4194264608365347e-05,
+      5.4194264608365347e-05,
+      0.30432853220458306
+    ],
+    "logical_coherence_real_imag": [
+      0.30427210271071653,
+      0.0
+    ],
+    "conditional_bell_overlap": 0.9997292585801514,
+    "dephased_conditional_bell_overlap": 0.4999109767738185,
+    "distance_to_dephased_choi": 0.3042743379399747,
+    "finite_entanglement_breaking_distance": 0.304217908446108,
+    "boundary_min_partial_transpose_eigenvalue": -1.551899884641439e-16,
+    "sign_guess_probability_with_coin_on_erasure": 0.8042743379399747,
+    "dephased_sign_guess_probability": 0.5,
+    "phase_contrasts": [
+      [
+        14,
+        0.42090423973039504
+      ],
+      [
+        41,
+        -0.43339509968268464
+      ],
+      [
+        68,
+        -0.43339509968268475
+      ],
+      [
+        95,
+        0.42090423973039487
+      ]
+    ],
+    "dephased_phase_contrasts": [
+      [
+        14,
+        0.0
+      ],
+      [
+        41,
+        0.0
+      ],
+      [
+        68,
+        -0.0
+      ],
+      [
+        95,
+        0.0
+      ]
+    ]
+  },
+  "continuum_port30": {
+    "scope": "original compact port 30 on the fixed BTZ geometry, full continuous time, all meters, continuum field",
+    "arithmetic_model": "archived binary64 dot product and four-ulp elementary evaluations; audited extended phases",
+    "finite_center_witness_interval": [
+      0.4087813551868862,
+      0.4087952015233836
+    ],
+    "row_coefficient_upper": 28.37099666102733,
+    "row_charge_upper": 0.03325977347013302,
+    "mesh_charge_upper": 0.008648849745205255,
+    "normalization_charge_upper": 1.4970122172787993e-07,
+    "source_charge_upper": 3.482769502642228e-21,
+    "bell_witness_lower": 0.3668725822703262,
+    "real_logical_coherence_lower": 0.3668725822703262,
+    "entanglement_breaking_distance_lower": 0.3668725822703262,
+    "sign_guess_probability_lower_with_coin_on_erasure": 0.8668725822703262,
+    "source_sha256": {
+      "btz-outgoing-field-recovery.json": "a3f6f989cf4a4f20efab3f602a26d4c1bab627d010405c53e5774f7effe0b66c",
+      "btz-mellin-tail/port30-finite-witness.json": "0925d399c5264a2975fd27ec7ea1e3076c7e682e0915f56c1b154c5337ae8679",
+      "btz-mellin-tail/port30-witness-budget.json": "e24f8dddacd6e99cae48f67e4d8d2950a0aa03a8dfee258c9f02ffcbd65557cb",
+      "btz-optical-mesh-bound.json": "cc3fa425af12bd2fe366467bcf1a6615d65104a9da8f5f9c0a51b1ca572765ec"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "golden_squeeze": {
+    "one_golden_step_squared_vacuum_overlap": 0.6666666666666667,
+    "squeeze_rate": 0.9624236501192069,
+    "unit_frequency_reference": {
+      "metric_from_canonical_tangent": 0.4631296411543888,
+      "metric_from_integrated_imaginary_frequency_inertia": 0.46312964115438887,
+      "pair_gap_lower_bound": 2.0,
+      "quadrature_error_estimate": 4.077200427372856e-13,
+      "static_susceptibility_magnitude": 1.8525185646175553,
+      "zero_frequency_inertia": 0.4631296411543888
+    }
+  },
+  "maxwell": {
+    "canonical_result": {
+      "metric_from_canonical_tangent": 1.8568212195042708e-06,
+      "metric_from_integrated_imaginary_frequency_inertia": 1.856821219504271e-06,
+      "pair_gap_lower_bound": 2.0000651139289,
+      "quadrature_error_estimate": 3.267925856108437e-17,
+      "static_susceptibility_magnitude": 1.052572571680537e-05,
+      "zero_frequency_inertia": 1.34596723116713e-06
+    },
+    "ground_state_overlap_controls": [
+      {
+        "losses": [
+          7.41991098747809e-08,
+          7.434670559916355e-08
+        ],
+        "metric_from_overlap": 1.8568226934243053e-06,
+        "step": 0.2
+      },
+      {
+        "losses": [
+          1.8558991150951004e-08,
+          1.857744060857608e-08
+        ],
+        "metric_from_overlap": 1.8568215879763537e-06,
+        "step": 0.1
+      },
+      {
+        "losses": [
+          4.640900188140138e-09,
+          4.643206370008388e-09
+        ],
+        "metric_from_overlap": 1.8568213116297047e-06,
+        "step": 0.05
+      }
+    ],
+    "mode_cutoff": 2,
+    "polarized_modes": 64,
+    "reference_q": 0.5,
+    "same_map_double_energy_scale": {
+      "metric_from_canonical_tangent": 1.856821219504281e-06,
+      "metric_from_integrated_imaginary_frequency_inertia": 1.856821219504281e-06,
+      "pair_gap_lower_bound": 4.000130227857778,
+      "quadrature_error_estimate": 5.035904761611056e-18,
+      "static_susceptibility_magnitude": 2.105145143361083e-05,
+      "zero_frequency_inertia": 6.729836155835694e-07
+    }
+  }
+}
