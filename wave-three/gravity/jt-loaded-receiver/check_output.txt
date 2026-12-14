@@ -1,18 +1,7 @@
-{
-  "verdict": "baseline arithmetic valid; no continuum sign certified",
-  "receiver": "loaded JT C28",
-  "incident_threshold": 3.367954e-12,
-  "scaled_target": 3.113711e-07,
-  "degree18_trial": 3.10590786e-06,
-  "adverse_tolerance": 2.794536801e-06,
-  "parseval_mass_interval": [
-    0.0320120747413467,
-    0.032012074741347
-  ],
-  "finite_joint_W_interval": [
-    1.64047249e-10,
-    1.64047251e-10
-  ],
-  "conditional_continuum_W_lower": "3.571198527124096898939151737E-11",
-  "continuum_status": "open"
-}
+Protocol uses three pulses per side and disjoint cold and hot filters.
+source-off replacement -> zero (even determinant 0, odd 0)
+maximally mixed -> positive (even determinant 1/16, odd 1/16)
+even Bell -> negative (even determinant 1/4, odd -1/4)
+odd Bell -> negative (even determinant -1/4, odd 1/4)
+separability boundary -> zero (even determinant 1/9, odd 0)
+The source-on continuum sign remains open.

@@ -1,166 +1,118 @@
-# [New problem] Full Choi-sign certificate for the loaded C28 JT receiver
+# Loaded JT C28 receiver with three weighted pulses per side
 
-### Field
+Determine whether the least eigenvalue of the partial transpose $J_1^{T_B}$ is **negative, zero or positive** for the continuum channel below. The reference and Bob are qubits. The opening acts only when both boundary energies are at most 28. All six laboratory gates act on the full Hilbert space. Every displayed decimal defining the protocol is exact.
 
-Mathematical physics / quantum information / JT gravity / continuum quantum
-channels
+**JT system.** Use $\hbar=1$, the canonical length $\ell$ and boundary dilaton $\phi_b=3$. There are two independent free bosonic species, signal and support, both of lowest weight $\Delta=1$. Use
 
-### Statement
-
-Fix the following receiver and input model. The signal field has
-$\Delta=1$ and its boundary insertion is
 $$
-B_i(\tau)=e^{-\tau H_i}O_i e^{-\tau H_i},\qquad i=L,R,
+\mathcal H=L^2(\mathbb R,d\ell)\otimes
+\Gamma_s\!\left(L^2((0,\infty),dp)\otimes\mathbb C^2\right)
 $$
-with the fixed heat time $\tau=0.45$. The independent support field has the
-same heat regularization. Work on the exact C28 spectral corner used by the
-construction, with canonical momentum radius $R=\sqrt{336}$, all continuous
-primary degrees retained, and the commuting bounded support fields
-$X_L,X_R$. Set $M=14.085$, $X=X_L/M$, $Y=X_R/M$, and use the exact
-opening
+
+with symmetric Fock space $\Gamma_s$ and vacuum $\Omega$. On both species let $Q=d\Gamma(p)$ and $P=d\Gamma(-i(p\partial_p+1/2))$, where $d\Gamma$ sums over particles. Define
+
 $$
-U_{28}=e^{i\lambda XY},\qquad \lambda=|g|A M^2,\qquad g=-0.70,
+L_0=-\tfrac12\partial_\ell^2+(Q+2)e^{-\ell},\qquad
+(V\psi)(\ell)=e^{i\ell P/2}\psi(\ell),\qquad
+H_R=V L_0 V^*/6,\quad H_L=\Theta H_R\Theta .
 $$
-where $A=1.3\int_0^1\exp(1-1/(1-u^2))\,du$.
 
-The laboratory receiver has three unitary gates per side with phase tags
-$(0,1,7)$, coupling $0.2$, and the fixed base-109 aperture weights
+Use the nonnegative closed form sum for $L_0$. The antiunitary $\Theta$ is complex conjugation in length and momentum coordinates followed by the Hankel transform with kernel $\mathrm{J}_1(2\sqrt{pv})\,dv$ on every particle, preserving species. Here the kernel uses the order-one Bessel function. The strongly commuting Hamiltonians have energy convention $E_i=s_i^2/12$, $s_i\ge0$. Write $H=H_L+H_R$.
+
+For either species $c$, write $\Phi_c(f)=a_c^\dagger(f)+a_c(f)$ with the usual bosonic commutation relations in $dp$. Our canonical boundary forms are
+
 $$
-(0.05179609672131554-0.998657681272435i,\;
-  0.10744133330642712-0.06587399966303796i,\;
-  0.14510917664915576+0.3921061450718098i).
+O_R^c=e^{-\ell/2}\Phi_c(\sqrt p),\qquad O_L^c=\Theta O_R^c\Theta .
 $$
-The gate times are the three Gauss–Legendre nodes mapped affinely to
-$[-3.15,-1.20]$ on Alice's side and $[1.15,3.10]$ on Bob's, applied in
-increasing time. The logical Alice qubit is maximally entangled with a
-two-dimensional reference. Prepare the common JT length/matter packet $\eta$
-independently in the matter vacuum, with a Gaussian length envelope centered
-at $1.65$, width $0.58$, and carrier $e^{-1.3i\ell}$, followed by the
-normalized cold energy filter in the receiver specification. Bob starts in
-$|0\rangle$. Use the complete trace-preserving
-two-qubit readout, with no postselection on detection, support number, particle
-number, primary degree, or a favorable energy sector.
-See the [fixed receiver specification](./receiver_spec.json) for the gate generators, apertures, and normalization.
 
-Let $J_0$ be the normalized reference--Bob Choi state with the opening off,
-and $J_1$ the state with the exact loaded C28 opening above. Define
+This is **one half** of Xu's weight-one field in Eq. (2.10) of [On JT boundary algebras](https://arxiv.org/html/2611.15452v1), for both species. Only the bounded sandwiches $B_i^c=e^{-0.45H_i}O_i^c e^{-0.45H_i}$ enter the protocol. Equivalently, with $f_n(p)=\sqrt p\,\mathbf1_{[1/n,n]}(p)$, use the strong limit
+
 $$
-C_s=J_s-\frac{I_R}{2}\otimes\operatorname{Tr}_R J_s,\qquad s\in\{0,1\}.
+B_R^c=V\left(\lim_{n\to\infty}e^{-0.075L_0}
+e^{-\ell}\Phi_c(f_n)e^{-0.075L_0}\right)V^*,\qquad
+B_L^c=\Theta B_R^c\Theta .
 $$
-Determine the source-on sign of $\lambda_{\min}(J_1^{T_B})$. A strict-PPT
-certificate may bound both unrestricted partial-transpose block determinants
-away from zero. An NPT certificate should give an explicit negative eigenvalue
-margin. If the least eigenvalue vanishes, certify the zero and positivity of
-the other eigenvalues. Use the exact source-off replacement result
-$\|C_0\|_1=0$ as the baseline.
 
-For the strict-PPT branch, let $X_{\rm out},Z_{\rm out}$ be the exact
-continuum one-signal outputs of the polarized receiver, set
-$t_0=109/12$, $Y_{\rm out}=t_0Z_{\rm out}$, and use
-$P_\pm=\|X_{\rm out}\pm Y_{\rm out}\|^2$. The fixed polarized C28 reduction is
+**Input.** Let $F(x)=140\int_0^{\max(0,\min(1,x))} u^3(1-u)^3\,du$ and put
+
 $$
-W=(1-\kappa)P_+-(1+\kappa)P_->3.47\times10^{-11},\qquad
-\kappa=\frac4{109}.
+l(E)=F(1-E/0.58),\qquad h(E)=F((E-0.72)/0.88).
 $$
-This is a sufficient continuum target for both unrestricted partial-transpose
-determinants. The inequality remains to be proved for the fixed receiver.
 
-The answer must separate the exact continuum statements from finite
-quadrature, particle, primary, and support regulators. A conditional implication
-such as “a signed C28 read above the stated threshold implies the odd
-determinant” is useful progress, but it is not by itself a continuum Choi
-certificate.
+With $\psi(\ell)=\exp[-((\ell-1.65)/0.58)^2/2-1.3i\ell]$, set
 
-### Best known result
+$$
+\xi=l(H_R)e^{-0.45H_R}(\psi\otimes\Omega),\qquad
+\eta=e^{-3.7iH}\xi/\|\xi\|.
+$$
 
-The following facts are established at different levels.
+On the matter vacuum sector $H_L=H_R$. Apply the heat factor and the cold filter only once each. Equivalently the vacuum transform of $\psi$ is its integral against $2K_{2is}(4e^{-\ell/2})\,d\ell$, in measure $s\sinh(2\pi s)\,ds/\pi^2$. Start reference $T$, Alice $A$, Bob $B$ and the JT system in
 
-* **Exact, conditional on the stated free-matter JT continuum model.** The
-  heat-regularized opposite-boundary gates commute in the continuum, and the
-  source-off receiver is a replacement channel
-  $J_0=I_R/2\otimes\rho_B$ for the prescribed Bob marginal $\rho_B$.
-  The source-off target is therefore $C_0=0$. A ground-state marginal is a
-  special energy-selective realization, not an extra assumption in this
-  two-qubit statement.
-* **Exact finite-form/interval baselines on C28.** For the original positive
-  C28 detector, the reciprocal bound has
-  $\Gamma_\sigma<1.169973\times10^{-10}$ at
-  $\sigma=3\times10^{-19}$. An incident adjoint modulus above
-  $3.367954\times10^{-12}$ is sufficient for the unrestricted odd
-  determinant. A positive-window test
-  $\|h_av_a\|>0.008575184$ is another sufficient criterion. For the joint
-  strict-PPT branch, the finite C28 archive gives
-  $\widehat W\in[1.64047249,1.64047251]\times10^{-10}$ at 55 energy nodes,
-  degree ten and support cap four. A combined two-output error of at most
-  $5.0\times10^{-6}$ relative to that tape suffices for strict PPT. The
-  continuum error bound remains open.
-* **Finite frozen-history evidence.** The degree-eighteen scaled occupied
-  coordinate norm is above $3.1059078600\times10^{-6}$, against a target
-  $3.113711\times10^{-7}$, leaving
-  $2.794536801\times10^{-6}$ for adverse signed changes after the
-  published normalization. The first-pair Parseval mass is enclosed in
-  $[0.0320120747413467,0.0320120747413470]$, hence the first-pair action
-  norm is below $0.253030$. The C28 vacuum-block generator mismatch is
-  below $7.088\times10^{-5}$, with a frozen-history Duhamel charge below
-  $2.585\times10^{-9}$.
-* **Still open.** The full source-on sign needs a continuum enclosure of the
-  loaded forward and adjoint histories, occupied return terms, physical Bob
-  terminal, and remaining primary/support tails. Finite Choi signs and the
-  source-off finite residual are not used as continuum claims.
+$$
+|\Psi\rangle=\frac{|00\rangle_{TA}+|11\rangle_{TA}}{\sqrt2}\otimes |0\rangle_B\otimes\eta .
+$$
 
-### Why it matters
+**Laboratory gates.** For boundary $i=L$ (Alice) use the interval $[-3.15,-1.20]$ and for $i=R$ (Bob) use $[1.15,3.10]$. Let $m_i,d_i$ be its midpoint and half-width. On **each** side take the same three ordered nodes, quadrature weights and complex coefficients
 
-The source-off statement is a precise continuum causality target for a
-trace-preserving local receiver. A certified negative partial-transpose
-eigenvalue in the source-on arm would show reference entanglement surviving in
-the complete loaded readout, while a certified nonnegative limit would identify
-the obstruction in the proposed receiver. The related [BTZ port-30 proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/702) asks for coherent-information and entanglement-breaking-distance margins for a flagged two-rail AdS3 channel. The present target is the least partial-transpose eigenvalue of the two-qubit AdS2 JT readout.
+$$
+(x_1,x_2,x_3)=(-\sqrt{3/5},0,\sqrt{3/5}),\qquad
+(b_1,b_2,b_3)=(5,8,5)/9,
+$$
 
-### How an answer can be checked
+$$
+\begin{aligned}
+w_1&=0.05179609672131554-0.998657681272435i,\\
+w_2&=0.10744133330642712-0.06587399966303796i,\\
+w_3&=0.14510917664915576+0.3921061450718098i .
+\end{aligned}
+$$
 
-Submit a self-contained proof package with the exact receiver specification,
-source code, raw interval/analytic receipts, and a redacted trajectory. The
-checker or reviewer should:
+These are fixed inputs. The calibration tags $(0,1,7)$ add no phase. Set $t_{ij}=m_i+d_i x_j$ and use the common interaction picture
 
-* reproduce the base-109 aperture and the exact C28 input normalization;
-* include the source-off reference and the complete prescribed Bob marginal in
-  the Choi trace-norm bound;
-* enclose the loaded forward and adjoint histories, the signed cross Gram,
-  occupied returns, primary-degree tail, support-occupation tail, energy-corner
-  tail, and physical Bob terminal;
-* either compute both unrestricted partial-transpose determinants and certify
-  strict positivity/separability, using the $W>3.47\times10^{-11}$ route, or
-  compute a certified negative eigenvalue margin for NPT;
-* show a regulator/convergence argument whose errors are independent of the
-  finite grid sign. A finite replay alone is evidence, not a certificate.
+$$
+\begin{aligned}
+a_{ij}&=0.2\,d_i b_j\,w_j\exp\!\left(1-\frac{1}{1-x_j^2}+0.74\mathrm i\,t_{ij}\right),\\
+D_{ij}&=a_{ij} e^{\mathrm i t_{ij}H}\,
+l(H_i) B_i^{\rm signal} h(H_i)\, e^{-\mathrm i t_{ij}H},\\
+G_{ij}&=\exp\!\left[-\mathrm i
+\begin{pmatrix}0&D_{ij}^*\\D_{ij}&0\end{pmatrix}\right],\qquad
+G_i=G_{i3}G_{i2}G_{i1}.
+\end{aligned}
+$$
 
-The arithmetic baseline can be replayed with the
-[scalar checker](./checks/verify_receipt.py). Its verdict is
-intentionally “baseline arithmetic valid; no continuum sign certified.”
+The block basis is $(|0\rangle,|1\rangle)$ of the local qubit. All gates act trivially on unmentioned factors.
 
-### Sources
+**Opening and readout.** Define $P_i=\mathbf1_{[0,28]}(H_i)$, $P_{28}=P_LP_R$ (so $s_L,s_R\le\sqrt{336}$ on its range), and
 
-* Heat-regularized JT boundary algebras and locality:
-  <https://arxiv.org/html/2611.15452v1#S4>
-* Canonical JT generators and the energy representation:
-  <https://arxiv.org/html/2303.04701#S4>
-* Two-qubit partial-transpose separability criterion:
-  <https://arxiv.org/abs/quant-ph/9605038>
-* The C28 signed Gram, reciprocal detector, and continuum-tail derivations are
-  archived with the reproducible materials package.
+$$
+X_L=P_{28}B_L^{\rm support}P_{28},\qquad
+X_R=P_{28}B_R^{\rm support}P_{28}.
+$$
 
-### Materials
+The fields commute because each is its one-sided compression $P_iB_i^{\rm support}P_i$ times the opposite projection, and opposite boundary algebras commute. Insert the opening once at time zero,
 
-[Receiver definition, proof and replay](./README.md)
+$$
+A_{\rm open}=1.3\int_0^1\exp\!\left(1-\frac{1}{1-u^2}\right)du,\qquad
+U_0=I,\qquad U_1=\exp(+0.70\mathrm i A_{\rm open} X_LX_R).
+$$
 
-### Tools used
+It acts as identity on $(1-P_{28})\mathcal H$. The former rescaling by $M=14.085$ cancels exactly between the two fields and the coefficient. No projection is applied to a laboratory gate, to the output, or between stages. Keep all occupations, primary degrees and continuous energies. Define, for $r=0,1$,
 
-OpenAI Codex, the archived interval calculations, and a Python decimal replay of the stated scalar bounds.
+$$
+J_r=\operatorname{Tr}_{A,\mathcal H}
+\big[G_R U_r G_L |\Psi\rangle\langle\Psi|G_L^*U_r^*G_R^*\big].
+$$
 
-### AI trajectory
+Transpose Bob in the indicated basis and retain both levels of each qubit without postselection. A solution proves the sign of $\lambda_{\min}(J_1^{T_B})$ for this fixed input and channel.
 
-[Selected redacted work record](./trace/events.jsonl) · [Record scope](./trace/README.md)
+## How an answer can be checked
 
-### Contributors
+Submit a proof of either strict sign with a certified margin, or prove positive semidefiniteness and singularity for the zero case. A proof may use the [two parity determinants](proof.md) or bound the full partial transpose directly.
 
-Jake Holl | Independent researcher | | JHollenb | proposer
+For a numerical certificate, provide reproducible code, error bounds and outward-rounded data. For example, if a Hermitian approximation $\widehat J$ satisfies $\|\widehat J-J_1\|_1\le\epsilon$ in trace norm, the least eigenvalue after partial transpose changes by at most $\epsilon$. Partial transpose preserves the Hilbert–Schmidt norm, which bounds operator norm and is bounded by trace norm. The error proof must cover every approximation used, including any auxiliary energy, occupation or primary truncation, quadrature, propagation and rounding. Expert review can check the continuum estimates and a program can replay the finite enclosures. Agreement of finite grids alone cannot decide the sign.
+
+## Sources
+
+- [Feng Xu, *On JT boundary algebras* (2026 preprint)](https://arxiv.org/html/2611.15452v1), §§2, 4–7 and 9.1, for the free fields, positive heat, locality and simultaneous energy projections.
+- [David K. Kolchmeyer, *von Neumann algebras in JT gravity* (2023)](https://arxiv.org/abs/2303.04701), for the canonical JT setup.
+- [M., P. and R. Horodecki, *Separability of Mixed States: Necessary and Sufficient Conditions* (1996)](https://arxiv.org/abs/quant-ph/9605038), for the two-qubit criterion.

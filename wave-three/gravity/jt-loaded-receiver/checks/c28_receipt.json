@@ -1,23 +1,74 @@
 {
-  "receiver": "loaded JT C28",
-  "status": "finite-and-conditional-baseline; continuum Choi sign remains open",
-  "reciprocal_sigma": 3e-19,
-  "gamma_sigma_upper": 1.169973e-10,
-  "incident_modulus_sufficient": 3.367954e-12,
-  "unrestricted_odd_pt_determinant_sufficient": 4.04199e-12,
-  "joint_strict_pt_W_threshold": 3.47e-11,
-  "finite_joint_W_interval": [1.64047249e-10, 1.64047251e-10],
-  "scaled_coordinate_norm_target": 3.113711e-7,
-  "degree18_trial_scaled_coordinate_norm": 3.10590786e-6,
-  "adverse_signed_change_tolerance": 2.794536801e-6,
-  "one_window_norm_sufficient": 0.008575184,
-  "first_pair_parseval_mass_interval": [0.0320120747413467, 0.0320120747413470],
-  "first_pair_action_norm_upper": 0.253030,
-  "vacuum_block_generator_error_upper": 7.088e-5,
-  "vacuum_block_dudamel_charge_upper": 2.585e-9,
-  "known_signed_charges_upper": 3.9430e-7,
-  "remaining_adverse_return_budget": 2.01813e-6,
-  "source_off_continuum_target": "I_R/2 tensor rho_B (replacement channel)",
-  "source_on_continuum_target": "strictly negative minimum eigenvalue of the full Choi partial transpose",
-  "finite_grid_sign_is_not_continuum_certificate": true
+  "source_off": "J_0 = I_T/2 tensor |0><0|_B",
+  "source_on_continuum_target": "Determine the sign of the minimum eigenvalue of the full partial transpose of J_1.",
+  "allowed_signs": [
+    "negative",
+    "zero",
+    "positive"
+  ],
+  "continuum_status": "open",
+  "continuum_sign_certified": false,
+  "checks": "Disjoint input filters and exact partial-transpose tests on reference states.",
+  "fixtures": [
+    {
+      "name": "source-off replacement",
+      "diagonal": [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "z": "0",
+      "y": "0",
+      "expected_sign": "zero"
+    },
+    {
+      "name": "maximally mixed",
+      "diagonal": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "z": "0",
+      "y": "0",
+      "expected_sign": "positive"
+    },
+    {
+      "name": "even Bell",
+      "diagonal": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "z": "1/2",
+      "y": "0",
+      "expected_sign": "negative"
+    },
+    {
+      "name": "odd Bell",
+      "diagonal": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "z": "0",
+      "y": "1/2",
+      "expected_sign": "negative"
+    },
+    {
+      "name": "separability boundary",
+      "diagonal": [
+        "1/3",
+        "1/6",
+        "1/6",
+        "1/3"
+      ],
+      "z": "1/6",
+      "y": "0",
+      "expected_sign": "zero"
+    }
+  ]
 }

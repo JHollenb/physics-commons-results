@@ -1,38 +1,19 @@
-# Loaded JT C28 receiver proposal
+# Sign of the partial transpose for the loaded C28 JT receiver
 
-This package drafts a new OpenRSI problem. It fixes one known input and one
-loaded C28 receiver, then asks for a rigorous continuum Choi-sign certificate
-or a rigorous countercertificate.
+The [problem](proposal.md) fixes a single protocol with three weighted pulses for Alice and three for Bob. The laboratory gates act on the full Hilbert space. The opening acts inside the joint energy corner and is the identity outside it. The [specification](receiver_spec.json) records the parameters and conventions.
 
-The package labels three evidence levels:
+The [analytic baseline](proof.md) gives the exact source-off state, the parity reduction and an error criterion. The least partial-transpose eigenvalue for the source-on continuum channel may be negative, zero or positive. Its sign remains open.
 
-* exact facts conditional on the free-matter JT continuum model, including the
-  source-off replacement target and commuting bounded gates;
-* conditional C28 implications, including the joint \(W>3.47\times10^{-11}\)
-  strict-PPT criterion and the reciprocal detector threshold;
-* finite frozen-history and quadrature baselines, which do not certify the
-  continuum sign.
+## Reproduce the checks
 
-## Reproduce the portable check
+Run the following with Python 3 from this directory.
 
-From this directory, run:
+~~~sh
+python3 -B checks/verify_receipt.py
+~~~
 
-    python3 -B checks/verify_receipt.py
+The [script](checks/verify_receipt.py) checks the source-off filter supports and the partial-transpose test on five exact qubit examples. The [receipt](checks/c28_receipt.json) contains the examples and their expected signs. The [recorded output](check_output.txt) describes the scope of the checks.
 
-The full captured output is in check_output.txt. The checker only validates the
-arithmetic and scope labels in checks/c28_receipt.json. It does not certify the
-open continuum Choi sign.
+## Revision history
 
-## Fixed receiver
-
-receiver_spec.json records the declared continuum ingredients, the base-109
-three-pulse aperture weights, and the finite baseline parameters. The finite
-nodes, primary degree, particle ceiling and radial points are explicitly marked
-as comparison settings rather than part of the continuum definition.
-
-## Evidence and limitations
-
-proof.md extracts the source-off theorem, the C28 joint determinant criterion,
-the reciprocal/Gram thresholds, and the remaining signed-history obligations.
-The redacted trace records the actual local baseline replay. No finite
-partial-transpose eigenvalue is promoted to a continuum claim.
+The earlier numerical calculation used two unit-weight pulses for Alice and three weighted pulses for Bob. This revision follows the three-pulse schedule on both sides specified in the original proposal. It supersedes the earlier one-sided sign target, the proposed polarized shortcut and all numerical thresholds for that older calculation. The earlier results are preserved in repository history.

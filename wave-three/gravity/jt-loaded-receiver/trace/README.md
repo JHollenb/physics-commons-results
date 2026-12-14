@@ -1,11 +1,5 @@
-# Redacted run record
+# Selected verification record
 
-This is a minimal public-safe trace of the local baseline replay. Private
-workspace paths, account identifiers and unrelated research context are
-omitted. It is not a complete export of the private agent session.
+[events.jsonl](events.jsonl) records one local Python run of the revised [fixture check](../checks/verify_receipt.py). It includes UTC timestamps, the command relative to this package, input hashes, exit status and output. Private paths and unrelated session context are omitted.
 
-* Input: checks/c28_receipt.json.
-* Command: python3 -B checks/verify_receipt.py.
-* Outcome: exit 0.
-* Interpretation: the stored C28 thresholds, Gram interval and rounding
-  relation pass; the continuum Choi sign remains open.
+The run covers the aperture supports and the partial transpose of five exact two-qubit states. It does not simulate the loaded JT evolution or decide its continuum sign. The derivation of the source-off replacement and the parity test is in [proof.md](../proof.md). The previous scalar replay remains in the history of this directory.
