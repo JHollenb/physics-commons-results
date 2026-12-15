@@ -2,6 +2,12 @@
 
 Jacob Hollenbeck | Independent researcher | JHollenb
 
+## Abstract
+
+The signed coexact curl spectrum of an oriented round spherical three-manifold determines its oriented isometry class. Its unsigned multiplicities already determine the underlying Riemannian manifold. The proof separates the poles of the curl generating function by the orders of the elements of the deck group and recovers the scalar Laplace spectrum, including the order-four contribution that vanishes in the unsigned curl formula. The signs then distinguish the orientation unless the quotient has an orientation-reversing self-isometry. For deck groups of order at most $m$, the two signed multiplicity lists through degree $2m-3$ suffice for $m\ge 2$. Homogeneous lens spaces give a lower bound of $m-3$ for $m\ge 3$.
+
+## Statement
+
 Fix a known radius $R>0$. Let $\mathcal F_m$ comprise **all** quotients $S^3_R/\Gamma$ by finite subgroups of $\mathrm{SO}(4)$ acting freely, with $|\Gamma|\le m$, up to oriented isometry. This includes one-sided actions and general two-sided actions. On coexact one-forms let $C=*d$ and let $m_{\pm,k}$ denote the multiplicities at $R\lambda=\pm(k+2)$, including zero multiplicities. Define $K(m)$ as the least nonnegative integer $K$ such that knowing both signs through degree $k=K$ identifies every member of $\mathcal F_m$. [OpenRSI Physics Commons proposal #704](https://github.com/OpenRSI-Foundation/physics-commons/issues/704)
 
 **Theorem.** The unsigned multiplicities $m_{+,k}+m_{-,k}$ determine the underlying round Riemannian manifold. The signed multiplicities determine its oriented isometry class. Moreover $K(1)=0$, $K(2)=1$, and for every $m\ge2$,
@@ -116,3 +122,7 @@ The two-sided example acts on unit quaternions by $h\mapsto a h b^{-1}$ with $(a
 Run the independent integer-weight enumeration with `python3 -B check_lens_cutoffs.py`. It checks the mirror criterion on 428 oriented lens classes through order 48 and reports the least separating degree within the lens family at five order caps. [Enumeration](check_lens_cutoffs.py) · [Recorded output](lens-output.txt)
 
 OpenAI Codex assisted with the proof and exact replay.
+
+## Provenance
+
+This note develops the argument already posted in [the response on Physics Commons #704](https://github.com/OpenRSI-Foundation/physics-commons/issues/704#issuecomment-7680065875). Bär supplies the signed curl generating functions and Ikeda supplies scalar isometry rigidity. The steps proved here connect those results through the unsigned coexact data, recover orientation from the signed data, and bound the number of coefficients required. The [original pinned proof and scripts](https://github.com/JHollenb/physics-commons-results/tree/034ad7f05e08ae1238e7477ee40d81170c9c3cb1/symbolic/signed-curl) remain available.
