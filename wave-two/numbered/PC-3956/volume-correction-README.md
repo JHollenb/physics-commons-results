@@ -15,8 +15,8 @@ $$
 
 where $W=E^2+B^2$ is the Bel–Robinson superenergy density and $C_{abcd}$ is the Weyl tensor. Wang's Eq. 79 gives $127/4725$ and $1/105$, and his $B^2$ coefficient is exactly twice the correct value. The difference comes from two steps in his derivation:
 
-1. **Eq. 76 to 77.** The $r^2t^2$ term of the volume element does not follow from Eq. 76. Its angular trace should be $3H^2=6B^2$, with the $E$ terms cancelling; Eq. 77 gives $4E^2$.
-2. **Eq. 78 to 79.** The $H^2$ coefficient does not follow from Wang's own inputs. Those give $3(d^2+8d+14)$; Eq. 79 prints $6(d+2)(d+6)$; the correct value is $3(d+2)(d+6)$.
+1. **Eq. 76 to 77.** The $r^2t^2$ term of the volume element does not follow from Eq. 76. Its angular trace should be $3H^2=6B^2$, with the $E$ terms cancelling; Eq. 77 gives $4E^2+3H^2$.
+2. **Eq. 78 to 79.** The $H^2$ coefficient does not follow from Wang's own inputs. Those give $3(d+2)(d+6)$; Eq. 79 prints $6(d+2)(d+6)$; the correct value is $3(d+2)(d+6)$.
 
 The corrected general-$d$ numerator, over $90(d-1)(d+1)(d+2)(d+3)(d+4)$, is
 
@@ -33,7 +33,7 @@ Each claim in the paper is checked by a script in `checks/` using exact SymPy ar
 | Riemann-normal-coordinate metric coefficients $-\frac13,-\frac16,\frac2{45},-\frac1{20}$ (fitted, unique) | `check_rnc_coefficients.py` | computed (3D Lorentzian test metric) |
 | $E^2$, $B^2$ algebra; $17E^2+3B^2=10W+\frac78C^2$ in two frames | `check_weyl_algebra.py` | computed |
 | Cone shift $e_2=E_{nn}/6$; $\langle e_4+e_2^2\rangle(w)$; boundary term $E^2/36+B^2/225$; Wang Eq. 74 agrees | `check_boundary.py` | computed |
-| $\sqrt{-g}$ equals Wang Eq. 76; Eq. 77's $r^2t^2$ trace is $4E^2$ but should be $3H^2$; volume-element term $-E^2/1260+B^2/3150$ | `check_jacobian_wang77.py` | computed |
+| $\sqrt{-g}$ equals Wang Eq. 76; Eq. 77's $r^2t^2$ trace is $4E^2+3H^2$ but should be $3H^2$; volume-element term $-E^2/1260+B^2/3150$ | `check_jacobian_wang77.py` | computed |
 | Cubic coordinate term contributes zero | `check_parity_cubic.py` | computed |
 | Total $17/630$, $1/210$, no $E\cdot B$ term; edge term zero | `check_volume_generic.py` | computed (6 random Weyl tensors, 3 held out) |
 | Plane wave, exact Brinkmann route: $V/V_{\rm flat}=1+\kappa^2\tau^4/1008$ | `check_planewave_exact.py`, `check_planewave_rnc.py` | computed |
@@ -80,7 +80,7 @@ A failing script prints `FAIL`, and a script that crashes prints `ERROR`. Runnin
 | `check_rnc_coefficients.py` | 36 s | The four numerical coefficients of the Riemann-normal-coordinate metric expansion (paper Eq. 2.3), fitted from the exponential map of a generic metric. |
 | `check_weyl_algebra.py` | 1 s | The algebraic identities of Eq. 2.2 for random $E,B$ in two frames; $17E^2+3B^2=10W+\frac78C^2$; the trace facts used in Sec. 7.1. |
 | `check_boundary.py` | 9 s | The light-cone boundary shifts (Eqs. 3.4–3.6), including agreement of Wang's Eq. 74 with our angular averages. |
-| `check_jacobian_wang77.py` | 4 s | The volume element (Eqs. 3.7–3.11) against Wang's Eqs. 76 and 77, including the trace $4E^2$ versus $3H^2$. |
+| `check_jacobian_wang77.py` | 4 s | The volume element (Eqs. 3.7–3.11) against Wang's Eqs. 76 and 77, including the trace $4E^2+3H^2$ versus $3H^2$. |
 | `check_parity_cubic.py` | 9 s | That the cubic term of the metric expansion contributes zero to the volume at first order. |
 | `check_volume_generic.py` | 40 s | The full volume pipeline on six random vacuum Weyl tensors: total $17/630$, $1/210$, with no $E\cdot B$ term. |
 | `check_planewave_rnc.py` | 1 s | The coordinate pipeline on plane-wave curvature: total $1/63$ in units of $\kappa^2l^4$. |

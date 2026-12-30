@@ -1,14 +1,14 @@
-"""Volume element sqrt(-g) at quartic order, and where Wang's Eq. 77 departs from his Eq. 76 (paper Sec. 3.6, 6.2).
+"""Volume element sqrt(-g) at quartic order, and where Wang's Eq. 77 departs from his Eq. 76 (paper Sec. 3.6, 6.1).
 
 With x = (t, r n):
   1. Our sqrt(-g) series (from h2, h4) equals Wang's Eq. 76, -(1/180) C^g_m^a_n C_g r a s x^m x^n x^r x^s, pointwise.
   2. Decompose Eq. 76 by powers of t. The t^4 and r^4 parts agree with Wang's Eq. 77 pointwise on the sphere;
      the t^1 and t^3 parts are odd in n and average to zero; the t^2 r^2 part differs.
   3. The t^2 r^2 coefficient of Eq. 76 is -(1/180) Q_ij n^i n^j with
-        Q_ij = 2 E_kl D_kilj - 2 E_ik E_kj + 2 H_kli H_klj + 2 H_kli H_lkj        (paper Eq. 6.2)
+        Q_ij = 2 E_kl D_kilj - 2 E_ik E_kj + 2 H_kli H_klj + 2 H_kli H_lkj        (paper Eq. 3.8)
      (checked pointwise), whose trace is 3 H^2 = 6 B^2 (the E terms cancel by the vacuum condition D_kikj = E_ij).
-     Wang's bracket  2 E^lk D_likj + 4 H_i^l^k H_(l|j|k) + 2 E_ik E^k_j  has trace 2E^2 + 0 + 2E^2 = 4 E^2.
-  4. Integrated over the flat diamond: ours -E^2/1260 + B^2/3150; with Eq. 77, -17 E^2/18900 + B^2/2100.
+     Wang's bracket  2 E^lk D_likj + 4 H^l_i^k H_(l|j|k) + 2 E_ik E^k_j  has trace 2E^2 + 3H^2 + 2E^2 = 4E^2 + 3H^2.
+  4. Integrated over the flat diamond: ours -E^2/1260 + B^2/3150; with Eq. 77, -17 E^2/18900 + B^2/3150.
 """
 import os
 import random
@@ -32,6 +32,7 @@ for trial in range(3):
         B_in = [[0] * 3 for _ in I3]
     if trial == 1:
         E_in = [[0] * 3 for _ in I3]
+        B_in = [[1, 0, 0], [0, -1, 0], [0, 0, 0]]
     C = weyl_from_EB(E_in, B_in)
     check_riemann(C)
     E2, B2, _ = EB_invariants(C)
@@ -52,7 +53,7 @@ for trial in range(3):
     # Wang Eq. 77
     nn = n
     q2w = sum((2 * sum(E[l][k] * D[l][i][k][j] for l in I3 for k in I3)
-               + 4 * sum(H[i][l][k] * (H[l][j][k] + H[k][j][l]) / 2 for l in I3 for k in I3)
+               + 4 * sum(H[l][i][k] * (H[l][j][k] + H[k][j][l]) / 2 for l in I3 for k in I3)
                + 2 * sum(E[i][k] * E[k][j] for k in I3)) * nn[i] * nn[j] for i in I3 for j in I3)
     q4w = sum((E[i][j] * E[l][k] - 2 * sum(H[i][m][j] * H[l][m][k] for m in I3)
                + sum(D[m][i][p][j] * D[m][l][p][k] for m in I3 for p in I3)) * nn[i] * nn[j] * nn[l] * nn[k]
@@ -72,7 +73,7 @@ for trial in range(3):
     trQ = sp.simplify(ang(Q) * 3 / (4 * sp.pi))  # trace = 3 <Q_ij n^i n^j>
     tr_parts = [sp.simplify(ang(e) * 3 / (4 * sp.pi)) for e in (
         sum(2 * sum(E[l][k] * D[l][i][k][j] for l in I3 for k in I3) * nn[i] * nn[j] for i in I3 for j in I3),
-        sum(4 * sum(H[i][l][k] * (H[l][j][k] + H[k][j][l]) / 2 for l in I3 for k in I3) * nn[i] * nn[j] for i in I3 for j in I3),
+        sum(4 * sum(H[l][i][k] * (H[l][j][k] + H[k][j][l]) / 2 for l in I3 for k in I3) * nn[i] * nn[j] for i in I3 for j in I3),
         sum(2 * sum(E[i][k] * E[k][j] for k in I3) * nn[i] * nn[j] for i in I3 for j in I3))]
     V0 = 2 * sp.pi / 3
     flat_int = lambda f: ang(sp.integrate(sp.integrate(sp.expand(f * r ** 2), (r, 0, 1 - t)), (t, 0, 1))
@@ -85,8 +86,10 @@ for trial in range(3):
     print(f'   Eq.76 t^2r^2 coefficient == -(1/180) Q_ij n n: {c_Q};  tr Q = {trQ} (3H^2 = {3 * H2}, 6B^2 = {6 * B2})')
     print(f'   traces of Wang Eq.77 bracket terms [E.D, sym HH, EE] = {tr_parts}  (2E^2 = {2 * E2});  total = {sum(tr_parts)}')
     print(f'   Jacobian volume term: Eq.76 -> {j76} (-E^2/1260 + B^2/3150 = {-E2 / 1260 + B2 / 3150});  '
-          f'Eq.77 -> {j77} (-17E^2/18900 + B^2/2100 = {-17 * E2 / 18900 + B2 / 2100})')
+          f'Eq.77 -> {j77} (-17E^2/18900 + B^2/3150 = {-17 * E2 / 18900 + B2 / 3150})')
     ok = ok and c1 and same_t4 and same_t0 and odd_avg == [0, 0] and c_Q and trQ == 3 * H2 == 6 * B2
-    ok = ok and tr_parts == [2 * E2, 0, 2 * E2]
-    ok = ok and sp.simplify(j76 - (-E2 / 1260 + B2 / 3150)) == 0 and sp.simplify(j77 - (-17 * E2 / 18900 + B2 / 2100)) == 0
+    ok = ok and tr_parts == [2 * E2, 3 * H2, 2 * E2]
+    ok = ok and sp.simplify(j76 - (-E2 / 1260 + B2 / 3150)) == 0 and sp.simplify(j77 - (-17 * E2 / 18900 + B2 / 3150)) == 0
 print('PASS' if ok else 'FAIL', ' time', round(time.time() - t0, 1), 's')
+if not ok:
+    sys.exit(1)

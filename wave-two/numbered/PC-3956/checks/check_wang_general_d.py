@@ -3,12 +3,12 @@
 Part A (symbolic d). Using Wang's Eq. 74 (boundary), Eq. 77 (volume element) and his identities (11b)-(11f)
 as printed in arXiv:1904.01034v2, with sphere averages <n^i n^j> = delta/(d-1) and
 <n^i n^j n^k n^l> = delta^(4)/((d-1)(d+1)), integrate Eq. 78 and compare with the printed Eq. 79.
-Then replace the trace of the t^2 r^2 bracket (4E^2 from Eq. 77) by the trace from Eq. 76 (3H^2)
+Then replace the trace of the t^2 r^2 bracket (4E^2 + 3H^2 from Eq. 77) by the trace from Eq. 76 (3H^2)
 and print the corrected general-d formula; at d = 4 it must give 17/630 E^2 + 1/210 B^2.
 
 Part B (d = 4 and d = 5, exact rationals). For random Weyl tensors (traceless algebraic curvature tensors)
 check the identities used: (11b) D_ikjk = E_ij, (11c) H_kli H_lki = H^2/2, (11d), (11e), (11f) as printed,
-the vanishing trace of Wang's symmetrized H term, and that the t^2 r^2 coefficient of Eq. 76 is
+the 3H^2 trace of Wang's symmetrized H term, and that the t^2 r^2 coefficient of Eq. 76 is
 -(1/180) Q_ij n^i n^j with Q as in check_jacobian_wang77.py and tr Q = 3 H^2.
 """
 import random
@@ -47,14 +47,14 @@ bnd = 2 * ((a4_0 + (d - 2) / 2 * a2sq) * sp.integrate((1 - t) ** (d - 1), (t, 0,
 den = 90 * (d - 1) * (d + 1) * (d + 2) * (d + 3) * (d + 4)
 wang79 = ((7 * d ** 3 + 58 * d ** 2 + 146 * d + 108) * E2 + 6 * (d + 2) * (d + 6) * H2
           - sp.Rational(3, 2) * (d + 2) * D2) / den
-his = sp.factor(sp.simplify(bnd + jac(4 * E2 * A2)))
+his = sp.factor(sp.simplify(bnd + jac((4 * E2 + 3 * H2) * A2)))
 num_his = sp.expand(sp.simplify(his * den))
 print('Wang Eqs. 74 + 77 + (11) through Eq. 78, numerator over 90(d-1)(d+1)(d+2)(d+3)(d+4):')
 print('   ', sp.collect(num_his, [E2, H2, D2], sp.factor))
 diff = sp.factor(sp.simplify((wang79 - his) * den))
 print('printed Eq. 79 minus that (same denominator):', diff)
-ok = ok and sp.expand(diff - (6 * (d + 2) * (d + 6) - 3 * (d ** 2 + 8 * d + 14)) * H2) == 0
-print('   = [6(d+2)(d+6) - 3(d^2+8d+14)] H^2 :', sp.expand(diff - (6 * (d + 2) * (d + 6) - 3 * (d ** 2 + 8 * d + 14)) * H2) == 0)
+expected_difference = 3 * (d + 2) * (d + 6) * H2
+ok = ok and sp.expand(diff - expected_difference) == 0
 corr = sp.factor(sp.simplify(bnd + jac(3 * H2 * A2)))
 num_corr = sp.expand(sp.simplify(corr * den))
 print('corrected (t^2 r^2 trace 3H^2), numerator over the same denominator:')
@@ -117,7 +117,7 @@ for dim in (4, 5):
     r['(11e) = 2E^2'] = sum(E[k][l] * E[m][q] * d4(k, l, m, q) for k, l, m, q in product(S, repeat=4)) == 2 * e2
     r['(11f) = 3D^2/2 + E^2 (as printed in v2)'] = sum(D[p][k][i][l] * D[p][m][i][q] * d4(k, l, m, q)
                                                     for p, k, i, l, m, q in product(S, repeat=6)) == sp.Rational(3, 2) * dd2 + e2
-    r['trace of Wang sym-H term = 0'] = sum(4 * H[i][l][k] * (H[l][i][k] + H[k][i][l]) / 2 for i in S for l in S for k in S) == 0
+    r['trace of Wang sym-H term = 3H^2'] = sum(4 * H[l][i][k] * (H[l][i][k] + H[k][i][l]) / 2 for i in S for l in S for k in S) == 3 * h2
     trQ = (sum(2 * E[k][l] * D[k][i][l][i] for i in S for k in S for l in S) - 2 * sum(E[i][k] * E[k][i] for i in S for k in S)
            + sum(2 * H[k][l][i] * H[k][l][i] + 2 * H[k][l][i] * H[l][k][i] for i in S for k in S for l in S))
     r['tr Q = 3H^2'] = trQ == 3 * h2
@@ -139,3 +139,5 @@ for dim in (4, 5):
         print(f'   {k_}: {v}')
         ok = ok and v
 print('PASS' if ok else 'FAIL', ' time', round(time.time() - t0, 1), 's')
+if not ok:
+    raise SystemExit(1)

@@ -1,6 +1,20 @@
-PC-3956 local verification record
+PC-3956 revision verification, 2026-12-30
 
-New count-observable check:
+Volume suite
+check_rnc_coefficients PASS 34s
+check_weyl_algebra PASS 0s
+check_boundary PASS 9s
+check_jacobian_wang77 PASS 3s
+check_parity_cubic PASS 9s
+check_volume_generic PASS 38s
+check_planewave_rnc PASS 1s
+check_planewave_exact PASS 10s
+check_schwarzschild PASS 26s
+check_wang_general_d PASS 1s
+check_general_d5 PASS 75s
+check_ricci_order PASS 23s
+
+Poisson observables
 [PASS] corrected Weyl coefficients and W/I decomposition
 [PASS] Poisson Chernoff Hellinger lower bound
 [PASS] conditional RMSE and confidence-radius formulas
@@ -8,20 +22,3 @@ New count-observable check:
     delta=0.05 radius=2.9512836
 [PASS] overlapping tagged-diamond symmetric-difference variance
     sd_delta_W=5921.0279 (bias remains deterministic O(ell^2))
-
-Copied volume-correction audit (recorded run):
-check_rnc_coefficients PASS 36s
-check_weyl_algebra PASS 1s
-check_boundary PASS 9s
-check_jacobian_wang77 PASS 4s
-check_parity_cubic PASS 9s
-check_volume_generic PASS 40s
-check_planewave_rnc PASS 1s
-check_planewave_exact PASS 10s
-check_schwarzschild PASS 28s
-check_wang_general_d PASS 1s
-check_general_d5 PASS 76s
-check_ricci_order PASS 24s
-
-The full recorded outputs are preserved under checks/out/. The new check is
-standalone and does not claim an end-to-end Poisson realization.

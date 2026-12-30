@@ -288,22 +288,22 @@ We found two discrepancies.
 Wang's Eq. 77 replaces the $t^2r^2$ coefficient of Eq. 76 by
 
 $$
-\big(2E^{lk}D_{likj}+4H_i{}^{lk}H_{(l|j|k)}+2E_{ik}E^k{}_j\big)n^in^j. \tag{6.1}
+\big(2E^{lk}D_{likj}+4H^{l}{}_{i}{}^{k}H_{(l|j|k)}+2E_{ik}E^k{}_j\big)n^in^j. \tag{6.1}
 $$
 
-The correct coefficient is $Q_{ij}n^in^j$ from Eq. 3.8. The two differ in the sign of the $EE$ term and in the structure of the $HH$ terms. They agree in the $t^4$ and $r^4$ terms ([`check_jacobian_wang77.py`](checks/check_jacobian_wang77.py)). After the angular average only the traces matter. The trace of Eq. 6.1 is $2E^2+0+2E^2=4E^2$, because the symmetrized $HH$ term is traceless by the cyclic identity. The trace of $Q$ is $3H^2=6B^2$, with no $E^2$. With Eq. 6.1 the volume-element term would be $-\tfrac{17}{18900}E^2+\tfrac1{2100}B^2$ instead of Eq. 3.11. Relative to our Eq. 3.11, this shifts the $E^2$ coefficient by $-1/9450$ and the $B^2$ coefficient by $+1/6300$.
+In a spatial orthonormal frame the magnetic term is $2\sum_{l,k}H_{lik}(H_{ljk}+H_{kjl})$. Antisymmetry in the last two slots and relabeling the summed indices give $2\sum_{k,l}H_{kli}(H_{klj}+H_{lkj})$, precisely the magnetic term of Eq. 3.8. Its trace is $3H^2$. The electric-square term changes sign between Eqs. 76 and 77, so their mixed traces are $3H^2$ and $4E^2+3H^2$, respectively. For the purely magnetic fixture $B=\operatorname{diag}(1,-1,0)$ both traces equal 12. With Eq. 77 the integrated volume-element term is $-17E^2/18900+B^2/3150$, a shift of $-E^2/9450$ from Eq. 3.11. [Component and integration checks](checks/check_jacobian_wang77.py)
+
+Xinglang Zhang and Zhiqing Cui identified the transposition of the first two indices of $H_{lik}$ in the earlier audit, independently derived the corrected intermediate coefficients below, and confirmed the final four-dimensional coefficients. [Community review of PC-3956](https://github.com/OpenRSI-Foundation/physics-commons/issues/2702)
 
 ### 6.2 Eq. 78 to Eq. 79: the $H^2$ coefficient
 
 [`check_wang_general_d.py`](checks/check_wang_general_d.py) integrates Wang's Eq. 78 in general $d$ from his Eqs. 74 and 77 and identities (11b)–(11f), with the sphere averages $\langle n^in^j\rangle=\delta_{ij}/(d-1)$ and $\langle n^in^jn^kn^l\rangle=\delta^{(4)}_{ijkl}/((d-1)(d+1))$. Over the denominator $90(d-1)(d+1)(d+2)(d+3)(d+4)$, the numerator is
 
 $$
-(7d^3+58d^2+146d+108)E^2+3(d^2+8d+14)H^2-\tfrac32(d+2)D^2. \tag{6.2}
+(7d^3+58d^2+146d+108)E^2+3(d+2)(d+6)H^2-\tfrac32(d+2)D^2. \tag{6.2}
 $$
 
-The $E^2$ and $D^2$ parts reproduce Eq. 79 exactly. The $H^2$ part does not: Eq. 79 prints $6(d+2)(d+6)$. At $d=4$, Wang's inputs give $186H^2$, the printed value is $360H^2$, and the correct value (Sec. 6.3) is $180H^2$. The corresponding $B^2$ coefficients are $31/6300$, $60/6300=1/105$ and $30/6300=1/210$.
-
-So the $E^2$ coefficient $127/4725$ in Eq. 79 is what Eq. 77 implies, and its error comes from Sec. 6.1 alone. The $B^2$ coefficient $1/105$ follows neither from Eq. 77 nor from Eq. 76. It is exactly twice the correct value.
+The $E^2$ and $D^2$ parts reproduce Eq. 79 exactly. The $H^2$ part does not: Eq. 79 prints $6(d+2)(d+6)$. At $d=4$, Eqs. 74 and 77 yield a magnetic numerator of $180H^2$. The printed Eq. 79 doubles it to $360H^2$, changing the relative magnetic coefficient from $1/210$ to $1/105$. The electric discrepancy enters at Eq. 77 and the magnetic discrepancy enters at Eq. 79.
 
 ### 6.3 Corrected Eq. 79 in general dimension
 
@@ -322,7 +322,7 @@ The $d=4$ case is established by Secs. 3–5. For $d=5$, [`check_general_d5.py`]
 | | $E^2$ coefficient | $B^2$ coefficient | plane wave, coefficient of $\kappa^2\tau^4$ | static Schwarzschild, coefficient of $M^2l^4/r^6$ |
 |---|---|---|---|---|
 | Wang Eq. 79 | $127/4725$ | $1/105$ | $43/37800$ | $254/1575$ |
-| Wang Eqs. 74 + 77 integrated | $127/4725$ | $31/6300$ | — | $254/1575$ |
+| Wang Eqs. 74 + 77 integrated | $127/4725$ | $1/210$ | — | $254/1575$ |
 | This paper | $17/630$ $(=127/4725+1/9450)$ | $1/210$ | $1/1008$ | $17/105$ |
 
 ## 7. Discussion
@@ -397,7 +397,7 @@ Run `checks/run_all.sh` to execute every script in sequence. It writes `checks/o
 | `check_rnc_coefficients.py` | Eq. 2.3 coefficients $-\frac13,-\frac16,\frac2{45},-\frac1{20}$ from the exponential map of a generic metric | PASS | 36 s |
 | `check_weyl_algebra.py` | Eq. 2.2 for two frames; $17E^2+3B^2=10W+\frac78C^2$; double trace for Sec. 7.1 | PASS | 1 s |
 | `check_boundary.py` | Eq. 3.4 pointwise; Eq. 3.5; Eq. 3.6; Wang Eq. 74 averages equal ours | PASS | 9 s |
-| `check_jacobian_wang77.py` | Eq. 3.7 = Wang Eq. 76; Eq. 3.8 and $\operatorname{tr}Q=3H^2$; Eq. 3.11; Wang Eq. 77 trace $4E^2$ and its volume term | PASS | 4 s |
+| `check_jacobian_wang77.py` | Eq. 3.7 = Wang Eq. 76; Eq. 3.8 and $\operatorname{tr}Q=3H^2$; Eq. 3.11; Wang Eq. 77 trace $4E^2+3H^2$ and its volume term | PASS | 4 s |
 | `check_parity_cubic.py` | cubic RNC term contributes zero at first order (Sec. 2.4) | PASS | 9 s |
 | `check_volume_generic.py` | Eq. 3.12 for generic $E,B$; pieces; no $E\!\cdot\!B$ term | PASS | 40 s |
 | `check_planewave_rnc.py` | RNC pipeline on plane-wave curvature: $1/63$, split $29/1800$, $-1/4200$ | PASS | 1 s |

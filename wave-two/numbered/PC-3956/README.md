@@ -8,6 +8,10 @@
   claim of unrestricted reconstruction.
 - Public-link placeholder in the draft: MATERIALS_BASE/PC-3956.
 
+## December 30 revision
+
+Xinglang Zhang and Zhiqing Cui identified the index transposition in the audit of Wang’s Eq. 77. Section 6 now derives the magnetic trace with the printed index order. The corrected intermediate magnetic coefficient agrees with the final value of $1/210$. [Community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/2702) · [Revised manuscript](volume-correction-paper.md#6-correction-to-wangs-eq-79)
+
 ## Materials manifest
 
 - [volume-correction-paper.md](volume-correction-paper.md): full corrected
