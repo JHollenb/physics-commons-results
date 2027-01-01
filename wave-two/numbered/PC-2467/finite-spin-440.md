@@ -1,6 +1,7 @@
 ---
 title: The linear 440 pole and the quadratic ringdown in GW250114
 date: 2026-12-01
+updated: 2026-12-31
 ---
 
 # The linear \(440\) pole and the quadratic ringdown in GW250114
@@ -26,7 +27,29 @@ At \(\chi=0.676\), \(w_{440}=1.12210249-0.08528409i\). Positive \(\lambda\) lowe
 
 The second contour multiplies the horizon loop radius by the golden ratio \(\varphi\) and changes the ray angle, endpoint and quadrature. The linearized vacuum Ricci residual divided by the metric amplitude is below \(1.6\times10^{-14}\) at the sampled exterior points. Rigid rotation recovers \(-m=-4\) within \(3\times10^{-13}\). A separate comparison of the continued stationary Ricci and the source on both sides of the horizon cut and on the ray gives maximum source-normalized residuals of \(5.10\times10^{-9}\) for \(J^2\) and \(7.66\times10^{-8}\) for \(J^4\). [Contour, mode and angular records](artifacts/j4-440-response-2026-12-01.json) · [Continued Ricci checks](artifacts/j4-gw250114-440-conditional-2026-12-01.json)
 
-At \(\chi=0.3\), comparison to the interpolated published \(J^2\) tables gives complex differences of \(1.23\times10^{-5}\) and \(3.76\times10^{-5}\) for the even and odd poles. Both are within the respective changes reported for adjacent orders in the spin expansion. At \(\chi=0.676\), the differences from the published fit are \(0.5485\) and \(0.6179\), or about 16% and 6.4% relative to the fit. The differences from the interpolated tabulation are \(1.7105\) and \(3.9016\), with order-change norms \(0.3443\) and \(3.8965\). These are separate numerical comparisons. Cano et al. use a finite spin expansion with Padé resummation and discuss the convergence of the higher angular modes. The high-spin cross-method discrepancy remains unresolved. [Published calculation, §§ III.3 and IV](https://arxiv.org/html/2409.04517v2) · [Authors' mode tables](https://github.com/pacmn91/BeyondKerrQNM) · [Raw tables and interpolations used here](artifacts/j4-440-response-2026-12-01.json)
+At \(\chi=0.3\), comparison to the interpolated published \(J^2\) tables gives complex differences of \(1.23\times10^{-5}\) and \(3.76\times10^{-5}\) for the even and odd poles. Both are within the respective changes reported for adjacent orders in the spin expansion. At \(\chi=0.676\), the differences from the published fit are \(0.5485\) and \(0.6179\), or about 16% and 6.4% relative to the fit. The differences from the interpolated tabulation are \(1.7105\) and \(3.9016\), with order-change norms \(0.3443\) and \(3.8965\). These are separate numerical comparisons. Cano et al. use a finite spin expansion with Padé resummation and discuss the convergence of the higher angular modes. At the original audit cut the high-spin cross-method discrepancy was unresolved. [Published calculation, §§ III.3 and IV](https://arxiv.org/html/2409.04517v2) · [Authors' mode tables](https://github.com/pacmn91/BeyondKerrQNM) · [Raw tables and interpolations used here](artifacts/j4-440-response-2026-12-01.json)
+
+### December 31, 2026: independent numerical corroboration
+
+The original [submission #707](https://github.com/OpenRSI-Foundation/physics-commons/issues/707) was
+not accepted for PC-2467 because its first-order Kerr calculation does not
+address that problem's finite-coupling Petrov-I metric and extra-field target.
+The narrower benchmark was accepted as the new problem [PC-91539](https://github.com/OpenRSI-Foundation/physics-commons/issues/15548#issuecomment-8237217848).
+Qingyun Qian's [solution #15816](https://github.com/OpenRSI-Foundation/physics-commons/issues/15816) was accepted as AI-checked and
+corroborates the original \(440\) coefficients at \(\chi=0.676\); Xiao Huang's
+[community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/16893) reproduced the headline convergence bounds
+with minor numerical and shared-code caveats. See the
+[dated validation record](high-spin-comparator-gap.md#december-31-2026-external-validation)
+for the full-precision comparison, the high-spin reconciliation, and the
+remaining scope limitations. No new solver run or detector analysis is claimed.
+
+At \(\chi=0.676\), the absolute differences between the archived values
+and Qian's A-C2 values are \(4.42\times10^{-8}\), \(4.79\times10^{-8}\)
+for \(J^2\) (even, odd) and \(4.01\times10^{-7}\), \(2.22\times10^{-7}\)
+for \(J^4\). The new grid comparison supports spin-expansion truncation as
+the explanation of the Cano discrepancy. The original numbers and
+strain analysis below are unchanged; the follow-up does not establish
+a full finite-coupling EFT prediction or a measured nonzero coupling.
 
 ## What an independent 440 pole adds
 

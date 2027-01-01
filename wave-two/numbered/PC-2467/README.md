@@ -1,13 +1,21 @@
 # PC-2467 — first-order finite-spin Kerr benchmark
 
-## Submission route
+## Submission history
 
-- Exact issue body: draft_issue.md
-- Intended action: open as a partial result solution for PC-2467. It is not
-  a full finite-coupling Petrov-I/EdGB solution.
-- Public-link placeholder in the draft: MATERIALS_BASE/PC-2467.
-- Fallback narrow benchmark:
-  [high-spin-comparator-gap.md](high-spin-comparator-gap.md).
+**December 31, 2026 update.** The original [submission #707](https://github.com/OpenRSI-Foundation/physics-commons/issues/707) was
+not accepted for PC-2467 because its first-order Kerr calculation does not
+address that problem's finite-coupling Petrov-I metric and extra-field target.
+The narrower benchmark was accepted as the new problem [PC-91539](https://github.com/OpenRSI-Foundation/physics-commons/issues/15548#issuecomment-8237217848).
+Qingyun Qian's [solution #15816](https://github.com/OpenRSI-Foundation/physics-commons/issues/15816) was accepted as AI-checked and
+corroborates the original \(440\) coefficients at \(\chi=0.676\); Xiao Huang's
+[community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/16893) reproduced the headline convergence bounds
+with minor numerical and shared-code caveats. See the
+[dated validation record](high-spin-comparator-gap.md#december-31-2026-external-validation)
+for the full-precision comparison, the high-spin reconciliation, and the
+remaining scope limitations. No new solver run or detector analysis is claimed.
+
+The original draft issue and pinned materials are retained as historical
+records. The new proposal is [#15548](https://github.com/OpenRSI-Foundation/physics-commons/issues/15548).
 
 ## Materials manifest
 
@@ -18,7 +26,7 @@
   [finite-spin-221.md](finite-spin-221.md), and
   [finite-spin-440.md](finite-spin-440.md): detailed local papers.
 - [high-spin-comparator-gap.md](high-spin-comparator-gap.md): published
-  \(J^2\) baseline, unresolved high-spin discrepancy and precise fallback task.
+  \(J^2\) baseline, historical high-spin discrepancy and subsequent external validation.
 - [prior-art-and-scope.md](prior-art-and-scope.md): exact PC statement,
   primary sources and claim boundary.
 - [third-party-data.md](third-party-data.md): download and hash instructions
@@ -50,6 +58,9 @@ environment. The archived numerical receipts are the auditable record.
 ## Claim boundary
 
 All quoted pole shifts are first order in \(\bar\eta,\bar\lambda\), evaluated on
-fixed-ADM Kerr. The high-spin \(J^2\) 440 comparator gap is preserved and is a
-required validation item. No finite-\(\lambda\) branch, Petrov-I existence
-claim, or nonzero physical coupling is asserted.
+fixed-ADM Kerr. The historical high-spin \(J^2\) 440 comparator gap and
+later external validation are documented separately. The PC-91539 result concerns formal
+derivatives at zero couplings with the other deformation coefficients fixed
+to zero, not a complete finite-coupling or sixteen-derivative EFT prediction.
+No finite-\(\lambda\) branch, Petrov-I existence claim, or nonzero physical
+coupling is asserted.

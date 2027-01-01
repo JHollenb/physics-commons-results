@@ -17,6 +17,25 @@ requirements. It contributes a fixed-ADM Kerr, Petrov-D, first-order
 contour controls, a mass/spin-free two-operator matrix, and a conditional
 strain replay.
 
+## Subsequent Commons scope and validation
+
+**December 31, 2026 update.** The original [submission #707](https://github.com/OpenRSI-Foundation/physics-commons/issues/707) was
+not accepted for PC-2467 because its first-order Kerr calculation does not
+address that problem's finite-coupling Petrov-I metric and extra-field target.
+The narrower benchmark was accepted as the new problem [PC-91539](https://github.com/OpenRSI-Foundation/physics-commons/issues/15548#issuecomment-8237217848).
+Qingyun Qian's [solution #15816](https://github.com/OpenRSI-Foundation/physics-commons/issues/15816) was accepted as AI-checked and
+corroborates the original \(440\) coefficients at \(\chi=0.676\); Xiao Huang's
+[community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/16893) reproduced the headline convergence bounds
+with minor numerical and shared-code caveats. See the
+[dated validation record](high-spin-comparator-gap.md#december-31-2026-external-validation)
+for the full-precision comparison, the high-spin reconciliation, and the
+remaining scope limitations. No new solver run or detector analysis is claimed.
+
+The derivative benchmark isolates $J^2$ and $J^4$ at zero couplings,
+with other deformation coefficients held fixed at zero. The later
+solution concerns only this formal perturbative response, not relative
+power counting or observational detectability in a generic EFT.
+
 ## Prior sources
 
 - Cano et al., rotating higher-derivative black holes and QNM spin expansion,

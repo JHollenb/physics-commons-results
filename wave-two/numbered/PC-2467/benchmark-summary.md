@@ -22,7 +22,20 @@ calculation holds the ADM mass and angular momentum fixed and computes
 The background is Kerr (Petrov D), and the result is first order in the
 couplings. It is not a finite-\(\lambda\) solution of a coupled
 Einstein-scalar-Gauss-Bonnet or other Petrov-I perturbation problem. It is
-therefore a partial perturbative benchmark for PC-2467.
+therefore a perturbative benchmark adjacent to PC-2467, not a solution
+within that problem's registered scope.
+
+**December 31, 2026 update.** The original [submission #707](https://github.com/OpenRSI-Foundation/physics-commons/issues/707) was
+not accepted for PC-2467 because its first-order Kerr calculation does not
+address that problem's finite-coupling Petrov-I metric and extra-field target.
+The narrower benchmark was accepted as the new problem [PC-91539](https://github.com/OpenRSI-Foundation/physics-commons/issues/15548#issuecomment-8237217848).
+Qingyun Qian's [solution #15816](https://github.com/OpenRSI-Foundation/physics-commons/issues/15816) was accepted as AI-checked and
+corroborates the original \(440\) coefficients at \(\chi=0.676\); Xiao Huang's
+[community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/16893) reproduced the headline convergence bounds
+with minor numerical and shared-code caveats. See the
+[dated validation record](high-spin-comparator-gap.md#december-31-2026-external-validation)
+for the full-precision comparison, the high-spin reconciliation, and the
+remaining scope limitations. No new solver run or detector analysis is claimed.
 
 ## Direct finite-spin responses at \(\chi=0.676\)
 
