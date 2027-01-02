@@ -2,6 +2,8 @@
 
 Jacob Hollenbeck | Independent researcher | JHollenb
 
+**January 2027 update:** The [sharp-cutoff proof](exact-cutoff-proof.md) closes the gap in the bounds of this earlier note, giving $K(1)=0$ and $K(m)=\max\{1,m-3\}$ for every $m\ge2$. The exact enumeration and standalone replay are linked there.
+
 Fix a known radius $R>0$. Let $\mathcal F_m$ comprise **all** quotients $S^3_R/\Gamma$ by finite subgroups of $\mathrm{SO}(4)$ acting freely, with $|\Gamma|\le m$, up to oriented isometry. This includes one-sided actions and general two-sided actions. On coexact one-forms let $C=*d$ and let $m_{\pm,k}$ denote the multiplicities at $R\lambda=\pm(k+2)$, including zero multiplicities. Define $K(m)$ as the least nonnegative integer $K$ such that knowing both signs through degree $k=K$ identifies every member of $\mathcal F_m$. [OpenRSI Physics Commons proposal #704](https://github.com/OpenRSI-Foundation/physics-commons/issues/704)
 
 **Theorem.** The unsigned multiplicities $m_{+,k}+m_{-,k}$ determine the underlying round Riemannian manifold. The signed multiplicities determine its oriented isometry class. Moreover $K(1)=0$, $K(2)=1$, and for every $m\ge2$,
@@ -10,7 +12,7 @@ $$
 \boxed{\max\{1,m-3\}\ \le\ K(m)\ \le\ 2m-3.}
 $$
 
-Thus $K(m)$ grows linearly. The upper bound gives a uniform sufficient bandwidth $|R\lambda|\le2m-1$. A finite algorithm below computes the least cutoff for any supplied $m$. The displayed bounds leave the optimal general formula open.
+Thus $K(m)$ grows linearly. The upper bound gives a uniform sufficient bandwidth $|R\lambda|\le2m-1$. A finite algorithm below computes the least cutoff for any supplied $m$. These were the December 2026 bounds; the January 2027 sharp-cutoff proof linked above establishes the optimal formula.
 
 ## Recovering the scalar spectrum from unsigned curl
 

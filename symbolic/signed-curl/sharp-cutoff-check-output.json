@@ -1,0 +1,98 @@
+{
+  "nonnegative_dihedral_slacks": {
+    "direct odd": {
+      "origin": [
+        3,
+        3
+      ],
+      "coefficients": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "basis": [
+        "1",
+        "r-r0",
+        "ell-ell0",
+        "(r-r0)(ell-ell0)"
+      ]
+    },
+    "direct even": {
+      "origin": [
+        2,
+        3
+      ],
+      "coefficients": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "basis": [
+        "1",
+        "r-r0",
+        "ell-ell0",
+        "(r-r0)(ell-ell0)"
+      ]
+    },
+    "linked odd": {
+      "origin": [
+        3,
+        2
+      ],
+      "coefficients": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "basis": [
+        "1",
+        "r-r0",
+        "ell-ell0",
+        "(r-r0)(ell-ell0)"
+      ]
+    },
+    "linked even": {
+      "origin": [
+        2,
+        2
+      ],
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "basis": [
+        "1",
+        "r-r0",
+        "ell-ell0",
+        "(r-r0)(ell-ell0)"
+      ]
+    }
+  },
+  "lens_models_checked": 710,
+  "pole_support_checked_through_512": {
+    "one_sided": 130,
+    "two_nontrivial_projections": 234
+  },
+  "homogeneous_lens_witness": {
+    "orders": [
+      127,
+      128
+    ],
+    "first_distinguishing_degree": 125,
+    "distinguishing_values": [
+      [
+        252,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  }
+}

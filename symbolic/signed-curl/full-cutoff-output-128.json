@@ -1,0 +1,1151 @@
+[
+  {
+    "cap": 1,
+    "classes": 1,
+    "cutoff": 0,
+    "collision_through_previous_degree": null
+  },
+  {
+    "cap": 2,
+    "classes": 2,
+    "cutoff": 1,
+    "collision_through_previous_degree": [
+      "L(1,1)",
+      "L(2,1)"
+    ]
+  },
+  {
+    "cap": 3,
+    "classes": 4,
+    "cutoff": 1,
+    "collision_through_previous_degree": [
+      "L(1,1)",
+      "L(2,1)"
+    ]
+  },
+  {
+    "cap": 4,
+    "classes": 6,
+    "cutoff": 1,
+    "collision_through_previous_degree": [
+      "L(1,1)",
+      "L(2,1)"
+    ]
+  },
+  {
+    "cap": 5,
+    "classes": 9,
+    "cutoff": 2,
+    "collision_through_previous_degree": [
+      "L(4,1)",
+      "L(5,1)"
+    ]
+  },
+  {
+    "cap": 6,
+    "classes": 11,
+    "cutoff": 3,
+    "collision_through_previous_degree": [
+      "L(5,1)",
+      "L(6,1)"
+    ]
+  },
+  {
+    "cap": 7,
+    "classes": 15,
+    "cutoff": 4,
+    "collision_through_previous_degree": [
+      "L(6,1)",
+      "L(7,1)"
+    ]
+  },
+  {
+    "cap": 8,
+    "classes": 21,
+    "cutoff": 5,
+    "collision_through_previous_degree": [
+      "L(7,1)",
+      "L(8,1)"
+    ]
+  },
+  {
+    "cap": 9,
+    "classes": 25,
+    "cutoff": 6,
+    "collision_through_previous_degree": [
+      "L(8,1)",
+      "L(9,1)"
+    ]
+  },
+  {
+    "cap": 10,
+    "classes": 28,
+    "cutoff": 7,
+    "collision_through_previous_degree": [
+      "L(9,1)",
+      "L(10,1)"
+    ]
+  },
+  {
+    "cap": 11,
+    "classes": 34,
+    "cutoff": 8,
+    "collision_through_previous_degree": [
+      "L(10,1)",
+      "L(11,1)"
+    ]
+  },
+  {
+    "cap": 12,
+    "classes": 40,
+    "cutoff": 9,
+    "collision_through_previous_degree": [
+      "L(11,1)",
+      "L(12,1)"
+    ]
+  },
+  {
+    "cap": 13,
+    "classes": 47,
+    "cutoff": 10,
+    "collision_through_previous_degree": [
+      "L(12,1)",
+      "L(13,1)"
+    ]
+  },
+  {
+    "cap": 14,
+    "classes": 51,
+    "cutoff": 11,
+    "collision_through_previous_degree": [
+      "L(13,1)",
+      "L(14,1)"
+    ]
+  },
+  {
+    "cap": 15,
+    "classes": 57,
+    "cutoff": 12,
+    "collision_through_previous_degree": [
+      "L(14,1)",
+      "L(15,1)"
+    ]
+  },
+  {
+    "cap": 16,
+    "classes": 65,
+    "cutoff": 13,
+    "collision_through_previous_degree": [
+      "L(15,1)",
+      "L(16,1)"
+    ]
+  },
+  {
+    "cap": 17,
+    "classes": 74,
+    "cutoff": 14,
+    "collision_through_previous_degree": [
+      "L(16,1)",
+      "L(17,1)"
+    ]
+  },
+  {
+    "cap": 18,
+    "classes": 78,
+    "cutoff": 15,
+    "collision_through_previous_degree": [
+      "L(17,1)",
+      "L(18,1)"
+    ]
+  },
+  {
+    "cap": 19,
+    "classes": 88,
+    "cutoff": 16,
+    "collision_through_previous_degree": [
+      "L(18,1)",
+      "L(19,1)"
+    ]
+  },
+  {
+    "cap": 20,
+    "classes": 96,
+    "cutoff": 17,
+    "collision_through_previous_degree": [
+      "L(19,1)",
+      "L(20,1)"
+    ]
+  },
+  {
+    "cap": 21,
+    "classes": 104,
+    "cutoff": 18,
+    "collision_through_previous_degree": [
+      "L(20,1)",
+      "L(21,1)"
+    ]
+  },
+  {
+    "cap": 22,
+    "classes": 110,
+    "cutoff": 19,
+    "collision_through_previous_degree": [
+      "L(21,1)",
+      "L(22,1)"
+    ]
+  },
+  {
+    "cap": 23,
+    "classes": 122,
+    "cutoff": 20,
+    "collision_through_previous_degree": [
+      "L(22,1)",
+      "L(23,1)"
+    ]
+  },
+  {
+    "cap": 24,
+    "classes": 138,
+    "cutoff": 21,
+    "collision_through_previous_degree": [
+      "L(23,1)",
+      "L(24,1)"
+    ]
+  },
+  {
+    "cap": 25,
+    "classes": 149,
+    "cutoff": 22,
+    "collision_through_previous_degree": [
+      "L(24,1)",
+      "L(25,1)"
+    ]
+  },
+  {
+    "cap": 26,
+    "classes": 156,
+    "cutoff": 23,
+    "collision_through_previous_degree": [
+      "L(25,1)",
+      "L(26,1)"
+    ]
+  },
+  {
+    "cap": 27,
+    "classes": 166,
+    "cutoff": 24,
+    "collision_through_previous_degree": [
+      "L(26,1)",
+      "L(27,1)"
+    ]
+  },
+  {
+    "cap": 28,
+    "classes": 176,
+    "cutoff": 25,
+    "collision_through_previous_degree": [
+      "L(27,1)",
+      "L(28,1)"
+    ]
+  },
+  {
+    "cap": 29,
+    "classes": 191,
+    "cutoff": 26,
+    "collision_through_previous_degree": [
+      "L(28,1)",
+      "L(29,1)"
+    ]
+  },
+  {
+    "cap": 30,
+    "classes": 197,
+    "cutoff": 27,
+    "collision_through_previous_degree": [
+      "L(29,1)",
+      "L(30,1)"
+    ]
+  },
+  {
+    "cap": 31,
+    "classes": 213,
+    "cutoff": 28,
+    "collision_through_previous_degree": [
+      "L(30,1)",
+      "L(31,1)"
+    ]
+  },
+  {
+    "cap": 32,
+    "classes": 225,
+    "cutoff": 29,
+    "collision_through_previous_degree": [
+      "L(31,1)",
+      "L(32,1)"
+    ]
+  },
+  {
+    "cap": 33,
+    "classes": 237,
+    "cutoff": 30,
+    "collision_through_previous_degree": [
+      "L(32,1)",
+      "L(33,1)"
+    ]
+  },
+  {
+    "cap": 34,
+    "classes": 246,
+    "cutoff": 31,
+    "collision_through_previous_degree": [
+      "L(33,1)",
+      "L(34,1)"
+    ]
+  },
+  {
+    "cap": 35,
+    "classes": 260,
+    "cutoff": 32,
+    "collision_through_previous_degree": [
+      "L(34,1)",
+      "L(35,1)"
+    ]
+  },
+  {
+    "cap": 36,
+    "classes": 270,
+    "cutoff": 33,
+    "collision_through_previous_degree": [
+      "L(35,1)",
+      "L(36,1)"
+    ]
+  },
+  {
+    "cap": 37,
+    "classes": 289,
+    "cutoff": 34,
+    "collision_through_previous_degree": [
+      "L(36,1)",
+      "L(37,1)"
+    ]
+  },
+  {
+    "cap": 38,
+    "classes": 299,
+    "cutoff": 35,
+    "collision_through_previous_degree": [
+      "L(37,1)",
+      "L(38,1)"
+    ]
+  },
+  {
+    "cap": 39,
+    "classes": 313,
+    "cutoff": 36,
+    "collision_through_previous_degree": [
+      "L(38,1)",
+      "L(39,1)"
+    ]
+  },
+  {
+    "cap": 40,
+    "classes": 331,
+    "cutoff": 37,
+    "collision_through_previous_degree": [
+      "L(39,1)",
+      "L(40,1)"
+    ]
+  },
+  {
+    "cap": 41,
+    "classes": 352,
+    "cutoff": 38,
+    "collision_through_previous_degree": [
+      "L(40,1)",
+      "L(41,1)"
+    ]
+  },
+  {
+    "cap": 42,
+    "classes": 360,
+    "cutoff": 39,
+    "collision_through_previous_degree": [
+      "L(41,1)",
+      "L(42,1)"
+    ]
+  },
+  {
+    "cap": 43,
+    "classes": 382,
+    "cutoff": 40,
+    "collision_through_previous_degree": [
+      "L(42,1)",
+      "L(43,1)"
+    ]
+  },
+  {
+    "cap": 44,
+    "classes": 396,
+    "cutoff": 41,
+    "collision_through_previous_degree": [
+      "L(43,1)",
+      "L(44,1)"
+    ]
+  },
+  {
+    "cap": 45,
+    "classes": 410,
+    "cutoff": 42,
+    "collision_through_previous_degree": [
+      "L(44,1)",
+      "L(45,1)"
+    ]
+  },
+  {
+    "cap": 46,
+    "classes": 422,
+    "cutoff": 43,
+    "collision_through_previous_degree": [
+      "L(45,1)",
+      "L(46,1)"
+    ]
+  },
+  {
+    "cap": 47,
+    "classes": 446,
+    "cutoff": 44,
+    "collision_through_previous_degree": [
+      "L(46,1)",
+      "L(47,1)"
+    ]
+  },
+  {
+    "cap": 48,
+    "classes": 466,
+    "cutoff": 45,
+    "collision_through_previous_degree": [
+      "L(47,1)",
+      "L(48,1)"
+    ]
+  },
+  {
+    "cap": 49,
+    "classes": 488,
+    "cutoff": 46,
+    "collision_through_previous_degree": [
+      "L(48,1)",
+      "L(49,1)"
+    ]
+  },
+  {
+    "cap": 50,
+    "classes": 499,
+    "cutoff": 47,
+    "collision_through_previous_degree": [
+      "L(49,1)",
+      "L(50,1)"
+    ]
+  },
+  {
+    "cap": 51,
+    "classes": 517,
+    "cutoff": 48,
+    "collision_through_previous_degree": [
+      "L(50,1)",
+      "L(51,1)"
+    ]
+  },
+  {
+    "cap": 52,
+    "classes": 533,
+    "cutoff": 49,
+    "collision_through_previous_degree": [
+      "L(51,1)",
+      "L(52,1)"
+    ]
+  },
+  {
+    "cap": 53,
+    "classes": 560,
+    "cutoff": 50,
+    "collision_through_previous_degree": [
+      "L(52,1)",
+      "L(53,1)"
+    ]
+  },
+  {
+    "cap": 54,
+    "classes": 570,
+    "cutoff": 51,
+    "collision_through_previous_degree": [
+      "L(53,1)",
+      "L(54,1)"
+    ]
+  },
+  {
+    "cap": 55,
+    "classes": 592,
+    "cutoff": 52,
+    "collision_through_previous_degree": [
+      "L(54,1)",
+      "L(55,1)"
+    ]
+  },
+  {
+    "cap": 56,
+    "classes": 614,
+    "cutoff": 53,
+    "collision_through_previous_degree": [
+      "L(55,1)",
+      "L(56,1)"
+    ]
+  },
+  {
+    "cap": 57,
+    "classes": 634,
+    "cutoff": 54,
+    "collision_through_previous_degree": [
+      "L(56,1)",
+      "L(57,1)"
+    ]
+  },
+  {
+    "cap": 58,
+    "classes": 649,
+    "cutoff": 55,
+    "collision_through_previous_degree": [
+      "L(57,1)",
+      "L(58,1)"
+    ]
+  },
+  {
+    "cap": 59,
+    "classes": 679,
+    "cutoff": 56,
+    "collision_through_previous_degree": [
+      "L(58,1)",
+      "L(59,1)"
+    ]
+  },
+  {
+    "cap": 60,
+    "classes": 697,
+    "cutoff": 57,
+    "collision_through_previous_degree": [
+      "L(59,1)",
+      "L(60,1)"
+    ]
+  },
+  {
+    "cap": 61,
+    "classes": 728,
+    "cutoff": 58,
+    "collision_through_previous_degree": [
+      "L(60,1)",
+      "L(61,1)"
+    ]
+  },
+  {
+    "cap": 62,
+    "classes": 744,
+    "cutoff": 59,
+    "collision_through_previous_degree": [
+      "L(61,1)",
+      "L(62,1)"
+    ]
+  },
+  {
+    "cap": 63,
+    "classes": 764,
+    "cutoff": 60,
+    "collision_through_previous_degree": [
+      "L(62,1)",
+      "L(63,1)"
+    ]
+  },
+  {
+    "cap": 64,
+    "classes": 784,
+    "cutoff": 61,
+    "collision_through_previous_degree": [
+      "L(63,1)",
+      "L(64,1)"
+    ]
+  },
+  {
+    "cap": 65,
+    "classes": 810,
+    "cutoff": 62,
+    "collision_through_previous_degree": [
+      "L(64,1)",
+      "L(65,1)"
+    ]
+  },
+  {
+    "cap": 66,
+    "classes": 822,
+    "cutoff": 63,
+    "collision_through_previous_degree": [
+      "L(65,1)",
+      "L(66,1)"
+    ]
+  },
+  {
+    "cap": 67,
+    "classes": 856,
+    "cutoff": 64,
+    "collision_through_previous_degree": [
+      "L(66,1)",
+      "L(67,1)"
+    ]
+  },
+  {
+    "cap": 68,
+    "classes": 876,
+    "cutoff": 65,
+    "collision_through_previous_degree": [
+      "L(67,1)",
+      "L(68,1)"
+    ]
+  },
+  {
+    "cap": 69,
+    "classes": 900,
+    "cutoff": 66,
+    "collision_through_previous_degree": [
+      "L(68,1)",
+      "L(69,1)"
+    ]
+  },
+  {
+    "cap": 70,
+    "classes": 914,
+    "cutoff": 67,
+    "collision_through_previous_degree": [
+      "L(69,1)",
+      "L(70,1)"
+    ]
+  },
+  {
+    "cap": 71,
+    "classes": 950,
+    "cutoff": 68,
+    "collision_through_previous_degree": [
+      "L(70,1)",
+      "L(71,1)"
+    ]
+  },
+  {
+    "cap": 72,
+    "classes": 974,
+    "cutoff": 69,
+    "collision_through_previous_degree": [
+      "L(71,1)",
+      "L(72,1)"
+    ]
+  },
+  {
+    "cap": 73,
+    "classes": 1011,
+    "cutoff": 70,
+    "collision_through_previous_degree": [
+      "L(72,1)",
+      "L(73,1)"
+    ]
+  },
+  {
+    "cap": 74,
+    "classes": 1030,
+    "cutoff": 71,
+    "collision_through_previous_degree": [
+      "L(73,1)",
+      "L(74,1)"
+    ]
+  },
+  {
+    "cap": 75,
+    "classes": 1052,
+    "cutoff": 72,
+    "collision_through_previous_degree": [
+      "L(74,1)",
+      "L(75,1)"
+    ]
+  },
+  {
+    "cap": 76,
+    "classes": 1074,
+    "cutoff": 73,
+    "collision_through_previous_degree": [
+      "L(75,1)",
+      "L(76,1)"
+    ]
+  },
+  {
+    "cap": 77,
+    "classes": 1106,
+    "cutoff": 74,
+    "collision_through_previous_degree": [
+      "L(76,1)",
+      "L(77,1)"
+    ]
+  },
+  {
+    "cap": 78,
+    "classes": 1120,
+    "cutoff": 75,
+    "collision_through_previous_degree": [
+      "L(77,1)",
+      "L(78,1)"
+    ]
+  },
+  {
+    "cap": 79,
+    "classes": 1160,
+    "cutoff": 76,
+    "collision_through_previous_degree": [
+      "L(78,1)",
+      "L(79,1)"
+    ]
+  },
+  {
+    "cap": 80,
+    "classes": 1186,
+    "cutoff": 77,
+    "collision_through_previous_degree": [
+      "L(79,1)",
+      "L(80,1)"
+    ]
+  },
+  {
+    "cap": 81,
+    "classes": 1214,
+    "cutoff": 78,
+    "collision_through_previous_degree": [
+      "L(80,1)",
+      "L(81,1)"
+    ]
+  },
+  {
+    "cap": 82,
+    "classes": 1235,
+    "cutoff": 79,
+    "collision_through_previous_degree": [
+      "L(81,1)",
+      "L(82,1)"
+    ]
+  },
+  {
+    "cap": 83,
+    "classes": 1277,
+    "cutoff": 80,
+    "collision_through_previous_degree": [
+      "L(82,1)",
+      "L(83,1)"
+    ]
+  },
+  {
+    "cap": 84,
+    "classes": 1299,
+    "cutoff": 81,
+    "collision_through_previous_degree": [
+      "L(83,1)",
+      "L(84,1)"
+    ]
+  },
+  {
+    "cap": 85,
+    "classes": 1333,
+    "cutoff": 82,
+    "collision_through_previous_degree": [
+      "L(84,1)",
+      "L(85,1)"
+    ]
+  },
+  {
+    "cap": 86,
+    "classes": 1355,
+    "cutoff": 83,
+    "collision_through_previous_degree": [
+      "L(85,1)",
+      "L(86,1)"
+    ]
+  },
+  {
+    "cap": 87,
+    "classes": 1385,
+    "cutoff": 84,
+    "collision_through_previous_degree": [
+      "L(86,1)",
+      "L(87,1)"
+    ]
+  },
+  {
+    "cap": 88,
+    "classes": 1415,
+    "cutoff": 85,
+    "collision_through_previous_degree": [
+      "L(87,1)",
+      "L(88,1)"
+    ]
+  },
+  {
+    "cap": 89,
+    "classes": 1460,
+    "cutoff": 86,
+    "collision_through_previous_degree": [
+      "L(88,1)",
+      "L(89,1)"
+    ]
+  },
+  {
+    "cap": 90,
+    "classes": 1474,
+    "cutoff": 87,
+    "collision_through_previous_degree": [
+      "L(89,1)",
+      "L(90,1)"
+    ]
+  },
+  {
+    "cap": 91,
+    "classes": 1512,
+    "cutoff": 88,
+    "collision_through_previous_degree": [
+      "L(90,1)",
+      "L(91,1)"
+    ]
+  },
+  {
+    "cap": 92,
+    "classes": 1538,
+    "cutoff": 89,
+    "collision_through_previous_degree": [
+      "L(91,1)",
+      "L(92,1)"
+    ]
+  },
+  {
+    "cap": 93,
+    "classes": 1570,
+    "cutoff": 90,
+    "collision_through_previous_degree": [
+      "L(92,1)",
+      "L(93,1)"
+    ]
+  },
+  {
+    "cap": 94,
+    "classes": 1594,
+    "cutoff": 91,
+    "collision_through_previous_degree": [
+      "L(93,1)",
+      "L(94,1)"
+    ]
+  },
+  {
+    "cap": 95,
+    "classes": 1632,
+    "cutoff": 92,
+    "collision_through_previous_degree": [
+      "L(94,1)",
+      "L(95,1)"
+    ]
+  },
+  {
+    "cap": 96,
+    "classes": 1658,
+    "cutoff": 93,
+    "collision_through_previous_degree": [
+      "L(95,1)",
+      "L(96,1)"
+    ]
+  },
+  {
+    "cap": 97,
+    "classes": 1707,
+    "cutoff": 94,
+    "collision_through_previous_degree": [
+      "L(96,1)",
+      "L(97,1)"
+    ]
+  },
+  {
+    "cap": 98,
+    "classes": 1729,
+    "cutoff": 95,
+    "collision_through_previous_degree": [
+      "L(97,1)",
+      "L(98,1)"
+    ]
+  },
+  {
+    "cap": 99,
+    "classes": 1761,
+    "cutoff": 96,
+    "collision_through_previous_degree": [
+      "L(98,1)",
+      "L(99,1)"
+    ]
+  },
+  {
+    "cap": 100,
+    "classes": 1785,
+    "cutoff": 97,
+    "collision_through_previous_degree": [
+      "L(99,1)",
+      "L(100,1)"
+    ]
+  },
+  {
+    "cap": 101,
+    "classes": 1836,
+    "cutoff": 98,
+    "collision_through_previous_degree": [
+      "L(100,1)",
+      "L(101,1)"
+    ]
+  },
+  {
+    "cap": 102,
+    "classes": 1854,
+    "cutoff": 99,
+    "collision_through_previous_degree": [
+      "L(101,1)",
+      "L(102,1)"
+    ]
+  },
+  {
+    "cap": 103,
+    "classes": 1906,
+    "cutoff": 100,
+    "collision_through_previous_degree": [
+      "L(102,1)",
+      "L(103,1)"
+    ]
+  },
+  {
+    "cap": 104,
+    "classes": 1940,
+    "cutoff": 101,
+    "collision_through_previous_degree": [
+      "L(103,1)",
+      "L(104,1)"
+    ]
+  },
+  {
+    "cap": 105,
+    "classes": 1968,
+    "cutoff": 102,
+    "collision_through_previous_degree": [
+      "L(104,1)",
+      "L(105,1)"
+    ]
+  },
+  {
+    "cap": 106,
+    "classes": 1995,
+    "cutoff": 103,
+    "collision_through_previous_degree": [
+      "L(105,1)",
+      "L(106,1)"
+    ]
+  },
+  {
+    "cap": 107,
+    "classes": 2049,
+    "cutoff": 104,
+    "collision_through_previous_degree": [
+      "L(106,1)",
+      "L(107,1)"
+    ]
+  },
+  {
+    "cap": 108,
+    "classes": 2071,
+    "cutoff": 105,
+    "collision_through_previous_degree": [
+      "L(107,1)",
+      "L(108,1)"
+    ]
+  },
+  {
+    "cap": 109,
+    "classes": 2126,
+    "cutoff": 106,
+    "collision_through_previous_degree": [
+      "L(108,1)",
+      "L(109,1)"
+    ]
+  },
+  {
+    "cap": 110,
+    "classes": 2148,
+    "cutoff": 107,
+    "collision_through_previous_degree": [
+      "L(109,1)",
+      "L(110,1)"
+    ]
+  },
+  {
+    "cap": 111,
+    "classes": 2186,
+    "cutoff": 108,
+    "collision_through_previous_degree": [
+      "L(110,1)",
+      "L(111,1)"
+    ]
+  },
+  {
+    "cap": 112,
+    "classes": 2220,
+    "cutoff": 109,
+    "collision_through_previous_degree": [
+      "L(111,1)",
+      "L(112,1)"
+    ]
+  },
+  {
+    "cap": 113,
+    "classes": 2277,
+    "cutoff": 110,
+    "collision_through_previous_degree": [
+      "L(112,1)",
+      "L(113,1)"
+    ]
+  },
+  {
+    "cap": 114,
+    "classes": 2297,
+    "cutoff": 111,
+    "collision_through_previous_degree": [
+      "L(113,1)",
+      "L(114,1)"
+    ]
+  },
+  {
+    "cap": 115,
+    "classes": 2343,
+    "cutoff": 112,
+    "collision_through_previous_degree": [
+      "L(114,1)",
+      "L(115,1)"
+    ]
+  },
+  {
+    "cap": 116,
+    "classes": 2375,
+    "cutoff": 113,
+    "collision_through_previous_degree": [
+      "L(115,1)",
+      "L(116,1)"
+    ]
+  },
+  {
+    "cap": 117,
+    "classes": 2413,
+    "cutoff": 114,
+    "collision_through_previous_degree": [
+      "L(116,1)",
+      "L(117,1)"
+    ]
+  },
+  {
+    "cap": 118,
+    "classes": 2443,
+    "cutoff": 115,
+    "collision_through_previous_degree": [
+      "L(117,1)",
+      "L(118,1)"
+    ]
+  },
+  {
+    "cap": 119,
+    "classes": 2493,
+    "cutoff": 116,
+    "collision_through_previous_degree": [
+      "L(118,1)",
+      "L(119,1)"
+    ]
+  },
+  {
+    "cap": 120,
+    "classes": 2535,
+    "cutoff": 117,
+    "collision_through_previous_degree": [
+      "L(119,1)",
+      "L(120,1)"
+    ]
+  },
+  {
+    "cap": 121,
+    "classes": 2591,
+    "cutoff": 118,
+    "collision_through_previous_degree": [
+      "L(120,1)",
+      "L(121,1)"
+    ]
+  },
+  {
+    "cap": 122,
+    "classes": 2622,
+    "cutoff": 119,
+    "collision_through_previous_degree": [
+      "L(121,1)",
+      "L(122,1)"
+    ]
+  },
+  {
+    "cap": 123,
+    "classes": 2664,
+    "cutoff": 120,
+    "collision_through_previous_degree": [
+      "L(122,1)",
+      "L(123,1)"
+    ]
+  },
+  {
+    "cap": 124,
+    "classes": 2698,
+    "cutoff": 121,
+    "collision_through_previous_degree": [
+      "L(123,1)",
+      "L(124,1)"
+    ]
+  },
+  {
+    "cap": 125,
+    "classes": 2749,
+    "cutoff": 122,
+    "collision_through_previous_degree": [
+      "L(124,1)",
+      "L(125,1)"
+    ]
+  },
+  {
+    "cap": 126,
+    "classes": 2769,
+    "cutoff": 123,
+    "collision_through_previous_degree": [
+      "L(125,1)",
+      "L(126,1)"
+    ]
+  },
+  {
+    "cap": 127,
+    "classes": 2833,
+    "cutoff": 124,
+    "collision_through_previous_degree": [
+      "L(126,1)",
+      "L(127,1)"
+    ]
+  },
+  {
+    "cap": 128,
+    "classes": 2869,
+    "cutoff": 125,
+    "collision_through_previous_degree": [
+      "L(127,1)",
+      "L(128,1)"
+    ]
+  }
+]
